@@ -1,0 +1,392 @@
+{
+  "348": {
+    "name": "Tomaten",
+    "aliases": [
+      "Tomate"
+    ],
+    "reason": "Common shopping name; merge fresh and cooked tomato"
+  },
+  "1027": {
+    "name": "Tomaten",
+    "reason": "Cooked tomato uses the same fresh grocery"
+  },
+  "637": {
+    "name": "Tomaten (Konserve)",
+    "reason": "Keep canned tomatoes separate from fresh"
+  },
+  "636": {
+    "name": "Tomatenmark",
+    "category": "SPICES_SAUCES",
+    "aliases": [
+      "Tomatenpüree"
+    ],
+    "reason": "Tomato concentrate belongs with cooking sauces"
+  },
+  "62": {
+    "name": "Milch",
+    "aliases": [
+      "Vollmilch"
+    ],
+    "reason": "One ordinary full milk entry"
+  },
+  "63": {
+    "name": "Milch",
+    "reason": "UHT and pasteurized full milk are one basic grocery"
+  },
+  "14126": {
+    "name": "Milch",
+    "reason": "Standardized full milk is the same basic grocery"
+  },
+  "49": {
+    "name": "Butter",
+    "reason": "Use the common shopping name"
+  },
+  "65": {
+    "name": "Rahm",
+    "reason": "Use the common shopping name"
+  },
+  "66": {
+    "name": "Rahm",
+    "reason": "Merge heat-treatment variants"
+  },
+  "380": {
+    "category": "FRUIT",
+    "reason": "Fresh avocado is bought with produce, not pantry nuts"
+  },
+  "1680": {
+    "exclude": true,
+    "reason": "Prepared Vitello tonnato dish, despite meat category"
+  },
+  "1679": {
+    "exclude": true,
+    "reason": "Prepared Vitello tonnato dish, despite meat category"
+  },
+  "14238": {
+    "name": "Erdnuss, geröstet",
+    "category": "SWEETS_SNACKS",
+    "reason": "Roasted snack nuts"
+  },
+  "472": {
+    "name": "Honig",
+    "category": "PANTRY",
+    "reason": "Honey is a pantry staple rather than a snack"
+  },
+  "290": {
+    "name": "Eier",
+    "aliases": [
+      "Ei",
+      "Hühnerei"
+    ],
+    "reason": "Common grocery name"
+  },
+  "1070": {
+    "name": "Eier",
+    "reason": "Merge cooked and raw egg preparation"
+  },
+  "813": {
+    "name": "Kartoffeln",
+    "reason": "Common grocery name"
+  },
+  "1057": {
+    "name": "Kartoffeln",
+    "reason": "Merge cooking variants"
+  },
+  "14259": {
+    "name": "Kartoffeln",
+    "reason": "Merge cooking variants"
+  },
+  "14258": {
+    "name": "Kartoffeln",
+    "reason": "Merge cooking variants"
+  },
+  "751": {
+    "name": "Erdnussbutter",
+    "category": "PANTRY",
+    "reason": "Shelf-stable nut spread"
+  },
+  "583": {
+    "name": "Kakaobutter",
+    "category": "PANTRY",
+    "reason": "Cocoa butter is a baking ingredient, not dairy"
+  },
+  "14055": {
+    "name": "Hummus",
+    "category": "CHILLED",
+    "reason": "Refrigerated spread"
+  },
+  "14292": {
+    "name": "Guacamole",
+    "category": "CHILLED",
+    "reason": "Refrigerated dip"
+  },
+  "13997": {
+    "name": "Guacamole",
+    "category": "CHILLED",
+    "reason": "Merge packaged dip naming"
+  },
+  "14003": {
+    "name": "Tzatziki",
+    "category": "CHILLED",
+    "reason": "Refrigerated dip"
+  },
+  "10532": {
+    "name": "Sardellenpaste",
+    "category": "SPICES_SAUCES",
+    "reason": "Seasoning paste"
+  },
+  "14147": {
+    "name": "Soja, texturiert",
+    "category": "PANTRY",
+    "reason": "Dry textured soy is shelf-stable"
+  },
+  "860": {
+    "name": "Kartoffelflocken",
+    "category": "PANTRY",
+    "reason": "Instant mash flakes are shelf-stable"
+  },
+  "14197": {
+    "name": "Gnocchi",
+    "category": "CHILLED",
+    "reason": "Fresh gnocchi"
+  },
+  "14180": {
+    "name": "Spätzli",
+    "category": "CHILLED",
+    "reason": "Fresh pasta"
+  },
+  "14198": {
+    "name": "Spätzli",
+    "category": "CHILLED",
+    "reason": "Merge fried preparation with fresh pasta"
+  },
+  "14184": {
+    "name": "Spätzli",
+    "category": "CHILLED",
+    "reason": "Merge fried preparation with fresh pasta"
+  },
+  "13462": {
+    "name": "Ravioli mit Fleisch",
+    "category": "CHILLED",
+    "reason": "Fresh filled pasta"
+  },
+  "13498": {
+    "name": "Ravioli mit Spinat und Ricotta",
+    "category": "CHILLED",
+    "reason": "Fresh filled pasta"
+  },
+  "13489": {
+    "name": "Ravioli mit Spinat und Ricotta",
+    "category": "CHILLED",
+    "reason": "Merge raw and cooked fresh filled pasta"
+  },
+  "994": {
+    "name": "Kaffee",
+    "category": "DRINKS",
+    "reason": "Common grocery name"
+  },
+  "470": {
+    "name": "Zucker",
+    "category": "PANTRY",
+    "reason": "Common grocery name"
+  },
+  "14191": {
+    "name": "Couscous",
+    "category": "PANTRY",
+    "reason": "Common grocery name"
+  },
+  "13437": {
+    "name": "Tofu",
+    "category": "CHILLED",
+    "reason": "Common grocery name"
+  },
+  "14167": {
+    "name": "Tofu",
+    "category": "CHILLED",
+    "reason": "Merge cooked tofu"
+  },
+  "14120": {
+    "name": "Tofu",
+    "category": "CHILLED",
+    "reason": "Merge production variants"
+  },
+  "14119": {
+    "name": "Tofu",
+    "category": "CHILLED",
+    "reason": "Merge production variants"
+  },
+  "1074": {
+    "name": "Rind, Schulter, Braten",
+    "category": "MEAT_FISH",
+    "reason": "Merge doneness variants"
+  },
+  "1075": {
+    "name": "Rind, Schulter, Braten",
+    "category": "MEAT_FISH",
+    "reason": "Merge doneness variants"
+  },
+  "1076": {
+    "name": "Rind, Schulter, Braten",
+    "category": "MEAT_FISH",
+    "reason": "Merge doneness variants"
+  },
+  "13276": {
+    "name": "Poulet, Brust",
+    "category": "MEAT_FISH",
+    "reason": "Cooked chicken breast is the same cut"
+  },
+  "14068": {
+    "name": "Bohne, grün, getrocknet",
+    "category": "VEGETABLES",
+    "reason": "Rehydrated dried green bean is the same grocery"
+  },
+  "14219": {
+    "name": "Erbse, grün (tiefgekühlt)",
+    "category": "FROZEN",
+    "reason": "Preserve frozen form"
+  },
+  "14086": {
+    "name": "Salz",
+    "reason": "One basic salt entry, source variants remain searchable aliases"
+  },
+  "14087": {
+    "name": "Salz",
+    "reason": "One basic salt entry, source variants remain searchable aliases"
+  },
+  "14088": {
+    "name": "Salz",
+    "reason": "One basic salt entry, source variants remain searchable aliases"
+  },
+  "1674": {
+    "exclude": true,
+    "reason": "Prepared dish stored outside the source Gerichte category"
+  },
+  "1676": {
+    "exclude": true,
+    "reason": "Prepared dish stored outside the source Gerichte category"
+  },
+  "1687": {
+    "exclude": true,
+    "reason": "Prepared dish stored outside the source Gerichte category"
+  },
+  "14290": {
+    "exclude": true,
+    "reason": "Prepared dish stored outside the source Gerichte category"
+  },
+  "1649": {
+    "exclude": true,
+    "reason": "Prepared dish stored outside the source Gerichte category"
+  },
+  "1650": {
+    "exclude": true,
+    "reason": "Prepared dish stored outside the source Gerichte category"
+  },
+  "1587": {
+    "exclude": true,
+    "reason": "Prepared dish stored outside the source Gerichte category"
+  },
+  "1586": {
+    "exclude": true,
+    "reason": "Prepared dish stored outside the source Gerichte category"
+  },
+  "14255": {
+    "exclude": true,
+    "reason": "Prepared dish stored outside the source Gerichte category"
+  },
+  "13458": {
+    "name": "Kokosmilch",
+    "category": "PANTRY",
+    "reason": "Culinary coconut milk is a pantry cooking ingredient"
+  },
+  "284": {
+    "name": "Kokosnuss",
+    "category": "FRUIT",
+    "reason": "Whole fresh coconut belongs with produce"
+  },
+  "14130": {
+    "name": "Hafergetränk, nature",
+    "category": "DAIRY_EGGS",
+    "reason": "Merge fortification variants"
+  },
+  "14133": {
+    "name": "Reisgetränk, nature",
+    "category": "DAIRY_EGGS",
+    "reason": "Merge fortification variants"
+  },
+  "14129": {
+    "name": "Sojagetränk, nature",
+    "category": "DAIRY_EGGS",
+    "reason": "Merge fortification variants"
+  },
+  "14132": {
+    "name": "Kokosnussgetränk, nature",
+    "category": "DAIRY_EGGS",
+    "reason": "Merge fortification variants"
+  },
+  "13452": {
+    "name": "Joghurtalternative aus Soja, nature",
+    "category": "DAIRY_EGGS",
+    "reason": "Merge fortification variants"
+  },
+  "13454": {
+    "name": "Joghurtalternative aus Soja, mit Früchten oder Aroma",
+    "category": "DAIRY_EGGS",
+    "reason": "Merge fortification variants"
+  },
+  "1066": {
+    "name": "Reis",
+    "category": "PANTRY",
+    "reason": "Common white rice grocery name"
+  },
+  "427": {
+    "name": "Reis",
+    "category": "PANTRY",
+    "reason": "Merge cooked and dry white rice"
+  },
+  "1065": {
+    "name": "Reis parboiled",
+    "category": "PANTRY",
+    "reason": "Merge cooked and dry parboiled rice"
+  },
+  "419": {
+    "name": "Reis parboiled",
+    "category": "PANTRY",
+    "reason": "Merge cooked and dry parboiled rice"
+  },
+  "1067": {
+    "name": "Vollkornreis",
+    "category": "PANTRY",
+    "reason": "Common brown rice grocery name"
+  },
+  "428": {
+    "name": "Vollkornreis",
+    "category": "PANTRY",
+    "reason": "Merge cooked and dry brown rice"
+  },
+  "14192": {
+    "name": "Hartweizen",
+    "category": "PANTRY",
+    "reason": "Remove preparation wording from grain name"
+  },
+  "1132": {
+    "name": "Sirup",
+    "category": "DRINKS",
+    "reason": "Prepared dilution is the same syrup grocery"
+  },
+  "569": {
+    "name": "Sirup",
+    "category": "DRINKS",
+    "reason": "Common syrup grocery name"
+  },
+  "1087": {
+    "exclude": true,
+    "reason": "Named branded sausage despite appearing in the generic sheet"
+  },
+  "13503": {
+    "name": "Salatsauce französisch",
+    "reason": "Merge punctuation-only naming variants"
+  },
+  "13502": {
+    "name": "Salatsauce italienisch",
+    "reason": "Merge punctuation-only naming variants"
+  }
+}

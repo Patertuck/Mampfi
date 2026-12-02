@@ -5,6 +5,8 @@ import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
 import ch.mampfi.app.data.*
 import kotlinx.coroutines.Job
+import kotlinx.coroutines.currentCoroutineContext
+import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.*
 import kotlinx.coroutines.isActive
@@ -33,9 +35,16 @@ class GroceryViewModel(private val repository: GroceryRepository) : ViewModel() 
     fun stopSync() { syncJob?.cancel(); syncJob = null }
     fun search(query: String) {
         searchJob?.cancel()
+        _suggestions.value = BasicGroceries.search(query).take(8)
+        if (query.isBlank()) return
         searchJob = viewModelScope.launch {
-            delay(650)
-            _suggestions.value = repository.search(query)
+            val local = repository.localSuggestions()
+            currentCoroutineContext().ensureActive()
+            _suggestions.value = BasicGroceries.suggestions(query, local)
+            delay(200)
+            val remote = repository.remoteSuggestions(query)
+            currentCoroutineContext().ensureActive()
+            _suggestions.value = BasicGroceries.suggestions(query, local + remote)
         }
     }
     fun clearSearch() { searchJob?.cancel(); _suggestions.value = emptyList() }

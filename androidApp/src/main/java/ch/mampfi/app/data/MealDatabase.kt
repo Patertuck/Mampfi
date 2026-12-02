@@ -40,6 +40,7 @@ data class GrocerySyncStateEntity(@PrimaryKey val id: Int = 1, val revision: Lon
     @Insert(onConflict = OnConflictStrategy.REPLACE) suspend fun enqueue(item: GroceryMutationEntity)
     @Query("DELETE FROM grocery_mutations WHERE id IN (:ids)") suspend fun removeMutations(ids: List<String>)
     @Query("SELECT * FROM grocery_suggestions WHERE lower(name) LIKE '%' || lower(:query) || '%' ORDER BY lastUsedAt DESC LIMIT :limit") suspend fun suggestions(query: String, limit: Int = 12): List<GrocerySuggestionEntity>
+    @Query("SELECT * FROM grocery_suggestions ORDER BY lastUsedAt DESC") suspend fun allSuggestions(): List<GrocerySuggestionEntity>
     @Insert(onConflict = OnConflictStrategy.REPLACE) suspend fun rememberSuggestion(item: GrocerySuggestionEntity)
     @Query("SELECT revision FROM grocery_sync_state WHERE id = 1") suspend fun revision(): Long?
     @Insert(onConflict = OnConflictStrategy.REPLACE) suspend fun setState(state: GrocerySyncStateEntity)

@@ -1,0 +1,1217 @@
+source_id,source_name,source_category,grocery_name,grocery_category,decision
+10533,Agar Agar,Verschiedenes/Gelier- und Bindemittel,Agar Agar,PANTRY,Category mapping and preparation normalization
+10536,Agavensirup,Süssigkeiten/Zucker und Süssstoffe,Agavensirup,PANTRY,Category mapping and preparation normalization
+14093,Ahornsirup,Süssigkeiten/Zucker und Süssstoffe,Ahornsirup,PANTRY,Category mapping and preparation normalization
+13466,"Alge, Nori, getrocknet",Gemüse/Gemüse getrocknet,"Alge, Nori, getrocknet",VEGETABLES,Category mapping and preparation normalization
+1478,"Älplermagronen, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+13398,"Amaranth, Samen, gekocht (ohne Zugabe von Fett und Salz)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Sonstige Getreideprodukte","Amaranth, Samen",PANTRY,Category mapping and preparation normalization
+13397,"Amaranth, Samen, roh","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Sonstige Getreideprodukte","Amaranth, Samen",PANTRY,Category mapping and preparation normalization
+868,Amaretti (hart),Süssigkeiten/Guetzli,Amaretti,SWEETS_SNACKS,Category mapping and preparation normalization
+14295,Amaretti (weich),Süssigkeiten/Guetzli,Amaretti,SWEETS_SNACKS,Category mapping and preparation normalization
+14094,"Ananas in Ananassaft, Konserve, abgetropft",Früchte/Früchte gekocht (inkl. Konserven),Ananas in Ananassaft (Konserve),FRUIT,Category mapping and preparation normalization
+14095,"Ananas in Ananassaft, Konserve, nicht abgetropft",Früchte/Früchte gekocht (inkl. Konserven),Ananas in Ananassaft (Konserve),FRUIT,Category mapping and preparation normalization
+617,"Ananas in Sirup, Konserve, abgetropft",Früchte/Früchte gekocht (inkl. Konserven),Ananas in Sirup (Konserve),FRUIT,Category mapping and preparation normalization
+14096,"Ananas mit Süssungsmittel, Konserve, abgetropft",Früchte/Früchte gekocht (inkl. Konserven),Ananas mit Süssungsmittel (Konserve),FRUIT,Category mapping and preparation normalization
+377,"Ananas, roh",Früchte/Früchte frisch,Ananas,FRUIT,Category mapping and preparation normalization
+13880,Ananassaft,Früchte/Fruchtsäfte,Ananassaft,DRINKS,Category mapping and preparation normalization
+1049,"Apfel, gedünstet, abgetropft (ohne Zugabe von Zucker)",Früchte/Früchte gekocht (inkl. Konserven),Apfel,FRUIT,Category mapping and preparation normalization
+435,"Apfel, geschält, getrocknet",Früchte/Früchte getrocknet,"Apfel, getrocknet",FRUIT,Category mapping and preparation normalization
+378,"Apfel, roh",Früchte/Früchte frisch,Apfel,FRUIT,Category mapping and preparation normalization
+627,"Apfelmus, gezuckert (Konserve)",Früchte/Früchte gekocht (inkl. Konserven),Apfelmus (Konserve),FRUIT,Category mapping and preparation normalization
+628,"Apfelmus, ungezuckert (Konserve)",Früchte/Früchte gekocht (inkl. Konserven),Apfelmus (Konserve),FRUIT,Category mapping and preparation normalization
+568,Apfelsaft,Früchte/Fruchtsäfte;Alkoholfreie Getränke/Frucht- und Gemüsesäfte,Apfelsaft,DRINKS,Category mapping and preparation normalization
+1479,"Apfelwähe/-kuchen, hausgemacht, gebacken (mit Blätterteig)","Süssigkeiten/Kuchen, Torten und Cake;Gerichte/Kuchen und Gratins",,,Prepared dish or supplement
+1480,"Apfelwähe/-kuchen, hausgemacht, gebacken (mit Kuchenteig)","Süssigkeiten/Kuchen, Torten und Cake;Gerichte/Kuchen und Gratins",,,Prepared dish or supplement
+512,"Apfelwein, 4 vol%",Alkoholhaltige Getränke/Wein,Apfelwein,DRINKS,Category mapping and preparation normalization
+513,"Apfelwein, 6.2 vol%",Alkoholhaltige Getränke/Wein,Apfelwein,DRINKS,Category mapping and preparation normalization
+554,"Appenzeller, viertelfett",Milch und Milchprodukte/Hartkäse,Appenzeller,DAIRY_EGGS,Category mapping and preparation normalization
+553,"Appenzeller, vollfett",Milch und Milchprodukte/Hartkäse,Appenzeller,DAIRY_EGGS,Category mapping and preparation normalization
+621,"Aprikose in Sirup, Konserve, abgetropft",Früchte/Früchte gekocht (inkl. Konserven),Aprikose in Sirup (Konserve),FRUIT,Category mapping and preparation normalization
+14097,"Aprikose mit Süssungsmittel, Konserve, abgetropft",Früchte/Früchte gekocht (inkl. Konserven),Aprikose mit Süssungsmittel (Konserve),FRUIT,Category mapping and preparation normalization
+1051,"Aprikose, gedünstet, abgetropft (ohne Zugabe von Zucker)",Früchte/Früchte gekocht (inkl. Konserven),Aprikose,FRUIT,Category mapping and preparation normalization
+469,"Aprikose, getrocknet",Früchte/Früchte getrocknet,"Aprikose, getrocknet",FRUIT,Category mapping and preparation normalization
+379,"Aprikose, roh",Früchte/Früchte frisch,Aprikose,FRUIT,Category mapping and preparation normalization
+1481,"Aprikosenwähe/-kuchen, hausgemacht, gebacken (mit Blätterteig)","Süssigkeiten/Kuchen, Torten und Cake;Gerichte/Kuchen und Gratins",,,Prepared dish or supplement
+1482,"Aprikosenwähe/-kuchen, hausgemacht, gebacken (mit Kuchenteig)","Süssigkeiten/Kuchen, Torten und Cake;Gerichte/Kuchen und Gratins",,,Prepared dish or supplement
+13449,"Artischocken, Herz, abgetropft (Konserve)",Gemüse/Gemüse gekocht (inkl. Konserven),"Artischocken, Herz (Konserve)",VEGETABLES,Category mapping and preparation normalization
+1653,"Aubergine, gedämpft (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Aubergine,VEGETABLES,Category mapping and preparation normalization
+1003,"Aubergine, gedünstet (ohne Zugabe von Fett und Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Aubergine,VEGETABLES,Category mapping and preparation normalization
+349,"Aubergine, roh",Gemüse/Gemüse frisch,Aubergine,VEGETABLES,Category mapping and preparation normalization
+1659,"Auberginen-Piccata, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1658,"Auberginenscheiben, paniert, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+10353,Aufschnitt (Durchschnitt),Fleisch- und Wurstwaren/Brühwurstware,Aufschnitt,MEAT_FISH,Category mapping and preparation normalization
+380,"Avocado, roh","Nüsse, Samen und Ölfrüchte",Avocado,FRUIT,"Fresh avocado is bought with produce, not pantry nuts"
+763,"Bäckerhefe, gepresst",Verschiedenes/Hefe;Verschiedenes/Backzutaten,"Bäckerhefe, gepresst",PANTRY,Category mapping and preparation normalization
+13455,Balsamicoessig,"Verschiedenes/Salz, Gewürze und Aromen",Balsamicoessig,SPICES_SAUCES,Category mapping and preparation normalization
+1577,"Bami Goreng, zubereitet",Gerichte/Asiatische Gerichte,,,Prepared dish or supplement
+740,"Banane, gedörrt",Früchte/Früchte getrocknet,"Banane, gedörrt",FRUIT,Category mapping and preparation normalization
+741,"Banane, getrocknet",Früchte/Früchte getrocknet,"Banane, getrocknet",FRUIT,Category mapping and preparation normalization
+381,"Banane, roh",Früchte/Früchte frisch,Banane,FRUIT,Category mapping and preparation normalization
+13937,Barbecue Grillsauce,Verschiedenes/Saucen,Barbecue Grillsauce,SPICES_SAUCES,Category mapping and preparation normalization
+464,"Basilikum, roh",Gemüse/Kräuter,Basilikum,VEGETABLES,Category mapping and preparation normalization
+1248,Basler Leckerli,Süssigkeiten/Guetzli,Basler Leckerli,SWEETS_SNACKS,Category mapping and preparation normalization
+1268,Bauernbrot,"Brote, Flocken und Frühstückscerealien/Brote und Brotwaren",Bauernbrot,BAKERY,Category mapping and preparation normalization
+787,Bauernschüblig,Fleisch- und Wurstwaren/Rohwurstware,Bauernschüblig,MEAT_FISH,Category mapping and preparation normalization
+271,Baumnuss,"Nüsse, Samen und Ölfrüchte",Baumnuss,PANTRY,Category mapping and preparation normalization
+831,Baumnussbrot,"Brote, Flocken und Frühstückscerealien/Brote und Brotwaren",Baumnussbrot,BAKERY,Category mapping and preparation normalization
+13402,Baumnussöl,Fette und Öle/Öle,Baumnussöl,SPICES_SAUCES,Category mapping and preparation normalization
+12981,"Béchamelsauce, hausgemacht",Verschiedenes/Saucen,Béchamelsauce,SPICES_SAUCES,Category mapping and preparation normalization
+1122,"Beeren (Durchschnitt), gekocht (ohne Zugabe von Zucker)",Früchte/Früchte gekocht (inkl. Konserven),Beeren,FRUIT,Category mapping and preparation normalization
+1119,"Beeren (Durchschnitt), roh",Früchte/Früchte frisch,Beeren,FRUIT,Category mapping and preparation normalization
+851,Berliner,Süssigkeiten/Sonstige süsse Backwaren,Berliner,SWEETS_SNACKS,Category mapping and preparation normalization
+1211,Berner Alpkäse,Milch und Milchprodukte/Hartkäse,Berner Alpkäse,DAIRY_EGGS,Category mapping and preparation normalization
+1212,Berner Hobelkäse,Milch und Milchprodukte/Hartkäse,Berner Hobelkäse,DAIRY_EGGS,Category mapping and preparation normalization
+790,Berner Zungenwurst,Fleisch- und Wurstwaren/Brühwurstware,Berner Zungenwurst,MEAT_FISH,Category mapping and preparation normalization
+859,Biber (Mandel- und/oder Haselnussfüllung),Süssigkeiten/Sonstige süsse Backwaren,Biber,SWEETS_SNACKS,Category mapping and preparation normalization
+1183,Bier Panache (Durchschnitt),Alkoholhaltige Getränke/Bier,Bier Panache,DRINKS,Category mapping and preparation normalization
+13420,"Bier, alkoholfrei",Alkoholhaltige Getränke/Bier,"Bier, alkoholfrei",DRINKS,Category mapping and preparation normalization
+816,"Bier, Lager",Alkoholhaltige Getränke/Bier,"Bier, Lager",DRINKS,Category mapping and preparation normalization
+839,"Bierhefe, getrocknet",Speziallebensmittel/Supplemente;Verschiedenes/Hefe,,,Prepared dish or supplement
+789,Bierwurst,Fleisch- und Wurstwaren/Brühwurstware,Bierwurst,MEAT_FISH,Category mapping and preparation normalization
+1198,"Birchermüesli, zubereitet (ungezuckert)",Gerichte/Müesli und Brei,,,Prepared dish or supplement
+620,"Birne in Sirup, Konserve, abgetropft",Früchte/Früchte gekocht (inkl. Konserven),Birne in Sirup (Konserve),FRUIT,Category mapping and preparation normalization
+14098,"Birne mit Süssungsmittel, Konserve, abgetropft",Früchte/Früchte gekocht (inkl. Konserven),Birne mit Süssungsmittel (Konserve),FRUIT,Category mapping and preparation normalization
+1050,"Birne, gedünstet, abgetropft (ohne Zugabe von Zucker)",Früchte/Früchte gekocht (inkl. Konserven),Birne,FRUIT,Category mapping and preparation normalization
+433,"Birne, getrocknet",Früchte/Früchte getrocknet,"Birne, getrocknet",FRUIT,Category mapping and preparation normalization
+382,"Birne, roh",Früchte/Früchte frisch,Birne,FRUIT,Category mapping and preparation normalization
+13956,Birnendicksaft,Süssigkeiten/Zucker und Süssstoffe,Birnendicksaft,PANTRY,Category mapping and preparation normalization
+562,Birnensaft,Früchte/Fruchtsäfte;Alkoholfreie Getränke/Frucht- und Gemüsesäfte,Birnensaft,DRINKS,Category mapping and preparation normalization
+1483,"Birnenwähe/-kuchen, hausgemacht, gebacken (mit Blätterteig)","Süssigkeiten/Kuchen, Torten und Cake;Gerichte/Kuchen und Gratins",,,Prepared dish or supplement
+1484,"Birnenwähe/-kuchen, hausgemacht, gebacken (mit Kuchenteig)","Süssigkeiten/Kuchen, Torten und Cake;Gerichte/Kuchen und Gratins",,,Prepared dish or supplement
+862,Birnwegge,Süssigkeiten/Sonstige süsse Backwaren,Birnwegge,SWEETS_SNACKS,Category mapping and preparation normalization
+13395,"Blanc battu, nature, mager",Milch und Milchprodukte/Frischkäse und Quark,"Blanc battu, nature",DAIRY_EGGS,Category mapping and preparation normalization
+13445,"Blätterteig (mit pflanzichem Fett), ungebacken","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teige",Blätterteig,CHILLED,Category mapping and preparation normalization
+904,"Blätterteig, hausgemacht (Butter), ungebacken","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teige",Blätterteig,CHILLED,Category mapping and preparation normalization
+905,"Blätterteig, hausgemacht (mit pflanzlichem Fett), ungebacken","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teige",Blätterteig,CHILLED,Category mapping and preparation normalization
+928,Blätterteigstängel,Salzige Snacks/Blätterteiggebäcke,Blätterteigstängel,SWEETS_SNACKS,Category mapping and preparation normalization
+1165,"Blattgemüse (Durchschnitt exkl. Salate), gedämpft (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Blattgemüse,VEGETABLES,Category mapping and preparation normalization
+1166,"Blattgemüse (Durchschnitt exkl. Salate), gedünstet (ohne Zugabe von Salz und Fett)",Gemüse/Gemüse gekocht (inkl. Konserven),Blattgemüse,VEGETABLES,Category mapping and preparation normalization
+1164,"Blattgemüse (Durchschnitt exkl. Salate), gekocht (ohne Zugabe von Salz und Fett)",Gemüse/Gemüse gekocht (inkl. Konserven),Blattgemüse,VEGETABLES,Category mapping and preparation normalization
+1127,"Blattsalat (Durchschnitt), roh",Gemüse/Gemüse frisch,Blattsalat,VEGETABLES,Category mapping and preparation normalization
+1191,Blauschimmelkäse (Durchschnitt),Milch und Milchprodukte/Hartkäse,Blauschimmelkäse,DAIRY_EGGS,Category mapping and preparation normalization
+1004,"Blumenkohl, gedämpft (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Blumenkohl,VEGETABLES,Category mapping and preparation normalization
+350,"Blumenkohl, roh",Gemüse/Gemüse frisch,Blumenkohl,VEGETABLES,Category mapping and preparation normalization
+778,Blutwurst,Fleisch- und Wurstwaren/Kochwurstware,Blutwurst,MEAT_FISH,Category mapping and preparation normalization
+13388,"Bohne (alle Arten), gekocht (ohne Zugabe von Fett und Salz)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Hülsenfrüchte","Bohne, getrocknet",PANTRY,Category mapping and preparation normalization
+13387,"Bohne (alle Arten), getrocknet","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Hülsenfrüchte","Bohne, getrocknet",PANTRY,Category mapping and preparation normalization
+1009,"Bohne, grün, gedämpft (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),"Bohne, grün",VEGETABLES,Category mapping and preparation normalization
+473,"Bohne, grün, getrocknet",Gemüse/Gemüse getrocknet,"Bohne, grün, getrocknet",VEGETABLES,Category mapping and preparation normalization
+353,"Bohne, grün, roh",Gemüse/Gemüse frisch,"Bohne, grün",VEGETABLES,Category mapping and preparation normalization
+653,Bolognaisesauce,Verschiedenes/Saucen,Bolognaisesauce,SPICES_SAUCES,Category mapping and preparation normalization
+668,"Bouillon, Fleisch, zubereitet",Gerichte/Eintöpfe und Suppen,,,Prepared dish or supplement
+665,"Bouillon, Geflügel, zubereitet",Gerichte/Eintöpfe und Suppen,,,Prepared dish or supplement
+664,"Bouillon, Gemüse, zubereitet",Gerichte/Eintöpfe und Suppen,,,Prepared dish or supplement
+642,Branchli (Milchschokolade mit Haselnusscrèmefüllung),Süssigkeiten/Schokolade und Kakaoerzeugnisse,Branchli,SWEETS_SNACKS,Category mapping and preparation normalization
+518,"Branntwein aus Getreide, 40 vol% (z.B. Whisky)",Alkoholhaltige Getränke/Spirituosen,Branntwein aus Getreide,DRINKS,Category mapping and preparation normalization
+519,"Branntwein aus Wein (z.B.Cognac, Brandy)",Alkoholhaltige Getränke/Spirituosen,Branntwein aus Wein,DRINKS,Category mapping and preparation normalization
+520,Branntwein aus Zuckerrohr (z.B. Rum),Alkoholhaltige Getränke/Spirituosen,Branntwein aus Zuckerrohr,DRINKS,Category mapping and preparation normalization
+50,Bratbutter,Fette und Öle/Fette,Bratbutter,DAIRY_EGGS,Category mapping and preparation normalization
+650,"Bratensauce, gebunden",Verschiedenes/Saucen,"Bratensauce, gebunden",SPICES_SAUCES,Category mapping and preparation normalization
+651,"Bratensauce, klar",Verschiedenes/Saucen,"Bratensauce, klar",SPICES_SAUCES,Category mapping and preparation normalization
+705,Bresaola,Fleisch- und Wurstwaren/Rohwurstware,Bresaola,MEAT_FISH,Category mapping and preparation normalization
+616,"Brie, Rahm",Milch und Milchprodukte/Weichkäse,"Brie, Rahm",DAIRY_EGGS,Category mapping and preparation normalization
+613,"Brie, vollfett",Milch und Milchprodukte/Weichkäse,Brie,DAIRY_EGGS,Category mapping and preparation normalization
+1005,"Broccoli, gedämpft (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Broccoli,VEGETABLES,Category mapping and preparation normalization
+351,"Broccoli, roh",Gemüse/Gemüse frisch,Broccoli,VEGETABLES,Category mapping and preparation normalization
+383,"Brombeere, roh",Früchte/Früchte frisch,Brombeere,FRUIT,Category mapping and preparation normalization
+1485,"Brombeerwähe/-kuchen, hausgemacht (mit süssem Mürbeteig)","Süssigkeiten/Kuchen, Torten und Cake;Gerichte/Kuchen und Gratins",,,Prepared dish or supplement
+1594,"Brombeerwähe/-kuchen, hausgemacht, gebacken (mit Blätterteig)","Süssigkeiten/Kuchen, Torten und Cake;Gerichte/Kuchen und Gratins",,,Prepared dish or supplement
+1596,"Brombeerwähe/-kuchen, hausgemacht, gebacken (mit Kuchenteig)","Süssigkeiten/Kuchen, Torten und Cake;Gerichte/Kuchen und Gratins",,,Prepared dish or supplement
+10446,Brot (Durchschnitt),"Brote, Flocken und Frühstückscerealien/Brote und Brotwaren",Brot,BAKERY,Category mapping and preparation normalization
+1112,Brühwürste geräuchert (Durchschnitt),Fleisch- und Wurstwaren/Brühwurstware,Brühwürste geräuchert,MEAT_FISH,Category mapping and preparation normalization
+1113,Brühwürste ungeräuchert (Durchschnitt),Fleisch- und Wurstwaren/Brühwurstware,Brühwürste ungeräuchert,MEAT_FISH,Category mapping and preparation normalization
+371,"Brunnenkresse, roh",Gemüse/Gemüse frisch,Brunnenkresse,VEGETABLES,Category mapping and preparation normalization
+864,"Brunsli, hausgemacht",Süssigkeiten/Guetzli,Brunsli,SWEETS_SNACKS,Category mapping and preparation normalization
+421,"Buchweizen, Korn geschält","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Sonstige Getreideprodukte","Buchweizen, Korn geschält",PANTRY,Category mapping and preparation normalization
+420,Buchweizenmehl,"Getreideprodukte, Hülsenfrüchte und Kartoffeln/Mehle und Stärke",Buchweizenmehl,PANTRY,Category mapping and preparation normalization
+669,Bündner Gerstensuppe,Gerichte/Eintöpfe und Suppen,,,Prepared dish or supplement
+13461,Burger mit Fisch,Gerichte/Fast Food,,,Prepared dish or supplement
+13460,Burger mit Poulet,Gerichte/Fast Food,,,Prepared dish or supplement
+14115,"Burger, vegan aus Soja-oder Erbsenprotein, roh","Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Alternativen zu Fleisch, Fleischwaren, Fisch oder Ei","Burger, vegan aus Soja-oder Erbsenprotein",CHILLED,Category mapping and preparation normalization
+842,Bürli (halbweiss),"Brote, Flocken und Frühstückscerealien/Brote und Brotwaren",Bürli,BAKERY,Category mapping and preparation normalization
+14297,"Butter, gesalzen",Fette und Öle/Fette,"Butter, gesalzen",DAIRY_EGGS,Category mapping and preparation normalization
+836,"Buttergipfeli, hell","Brote, Flocken und Frühstückscerealien/Brote und Brotwaren","Buttergipfeli, hell",BAKERY,Category mapping and preparation normalization
+834,"Buttergipfeli, Vollkorn","Brote, Flocken und Frühstückscerealien/Brote und Brotwaren","Buttergipfeli, Vollkorn",BAKERY,Category mapping and preparation normalization
+529,Buttermilch,Milch und Milchprodukte/Milch- und Joghurtgetränke,Buttermilch,DAIRY_EGGS,Category mapping and preparation normalization
+822,Butterweggli,"Brote, Flocken und Frühstückscerealien/Brote und Brotwaren",Butterweggli,BAKERY,Category mapping and preparation normalization
+820,Butterzopf,"Brote, Flocken und Frühstückscerealien/Brote und Brotwaren",Butterzopf,BAKERY,Category mapping and preparation normalization
+1460,"Butterzopf, Vollkorn","Brote, Flocken und Frühstückscerealien/Brote und Brotwaren","Butterzopf, Vollkorn",BAKERY,Category mapping and preparation normalization
+1188,"Café crème, ungezuckert",Alkoholfreie Getränke/Kaffee,Café crème,DRINKS,Category mapping and preparation normalization
+877,Cake Financier,"Süssigkeiten/Kuchen, Torten und Cake",Cake Financier,SWEETS_SNACKS,Category mapping and preparation normalization
+901,"Cake, nature ""Gleichschwer"", hausgemacht","Süssigkeiten/Kuchen, Torten und Cake","Cake, nature ""Gleichschwer""",SWEETS_SNACKS,Category mapping and preparation normalization
+10486,Calimocho (Rotwein mit Cola),Alkoholhaltige Getränke/Sonstige alkoholische Getränke,Calimocho,DRINKS,Category mapping and preparation normalization
+622,"Camembert, halbfett",Milch und Milchprodukte/Weichkäse,Camembert,DAIRY_EGGS,Category mapping and preparation normalization
+619,"Camembert, Rahm",Milch und Milchprodukte/Weichkäse,"Camembert, Rahm",DAIRY_EGGS,Category mapping and preparation normalization
+614,"Camembert, vollfett",Milch und Milchprodukte/Weichkäse,Camembert,DAIRY_EGGS,Category mapping and preparation normalization
+1644,"Cannelloni mit Fleischfüllung, zubereitet",Gerichte/Italienische Gerichte,,,Prepared dish or supplement
+1646,"Cannelloni mit Spinat-Ricotta-Füllung, zubereitet",Gerichte/Italienische Gerichte,,,Prepared dish or supplement
+1121,"Cappuccino (ohne Schokoladenpulver), ungezuckert",Milch und Milchprodukte/Milch- und Joghurtgetränke;Alkoholfreie Getränke/Kaffee,Cappuccino,DRINKS,Category mapping and preparation normalization
+1692,"Capuns, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+275,Cashewnuss,"Nüsse, Samen und Ölfrüchte",Cashewnuss,PANTRY,Category mapping and preparation normalization
+1081,Cervelat,Fleisch- und Wurstwaren/Brühwurstware,Cervelat,MEAT_FISH,Category mapping and preparation normalization
+629,Champignon (Konserve),Gemüse/Pilze,Champignon (Konserve),VEGETABLES,Category mapping and preparation normalization
+1037,"Champignon, gedünstet (ohne Zugabe von Fett und Salz)",Gemüse/Pilze,Champignon,VEGETABLES,Category mapping and preparation normalization
+375,"Champignon, roh",Gemüse/Pilze,Champignon,VEGETABLES,Category mapping and preparation normalization
+14024,Cheeseburger,Gerichte/Fast Food,,,Prepared dish or supplement
+13457,Chia-Samen,"Nüsse, Samen und Ölfrüchte",Chia-Samen,PANTRY,Category mapping and preparation normalization
+1006,"Chicorée, gedämpft (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Chicorée,VEGETABLES,Category mapping and preparation normalization
+447,"Chicorée, roh",Gemüse/Gemüse frisch,Chicorée,VEGETABLES,Category mapping and preparation normalization
+1648,"Chili con carne, zubereitet",Gerichte/Eintöpfe und Suppen,,,Prepared dish or supplement
+1007,"Chinakohl, gedünstet (ohne Zugabe von Fett und Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Chinakohl,VEGETABLES,Category mapping and preparation normalization
+437,"Chinakohl, roh",Gemüse/Gemüse frisch,Chinakohl,VEGETABLES,Category mapping and preparation normalization
+867,"Chräbeli (Anisgebäck), hausgemacht",Süssigkeiten/Guetzli,Chräbeli,SWEETS_SNACKS,Category mapping and preparation normalization
+458,"Cicorino rot, roh",Gemüse/Gemüse frisch,Cicorino rot,VEGETABLES,Category mapping and preparation normalization
+1683,"Cocktailsauce mit Rapsöl-Mayonnaise, hausgemacht",Verschiedenes/Saucen,Cocktailsauce mit Rapsöl-Mayonnaise,SPICES_SAUCES,Category mapping and preparation normalization
+498,"Colagetränk, gezuckert",Alkoholfreie Getränke/Süssgetränke,Colagetränk,DRINKS,Category mapping and preparation normalization
+499,"Colagetränk, mit Süssstoffen",Alkoholfreie Getränke/Süssgetränke energievermindert,"Colagetränk, mit Süssstoffen",DRINKS,Category mapping and preparation normalization
+1573,"Coleslaw Salat, zubereitet",Gerichte/Salate,,,Prepared dish or supplement
+14008,"Cookie, Schokolade",Süssigkeiten/Guetzli,"Cookie, Schokolade",SWEETS_SNACKS,Category mapping and preparation normalization
+715,Coppa,Fleisch- und Wurstwaren/Rohwurstware,Coppa,MEAT_FISH,Category mapping and preparation normalization
+1649,"Cordon bleu aus Kalbsplätzli, gebraten",Fleisch und Innereien/Kalb,,,Prepared dish stored outside the source Gerichte category
+14290,"Cordon bleu aus Poulet, gebraten",Fleisch und Innereien/Geflügel,,,Prepared dish stored outside the source Gerichte category
+1650,"Cordon bleu aus Schweinsplätzli, gebraten",Fleisch und Innereien/Schwein,,,Prepared dish stored outside the source Gerichte category
+13959,Cornet Glace,Süssigkeiten/Glacen auf Milchbasis,Cornet Glace,FROZEN,Category mapping and preparation normalization
+940,Cornflakes,"Brote, Flocken und Frühstückscerealien/Müeslimischungen und Frühstückscerealien",Cornflakes,PANTRY,Category mapping and preparation normalization
+14144,Cornflakes mit Zucker glasiert,"Brote, Flocken und Frühstückscerealien/Müeslimischungen und Frühstückscerealien",Cornflakes mit Zucker glasiert,PANTRY,Category mapping and preparation normalization
+758,Cotechino,Fleisch- und Wurstwaren/Rohwurstware,Cotechino,MEAT_FISH,Category mapping and preparation normalization
+1093,Cotto (Fleischerzeugnis),Fleisch- und Wurstwaren/Kochwurstware,Cotto,MEAT_FISH,Category mapping and preparation normalization
+14191,"Couscous-Körner (vorgekochtes Hartweizengriess), gekocht (ohne Zugabe von Fett und Salz)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Sonstige Getreideprodukte",Couscous,PANTRY,Common grocery name
+950,"Cracker, Salzgebäck, Apérogebäck",Salzige Snacks/Salzsticks und Bretzel,"Cracker, Salzgebäck, Apérogebäck",SWEETS_SNACKS,Category mapping and preparation normalization
+924,Crèmeschnitte,Süssigkeiten/Sonstige süsse Backwaren,Crèmeschnitte,SWEETS_SNACKS,Category mapping and preparation normalization
+1489,"Crêpes mit Camembert, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1491,"Crêpes mit Champignonfüllung, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1493,"Crêpes mit Gemüsefüllung, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1494,"Crêpes mit Nutella, zubereitet",Gerichte/Sonstige süsse Gerichte,,,Prepared dish or supplement
+1495,"Crêpes mit Schinken, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1496,"Crêpes mit Speck, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1488,"Crêpes mit Zimt und Zucker, zubereitet",Gerichte/Sonstige süsse Gerichte,,,Prepared dish or supplement
+1487,"Crêpes nature, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1498,"Crevettencocktail, zubereitet",Gerichte/Salate,,,Prepared dish or supplement
+14056,Croque Monsieur,Gerichte/Sandwiches,,,Prepared dish or supplement
+384,"Dattel, getrocknet",Früchte/Früchte getrocknet,"Dattel, getrocknet",FRUIT,Category mapping and preparation normalization
+1041,"Dinkelmehl, Ruch, Typ 1100","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Mehle und Stärke","Dinkelmehl, Ruch",PANTRY,Category mapping and preparation normalization
+1042,"Dinkelmehl, Vollkorn, Typ 1900","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Mehle und Stärke","Dinkelmehl, Vollkorn",PANTRY,Category mapping and preparation normalization
+1043,"Dinkelmehl, weiss, Typ 550","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Mehle und Stärke","Dinkelmehl, weiss",PANTRY,Category mapping and preparation normalization
+589,Distelöl,Fette und Öle/Öle,Distelöl,SPICES_SAUCES,Category mapping and preparation normalization
+14233,Donut mit Schokoladen-Glasur,Süssigkeiten/Sonstige süsse Backwaren,Donut mit Schokoladen-Glasur,SWEETS_SNACKS,Category mapping and preparation normalization
+798,"Doppelrahm, pasteurisiert",Fette und Öle/Rahm,Doppelrahm,DAIRY_EGGS,Category mapping and preparation normalization
+14068,"Dörrbohne, eingeweicht, gedämpft (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),"Bohne, grün, getrocknet",VEGETABLES,Rehydrated dried green bean is the same grocery
+13350,"Dorsch, Filet, gedämpft (ohne Zusatz von Fett und Salz)",Fisch/Meeresfische,"Dorsch, Filet",MEAT_FISH,Category mapping and preparation normalization
+285,"Dorsch, roh",Fisch/Meeresfische,Dorsch,MEAT_FISH,Category mapping and preparation normalization
+10535,Dulce de Leche,Süssigkeiten/Konfitüren und süsse Brotaufstriche,Dulce de Leche,SWEETS_SNACKS,Category mapping and preparation normalization
+14160,"Edamame (unreife Sojabohne), geschält, gefroren",Gemüse/Gemüse tiefgekühlt,"Edamame, gefroren",FROZEN,Category mapping and preparation normalization
+14301,"Edelkastanie, geröstet","Nüsse, Samen und Ölfrüchte",Edelkastanie,PANTRY,Category mapping and preparation normalization
+272,"Edelkastanie, roh","Nüsse, Samen und Ölfrüchte",Edelkastanie,PANTRY,Category mapping and preparation normalization
+765,"Egli, roh",Fisch/Süsswasserfische,Egli,MEAT_FISH,Category mapping and preparation normalization
+517,"Eierlikör, 16.5 vol%",Alkoholhaltige Getränke/Sonstige alkoholische Getränke,Eierlikör,DRINKS,Category mapping and preparation normalization
+1502,"Eieromeletten mit Käse, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1501,"Eieromeletten mit Schinken, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1503,"Eieromeletten mit Speck, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1500,"Eieromeletten, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1038,"Eierschwamm, gedünstet (ohne Zugabe von Fett und Salz)",Gemüse/Pilze,Eierschwamm,VEGETABLES,Category mapping and preparation normalization
+376,"Eierschwamm, roh",Gemüse/Pilze,Eierschwamm,VEGETABLES,Category mapping and preparation normalization
+459,"Eisbergsalat, roh",Gemüse/Gemüse frisch,Eisbergsalat,VEGETABLES,Category mapping and preparation normalization
+804,"Eistee, gezuckert",Alkoholfreie Getränke/Süssgetränke;Alkoholfreie Getränke/Tee,Eistee,DRINKS,Category mapping and preparation normalization
+555,"Emmentaler, vollfett",Milch und Milchprodukte/Hartkäse,Emmentaler,DAIRY_EGGS,Category mapping and preparation normalization
+467,"Endivie, roh",Gemüse/Gemüse frisch,Endivie,VEGETABLES,Category mapping and preparation normalization
+13436,"Energy Drink mit Koffein, Taurin und Vitaminen mit Süssstoffen",Alkoholfreie Getränke/Süssgetränke energievermindert,"Energy Drink mit Koffein, Taurin und Vitaminen mit Süssstoffen",DRINKS,Category mapping and preparation normalization
+13465,"Energy Drink mit Koffein, Taurin und Vitaminen, gezuckert",Alkoholfreie Getränke/Süssgetränke,"Energy Drink mit Koffein, Taurin und Vitaminen",DRINKS,Category mapping and preparation normalization
+902,Engadiner Nusstorte,"Süssigkeiten/Kuchen, Torten und Cake",Engadiner Nusstorte,SWEETS_SNACKS,Category mapping and preparation normalization
+630,Erbse (Konserve),Gemüse/Gemüse gekocht (inkl. Konserven),Erbse (Konserve),VEGETABLES,Category mapping and preparation normalization
+1011,"Erbse (Konserve), aufgewärmt (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Erbse (Konserve),VEGETABLES,Category mapping and preparation normalization
+1010,"Erbse, grün, gedämpft (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),"Erbse, grün",VEGETABLES,Category mapping and preparation normalization
+369,"Erbse, grün, roh",Gemüse/Gemüse frisch,"Erbse, grün",VEGETABLES,Category mapping and preparation normalization
+14219,"Erbse, grün, tiefgekühlt",Gemüse/Gemüse tiefgekühlt,"Erbse, grün (tiefgekühlt)",FROZEN,Preserve frozen form
+13389,"Erbse, reif, getrocknet","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Hülsenfrüchte","Erbse, reif, getrocknet",PANTRY,Category mapping and preparation normalization
+13390,"Erbse, reif, getrocknet, gekocht (ohne Zusatz von Fett und Salz)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Hülsenfrüchte","Erbse, reif, getrocknet",PANTRY,Category mapping and preparation normalization
+815,Erbsen und Karotten (Konserve),Gemüse/Gemüse gekocht (inkl. Konserven),Erbsen und Karotten (Konserve),VEGETABLES,Category mapping and preparation normalization
+1034,"Erbsen und Karotten (Konserve), aufgewärmt (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Erbsen und Karotten (Konserve),VEGETABLES,Category mapping and preparation normalization
+385,"Erdbeere, roh",Früchte/Früchte frisch,Erdbeere,FRUIT,Category mapping and preparation normalization
+282,Erdnuss,"Nüsse, Samen und Ölfrüchte",Erdnuss,PANTRY,Category mapping and preparation normalization
+681,Erdnuss-Flips,Salzige Snacks/Sonstige salzige Snacks,Erdnuss-Flips,SWEETS_SNACKS,Category mapping and preparation normalization
+14267,Erdnuss mit Schokoladeüberzug,Süssigkeiten/Sonstige Süssigkeiten,Erdnuss mit Schokoladeüberzug,SWEETS_SNACKS,Category mapping and preparation normalization
+14092,"Erdnuss, geröstet, gesalzen","Salzige Snacks/Gesalzene Nüsse, Samen, Kerne","Erdnuss, gesalzen",SWEETS_SNACKS,Category mapping and preparation normalization
+14238,"Erdnuss, geröstet, ohne Salz","Salzige Snacks/Gesalzene Nüsse, Samen, Kerne","Erdnuss, geröstet",SWEETS_SNACKS,Roasted snack nuts
+751,Erdnussbutter,Verschiedenes/Aufstriche,Erdnussbutter,PANTRY,Shelf-stable nut spread
+596,Erdnussöl,Fette und Öle/Öle,Erdnussöl,SPICES_SAUCES,Category mapping and preparation normalization
+1190,"Espresso crème, ungezuckert",Alkoholfreie Getränke/Kaffee,Espresso crème,DRINKS,Category mapping and preparation normalization
+1693,Essig,"Verschiedenes/Salz, Gewürze und Aromen",Essig,SPICES_SAUCES,Category mapping and preparation normalization
+1199,"Essig-Öl-Salatsauce, hausgemacht (mit Rapsöl)",Fette und Öle/Salatsaucen,Essig-Öl-Salatsauce,SPICES_SAUCES,Category mapping and preparation normalization
+14066,"Falafel, frittiert (in HOLL Rapsöl frittiert)",Gerichte/Orientalische Gerichte,,,Prepared dish or supplement
+14060,Fasnachtschüechli,Süssigkeiten/Sonstige süsse Backwaren,Fasnachtschüechli,SWEETS_SNACKS,Category mapping and preparation normalization
+13401,"Federkohl, gedünstet (ohne Zugabe von Salz und Fett)",Gemüse/Gemüse gekocht (inkl. Konserven),Federkohl,VEGETABLES,Category mapping and preparation normalization
+13400,"Federkohl, roh",Gemüse/Gemüse frisch,Federkohl,VEGETABLES,Category mapping and preparation normalization
+387,"Feige, getrocknet",Früchte/Früchte getrocknet,"Feige, getrocknet",FRUIT,Category mapping and preparation normalization
+386,"Feige, roh",Früchte/Früchte frisch,Feige,FRUIT,Category mapping and preparation normalization
+211,"Felche, roh",Fisch/Süsswasserfische,Felche,MEAT_FISH,Category mapping and preparation normalization
+1008,"Fenchel, gedämpft (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Fenchel,VEGETABLES,Category mapping and preparation normalization
+352,"Fenchel, roh",Gemüse/Gemüse frisch,Fenchel,VEGETABLES,Category mapping and preparation normalization
+1269,Fermentierter Teig,"Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teige",Fermentierter Teig,CHILLED,Category mapping and preparation normalization
+13345,"Fisch (Durchschnitt), Filet, gedämpft (ohne Zusatz von Fett und Salz)",Fisch,"Fisch, Filet",MEAT_FISH,Category mapping and preparation normalization
+1098,"Fisch (Durchschnitt), roh",Fisch/Süsswasserfische;Fisch/Meeresfische,Fisch,MEAT_FISH,Category mapping and preparation normalization
+1168,"Fischstäbchen (paniert und vorfritiert), gebraten in HOLL-Rapsöl",Fisch/Meeresfische,Fischstäbchen,MEAT_FISH,Category mapping and preparation normalization
+1169,"Fischstäbchen (paniert und vorfritiert), im Ofen gebacken (ohne Zugabe von Fett)",Fisch/Meeresfische,Fischstäbchen,MEAT_FISH,Category mapping and preparation normalization
+773,"Fischstäbchen, paniert und vorfritiert",Fisch/Meeresfische,Fischstäbchen,MEAT_FISH,Category mapping and preparation normalization
+1504,"Flammkuchen, gebacken",Gerichte/Kuchen und Gratins,,,Prepared dish or supplement
+14208,"Flammkuchenteig, gebacken","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teige",Flammkuchenteig,CHILLED,Category mapping and preparation normalization
+13419,"Flammkuchenteig, ungebacken","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teige",Flammkuchenteig,CHILLED,Category mapping and preparation normalization
+1111,"Fleisch (Durchschnitt exkl. Innereien), roh",Fleisch und Innereien,Fleisch,MEAT_FISH,Category mapping and preparation normalization
+1084,Fleischkäse,Fleisch- und Wurstwaren/Brühwurstware,Fleischkäse,MEAT_FISH,Category mapping and preparation normalization
+1664,"Fleischlasagne, zubereitet",Gerichte/Italienische Gerichte,,,Prepared dish or supplement
+14007,Florentiner,Süssigkeiten/Guetzli,Florentiner,SWEETS_SNACKS,Category mapping and preparation normalization
+13351,"Flunder, Filet, gedämpft (ohne Zusatz von Fett und Salz)",Fisch/Meeresfische,"Flunder, Filet",MEAT_FISH,Category mapping and preparation normalization
+481,"Flunder, roh",Fisch/Meeresfische,Flunder,MEAT_FISH,Category mapping and preparation normalization
+797,"Fondue klassisch, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1476,"Fondue mit Apfelwein, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1475,"Fondue moitié-moitié, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+13349,"Forelle, ganz, gekocht (ohne Zusatz von Fett und Salz)",Fisch/Süsswasserfische,"Forelle, ganz",MEAT_FISH,Category mapping and preparation normalization
+13976,"Forelle, geräuchert",Fisch/Süsswasserfische,"Forelle, geräuchert",MEAT_FISH,Category mapping and preparation normalization
+289,"Forelle, roh",Fisch/Süsswasserfische,Forelle,MEAT_FISH,Category mapping and preparation normalization
+1515,Fotzelschnitte ungezuckert,Gerichte/Sonstige süsse Gerichte,,,Prepared dish or supplement
+536,Freiburger Vacherin,Milch und Milchprodukte/Hartkäse,Freiburger Vacherin,DAIRY_EGGS,Category mapping and preparation normalization
+567,"Frischkäse, Doppelrahm",Milch und Milchprodukte/Frischkäse und Quark,"Frischkäse, Doppelrahm",DAIRY_EGGS,Category mapping and preparation normalization
+14207,"Frischkäsezubereitung zum Streichen (rund 20% Fett), nature",Milch und Milchprodukte/Käseerzeugnisse,"Frischkäsezubereitung zum Streichen, nature",DAIRY_EGGS,Category mapping and preparation normalization
+775,"Fruchtcocktail in Sirup, Konserve, abgetropft",Früchte/Früchte gekocht (inkl. Konserven),Fruchtcocktail in Sirup (Konserve),FRUIT,Category mapping and preparation normalization
+777,"Fruchtcocktail mit Süssungsmittel, Konserve, abgetropft",Früchte/Früchte gekocht (inkl. Konserven),Fruchtcocktail mit Süssungsmittel (Konserve),FRUIT,Category mapping and preparation normalization
+1124,"Früchte (Durchschnitt), gekocht (ohne Zugabe von Zucker)",Früchte/Früchte gekocht (inkl. Konserven),Früchte,FRUIT,Category mapping and preparation normalization
+1120,"Früchte (Durchschnitt), getrocknet",Früchte/Früchte getrocknet,"Früchte, getrocknet",FRUIT,Category mapping and preparation normalization
+1123,"Früchte (Durchschnitt), roh",Früchte/Früchte frisch,Früchte,FRUIT,Category mapping and preparation normalization
+1131,"Fruchtsaft-Schorle (Durchschnitt, 60% Saft - 40% Wasser), ungezuckert",Alkoholfreie Getränke/Frucht- und Gemüsesäfte,Fruchtsaft-Schorle,DRINKS,Category mapping and preparation normalization
+1130,"Fruchtsaft (Durchschnitt), ungezuckert",Früchte/Fruchtsäfte;Alkoholfreie Getränke/Frucht- und Gemüsesäfte,Fruchtsaft,DRINKS,Category mapping and preparation normalization
+14270,Fruchtwähe/-kuchen,"Süssigkeiten/Kuchen, Torten und Cake",Fruchtwähe/-kuchen,SWEETS_SNACKS,Category mapping and preparation normalization
+10456,"Fruchtwähe/-kuchen (Durchschnitt), hausgemacht","Süssigkeiten/Kuchen, Torten und Cake;Gerichte/Kuchen und Gratins",,,Prepared dish or supplement
+10453,"Fruchtwähe/-kuchen mit Blätterteig (Durchschnitt), hausgemacht","Süssigkeiten/Kuchen, Torten und Cake;Gerichte/Kuchen und Gratins",,,Prepared dish or supplement
+10454,"Fruchtwähe/-kuchen mit Kuchenteig (Durchschnitt), hausgemacht","Süssigkeiten/Kuchen, Torten und Cake;Gerichte/Kuchen und Gratins",,,Prepared dish or supplement
+10455,Fruchtwähe/-kuchen mit süssem Mürbeteig (Durchschnitt),"Süssigkeiten/Kuchen, Torten und Cake;Gerichte/Kuchen und Gratins",,,Prepared dish or supplement
+14061,"Frühlingsrolle, frittiert",Gerichte/Asiatische Gerichte,,,Prepared dish or supplement
+817,Fünfkornbier,Alkoholhaltige Getränke/Bier,Fünfkornbier,DRINKS,Category mapping and preparation normalization
+14293,"Garnele, geschält, gekocht","Fisch/Meeresfrüchte, Krusten- und Schalentiere",Garnele,MEAT_FISH,Category mapping and preparation normalization
+766,"Garnele, geschält, roh (frisch oder tiefgekuhlt)","Fisch/Meeresfrüchte, Krusten- und Schalentiere",Garnele,MEAT_FISH,Category mapping and preparation normalization
+14002,Gazpacho,Gerichte/Eintöpfe und Suppen,,,Prepared dish or supplement
+1100,"Geflügelfleisch (Durchschnitt exkl. Innereien), roh",Fleisch und Innereien/Geflügel,Geflügelfleisch,MEAT_FISH,Category mapping and preparation normalization
+1109,"Geflügelfleisch mit Haut (Durchschnitt), roh",Fleisch und Innereien/Geflügel,Geflügelfleisch mit Haut,MEAT_FISH,Category mapping and preparation normalization
+1108,"Geflügelfleisch ohne Haut (Durchschnitt exkl. Innereien), roh",Fleisch und Innereien/Geflügel,Geflügelfleisch ohne Haut,MEAT_FISH,Category mapping and preparation normalization
+1092,Geflügellyoner,Fleisch- und Wurstwaren/Brühwurstware,Geflügellyoner,MEAT_FISH,Category mapping and preparation normalization
+13317,"Gehacktes (Durchschnitt aus Rind, Kalb, Schwein, Poulet), gebraten (ohne Zusatz von Fett und Salz)",Fleisch und Innereien,Gehacktes,MEAT_FISH,Category mapping and preparation normalization
+1105,"Gehacktes (Durchschnitt aus Rind, Kalb, Schwein, Poulet), roh",Fleisch und Innereien,Gehacktes,MEAT_FISH,Category mapping and preparation normalization
+14145,"Gehacktes, vegan aus Soja-oder Erbsenprotein, roh","Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Alternativen zu Fleisch, Fleischwaren, Fisch oder Ei","Gehacktes, vegan aus Soja-oder Erbsenprotein",CHILLED,Category mapping and preparation normalization
+14112,"Gehacktes/Geschnetzeltes/Pätzli, vegetarisch aus Mykoprotein, roh","Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Alternativen zu Fleisch, Fleischwaren, Fisch oder Ei","Gehacktes/Geschnetzeltes/Pätzli, vegetarisch aus Mykoprotein",CHILLED,Category mapping and preparation normalization
+14193,"Gemüse (Durchschnitt), gekocht (ohne Zugabe von Salz und Fett)",Gemüse/Gemüse gekocht (inkl. Konserven),Gemüse,VEGETABLES,Category mapping and preparation normalization
+1152,"Gemüse (Durchschnitt), roh",Gemüse/Gemüse frisch,Gemüse,VEGETABLES,Category mapping and preparation normalization
+1580,"Gemüsegratin, gebacken",Gerichte/Kuchen und Gratins,,,Prepared dish or supplement
+1666,"Gemüselasagne, zubereitet",Gerichte/Italienische Gerichte,,,Prepared dish or supplement
+14139,Gepuffter Weizen mit Honig oder andere Zuckerarten,"Brote, Flocken und Frühstückscerealien/Müeslimischungen und Frühstückscerealien",Gepuffter Weizen mit Honig oder andere Zuckerarten,PANTRY,Category mapping and preparation normalization
+14141,Gepufftes oder extrudiertes Getreide mit Kakao oder Schokolade,"Brote, Flocken und Frühstückscerealien/Müeslimischungen und Frühstückscerealien",Gepufftes oder extrudiertes Getreide mit Kakao oder Schokolade,PANTRY,Category mapping and preparation normalization
+739,Gerstenflocken,"Brote, Flocken und Frühstückscerealien/Flocken, Kleie und Keime",Gerstenflocken,PANTRY,Category mapping and preparation normalization
+1587,"Gerstotto, gekocht","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Sonstige Getreideprodukte",,,Prepared dish stored outside the source Gerichte category
+13318,"Geschnetzeltes (Durchschnitt aus Rind, Kalb, Schwein, Geflügel), gebraten (ohne Zusatz von Fett und Salz)",Fleisch und Innereien,Geschnetzeltes,MEAT_FISH,Category mapping and preparation normalization
+1104,"Geschnetzeltes (Durchschnitt aus Rind, Kalb, Schwein, Geflügel), roh",Fleisch und Innereien,Geschnetzeltes,MEAT_FISH,Category mapping and preparation normalization
+14146,"Geschnetzeltes, vegan aus Soja-oder Erbsenprotein, roh","Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Alternativen zu Fleisch, Fleischwaren, Fisch oder Ei","Geschnetzeltes, vegan aus Soja-oder Erbsenprotein",CHILLED,Category mapping and preparation normalization
+14154,Getreide-Flakes aus Vollkornweizen und Reis mit roten Früchten,"Brote, Flocken und Frühstückscerealien/Müeslimischungen und Frühstückscerealien",Getreide-Flakes aus Vollkornweizen und Reis mit roten Früchten,PANTRY,Category mapping and preparation normalization
+14153,Getreide-Flakes aus Vollkornweizen und Reis mit Schokolade,"Brote, Flocken und Frühstückscerealien/Müeslimischungen und Frühstückscerealien",Getreide-Flakes aus Vollkornweizen und Reis mit Schokolade,PANTRY,Category mapping and preparation normalization
+14138,"Getreide-Flakes aus Vollkornweizen und Reis, nature","Brote, Flocken und Frühstückscerealien/Müeslimischungen und Frühstückscerealien","Getreide-Flakes aus Vollkornweizen und Reis, nature",PANTRY,Category mapping and preparation normalization
+14143,"Getreide-Kissen, gefüllt mit Schokolade und Haselnuss","Brote, Flocken und Frühstückscerealien/Müeslimischungen und Frühstückscerealien","Getreide-Kissen, gefüllt mit Schokolade und Haselnuss",PANTRY,Category mapping and preparation normalization
+1696,Getreideflocken (Durchschnitt),"Brote, Flocken und Frühstückscerealien/Flocken, Kleie und Keime",Getreideflocken,PANTRY,Category mapping and preparation normalization
+13448,Getreideriegel mit Schokoladeüberzug,Süssigkeiten/Riegel,Getreideriegel mit Schokoladeüberzug,SWEETS_SNACKS,Category mapping and preparation normalization
+13488,"Getreideriegel, ohne Ueberzug und Füllung",Süssigkeiten/Riegel,Getreideriegel,SWEETS_SNACKS,Category mapping and preparation normalization
+10406,Gipfeli (Durchschnitt),"Brote, Flocken und Frühstückscerealien/Brote und Brotwaren",Gipfeli,BAKERY,Category mapping and preparation normalization
+13960,Glaceriegel oder Stängel (Rahmglace) mit Schokoladeüberzug,Süssigkeiten/Glacen auf Milchbasis,Glaceriegel oder Stängel mit Schokoladeüberzug,FROZEN,Category mapping and preparation normalization
+507,Glarner Schabziger,Milch und Milchprodukte/Hartkäse,Glarner Schabziger,DAIRY_EGGS,Category mapping and preparation normalization
+483,Gorgonzola,Milch und Milchprodukte/Hartkäse,Gorgonzola,DAIRY_EGGS,Category mapping and preparation normalization
+13882,"Granatapfel, roh",Früchte/Früchte frisch,Granatapfel,FRUIT,Category mapping and preparation normalization
+388,"Grapefruit (weiss oder rot), roh",Früchte/Früchte frisch,Grapefruit,FRUIT,Category mapping and preparation normalization
+530,"Greyerzer, vollfett",Milch und Milchprodukte/Hartkäse,Greyerzer,DAIRY_EGGS,Category mapping and preparation normalization
+1509,"Griessbrei, zubereitet (mit teilentrahmter Milch, ohne Zugabe von Zucker)",Gerichte/Müesli und Brei,,,Prepared dish or supplement
+1510,"Griessbrei, zubereitet (mit Vollmilch, ohne Zugabe von Zucker)",Gerichte/Müesli und Brei,,,Prepared dish or supplement
+14248,Griessköpfli mit Zucker,Süssigkeiten/Cremen und Pudding,Griessköpfli mit Zucker,SWEETS_SNACKS,Category mapping and preparation normalization
+1507,"Griessschnitte, zubereitet (mit teilentrahmter Milch)",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1508,"Griessschnitte, zubereitet (mit Vollmilch)",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+14213,Grissini,Salzige Snacks/Sonstige salzige Snacks,Grissini,SWEETS_SNACKS,Category mapping and preparation normalization
+1272,Grittibänz,Süssigkeiten/Sonstige süsse Backwaren,Grittibänz,SWEETS_SNACKS,Category mapping and preparation normalization
+13997,"Guacamole, abgepackt",Verschiedenes/Saucen,Guacamole,CHILLED,Merge packaged dip naming
+14292,"Guacamole, hausgemacht",Verschiedenes/Saucen,Guacamole,CHILLED,Refrigerated dip
+684,Gulaschsuppe,Gerichte/Eintöpfe und Suppen,,,Prepared dish or supplement
+951,Gummibonbon mit Fruchtessenz,"Süssigkeiten/Bonbons, Frucht- und Kaugummi",Gummibonbon mit Fruchtessenz,SWEETS_SNACKS,Category mapping and preparation normalization
+491,"Gurke, in Essig eingelegt",Gemüse/Gemüse gekocht (inkl. Konserven),"Gurke, in Essig eingelegt",VEGETABLES,Category mapping and preparation normalization
+354,"Gurke, roh",Gemüse/Gemüse frisch,Gurke,VEGETABLES,Category mapping and preparation normalization
+1582,"Hackbraten, hausgemacht, im Ofen gebacken",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+14250,"Hackplätzli (Rind), hausgemacht, gebraten (ohne Zugabe von Fett)",Fleisch und Innereien/Rind,Hackplätzli,MEAT_FISH,Category mapping and preparation normalization
+1583,"Hackplätzli (Rind), hausgemacht, gebraten in Rapsöl HOLL",Fleisch und Innereien/Rind,Hackplätzli,MEAT_FISH,Category mapping and preparation normalization
+1512,"Haferbrei, zubereitet (mit teilentrahmter Milch, ohne Zugabe von Zucker)",Gerichte/Müesli und Brei,,,Prepared dish or supplement
+1511,"Haferbrei, zubereitet (mit Vollmilch, ohne Zugabe von Zucker)",Gerichte/Müesli und Brei,,,Prepared dish or supplement
+198,Haferflocken,"Brote, Flocken und Frühstückscerealien/Flocken, Kleie und Keime",Haferflocken,PANTRY,Category mapping and preparation normalization
+14114,"Hafergetränk, nature",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Pflanzliche Getränke,"Hafergetränk, nature",DAIRY_EGGS,Category mapping and preparation normalization
+14130,"Hafergetränk, nature mit Calcium und Vitaminen angereichert",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Pflanzliche Getränke,"Hafergetränk, nature",DAIRY_EGGS,Merge fortification variants
+769,Haferkleie,"Brote, Flocken und Frühstückscerealien/Flocken, Kleie und Keime",Haferkleie,PANTRY,Category mapping and preparation normalization
+13399,"Halbentrahmte Milch 1.5% Fett, UHT",Milch und Milchprodukte/Milch,Halbentrahmte Milch 1.5% Fett,DAIRY_EGGS,Category mapping and preparation normalization
+191,Halbfettbutter,Fette und Öle/Fette,Halbfettbutter,DAIRY_EGGS,Category mapping and preparation normalization
+67,"Halbrahm, pasteurisiert",Fette und Öle/Rahm,Halbrahm,DAIRY_EGGS,Category mapping and preparation normalization
+68,"Halbrahm, UHT",Fette und Öle/Rahm,Halbrahm,DAIRY_EGGS,Category mapping and preparation normalization
+833,Halbweissbrot,"Brote, Flocken und Frühstückscerealien/Brote und Brotwaren",Halbweissbrot,BAKERY,Category mapping and preparation normalization
+14078,Halbweissbrot (mit jodiertem Kochsalz),"Brote, Flocken und Frühstückscerealien/Brote und Brotwaren",Halbweissbrot,BAKERY,Category mapping and preparation normalization
+14025,"Hamburger, doppelt",Gerichte/Fast Food,,,Prepared dish or supplement
+14091,Hanföl,Fette und Öle/Öle,Hanföl,SPICES_SAUCES,Category mapping and preparation normalization
+1193,"Hart- und Halbhartkäse, vollfett (Durchschnitt)",Milch und Milchprodukte/Hartkäse,Hart- und Halbhartkäse,DAIRY_EGGS,Category mapping and preparation normalization
+952,"Hartkaramellen, Hartbonbons","Süssigkeiten/Bonbons, Frucht- und Kaugummi","Hartkaramellen, Hartbonbons",SWEETS_SNACKS,Category mapping and preparation normalization
+14192,"Hartweizen, vorgekochtes geschältest Korn, gekocht (ohne Zugabe von Salz und Fett)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Sonstige Getreideprodukte",Hartweizen,PANTRY,Remove preparation wording from grain name
+423,"Hartweizengriess, trocken","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Sonstige Getreideprodukte",Hartweizengriess,PANTRY,Category mapping and preparation normalization
+486,"Hase (Durchschnitt), roh",Fleisch und Innereien/Sonstige Tierarten,Hase,MEAT_FISH,Category mapping and preparation normalization
+270,Haselnuss,"Nüsse, Samen und Ölfrüchte",Haselnuss,PANTRY,Category mapping and preparation normalization
+703,Haselnuss-Schokolade-Brotaufstrich,Süssigkeiten/Konfitüren und süsse Brotaufstriche,Haselnuss-Schokolade-Brotaufstrich,SWEETS_SNACKS,Category mapping and preparation normalization
+903,Haselnusskeks,Süssigkeiten/Guetzli,Haselnusskeks,SWEETS_SNACKS,Category mapping and preparation normalization
+869,"Haselnussmakrone, hausgemacht",Süssigkeiten/Guetzli,Haselnussmakrone,SWEETS_SNACKS,Category mapping and preparation normalization
+14108,Haselnussöl,Fette und Öle/Öle,Haselnussöl,SPICES_SAUCES,Category mapping and preparation normalization
+871,"Haselnussstängeli, hausgemacht",Süssigkeiten/Guetzli,Haselnussstängeli,SWEETS_SNACKS,Category mapping and preparation normalization
+416,"Hecht, roh",Fisch/Süsswasserfische,Hecht,MEAT_FISH,Category mapping and preparation normalization
+910,"Hefeteig (mit Butter), süss, ungebacken","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teige","Hefeteig, süss",CHILLED,Category mapping and preparation normalization
+1177,"Hefeteig (mit pflanzlichem Fett), süss, ungebacken","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teige","Hefeteig, süss",CHILLED,Category mapping and preparation normalization
+14101,"Heidelbeere, gefriergetrocknet",Früchte/Früchte getrocknet,"Heidelbeere, gefriergetrocknet",FRUIT,Category mapping and preparation normalization
+389,"Heidelbeere, roh",Früchte/Früchte frisch,Heidelbeere,FRUIT,Category mapping and preparation normalization
+753,"Heilbutt, Atlantisch, roh",Fisch/Meeresfische,"Heilbutt, Atlantisch",MEAT_FISH,Category mapping and preparation normalization
+390,"Himbeere, roh",Früchte/Früchte frisch,Himbeere,FRUIT,Category mapping and preparation normalization
+691,Hinterschinken,Fleisch- und Wurstwaren/Kochwurstware,Hinterschinken,MEAT_FISH,Category mapping and preparation normalization
+487,"Hirsch (Durchschnitt), roh",Fleisch und Innereien/Wild,Hirsch,MEAT_FISH,Category mapping and preparation normalization
+12,"Hirsch, Entrecôte, roh",Fleisch und Innereien/Wild,"Hirsch, Entrecôte",MEAT_FISH,Category mapping and preparation normalization
+422,"Hirse, Korn geschält","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Sonstige Getreideprodukte","Hirse, Korn geschält",PANTRY,Category mapping and preparation normalization
+938,"Hirseflocken, Vollkorn","Brote, Flocken und Frühstückscerealien/Flocken, Kleie und Keime","Hirseflocken, Vollkorn",PANTRY,Category mapping and preparation normalization
+1586,"Hirsotto, gekocht","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Sonstige Getreideprodukte",,,Prepared dish stored outside the source Gerichte category
+666,Hollandaisesauce,Verschiedenes/Saucen,Hollandaisesauce,SPICES_SAUCES,Category mapping and preparation normalization
+436,"Holunderbeere, schwarz, roh",Früchte/Früchte frisch,"Holunderbeere, schwarz",FRUIT,Category mapping and preparation normalization
+472,Honig (Blütenhonig),Süssigkeiten/Konfitüren und süsse Brotaufstriche,Honig,PANTRY,Honey is a pantry staple rather than a snack
+1590,Hot Dog in Weissbrot mit Ketchup und Senf,Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1070,"Hühnerei, ganz, festgekocht",Eier,Eier,DAIRY_EGGS,Merge cooked and raw egg preparation
+290,"Hühnerei, ganz, roh",Eier,Eier,DAIRY_EGGS,Common grocery name
+410,"Hühnereigelb, roh (Eidotter)",Eier,Hühnereigelb,DAIRY_EGGS,Category mapping and preparation normalization
+411,"Hühnereiweiss, roh (Eiklar)",Eier,Hühnereiweiss,DAIRY_EGGS,Category mapping and preparation normalization
+1134,"Hülsenfrüchte (Durchschnitt), gekocht (ohne Zugabe von Fett und Salz)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Hülsenfrüchte","Hülsenfrüchte, getrocknet",PANTRY,Category mapping and preparation normalization
+1133,"Hülsenfrüchte (Durchschnitt), getrocknet","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Hülsenfrüchte","Hülsenfrüchte, getrocknet",PANTRY,Category mapping and preparation normalization
+14055,Hummus,Verschiedenes/Saucen,Hummus,CHILLED,Refrigerated spread
+505,"Hüttenkäse, nature",Milch und Milchprodukte/Frischkäse und Quark,"Hüttenkäse, nature",DAIRY_EGGS,Category mapping and preparation normalization
+14239,"Ingwer, roh","Verschiedenes/Salz, Gewürze und Aromen",Ingwer,SPICES_SAUCES,Category mapping and preparation normalization
+866,"Instant-Kartoffelstock, zubereitet (mit Wasser und Butter)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Kartoffeln und andere stärkereiche Knollen",,,Prepared dish or supplement
+652,Jägersauce,Verschiedenes/Saucen,Jägersauce,SPICES_SAUCES,Category mapping and preparation normalization
+14135,Joghurt-Butter,Fette und Öle/Fette,Joghurt-Butter,DAIRY_EGGS,Category mapping and preparation normalization
+1612,Joghurt-Salatsauce (ohne Öl),Fette und Öle/Salatsaucen,Joghurt-Salatsauce,SPICES_SAUCES,Category mapping and preparation normalization
+14273,"Joghurt-Salatsauce, hausgemacht",Fette und Öle/Salatsaucen,Joghurt-Salatsauce,SPICES_SAUCES,Category mapping and preparation normalization
+58,"Joghurt Bifidus, nature",Milch und Milchprodukte/Joghurt und Sauermilch,"Joghurt Bifidus, nature",DAIRY_EGGS,Category mapping and preparation normalization
+590,"Joghurt mit Aroma, mager, mit Süssstoffen",Milch und Milchprodukte/Joghurt und Sauermilch,"Joghurt mit Aroma, mit Süssstoffen",DAIRY_EGGS,Category mapping and preparation normalization
+588,"Joghurt mit Früchten, mager, mit Süssstoffen",Milch und Milchprodukte/Joghurt und Sauermilch,"Joghurt mit Früchten, mit Süssstoffen",DAIRY_EGGS,Category mapping and preparation normalization
+14205,"Joghurt mit Rahm, mit Früchten oder Aroma, gezuckert",Milch und Milchprodukte/Joghurt und Sauermilch,"Joghurt mit Rahm, mit Früchten oder Aroma",DAIRY_EGGS,Category mapping and preparation normalization
+14204,"Joghurt mit Rahm, nature",Milch und Milchprodukte/Joghurt und Sauermilch,"Joghurt mit Rahm, nature",DAIRY_EGGS,Category mapping and preparation normalization
+53,"Joghurt, Erdbeer",Milch und Milchprodukte/Joghurt und Sauermilch,"Joghurt, Erdbeer",DAIRY_EGGS,Category mapping and preparation normalization
+1192,"Joghurt, gezuckert (Durchschnitt)",Milch und Milchprodukte/Joghurt und Sauermilch,Joghurt,DAIRY_EGGS,Category mapping and preparation normalization
+55,"Joghurt, Haselnuss",Milch und Milchprodukte/Joghurt und Sauermilch,"Joghurt, Haselnuss",DAIRY_EGGS,Category mapping and preparation normalization
+57,"Joghurt, Mokka",Milch und Milchprodukte/Joghurt und Sauermilch,"Joghurt, Mokka",DAIRY_EGGS,Category mapping and preparation normalization
+99,"Joghurt, Mokka, Bio",Milch und Milchprodukte/Joghurt und Sauermilch,"Joghurt, Mokka, Bio",DAIRY_EGGS,Category mapping and preparation normalization
+52,"Joghurt, nature",Milch und Milchprodukte/Joghurt und Sauermilch,"Joghurt, nature",DAIRY_EGGS,Category mapping and preparation normalization
+587,"Joghurt, nature, mager",Milch und Milchprodukte/Joghurt und Sauermilch,"Joghurt, nature",DAIRY_EGGS,Category mapping and preparation normalization
+54,"Joghurt, Schokolade",Milch und Milchprodukte/Joghurt und Sauermilch,"Joghurt, Schokolade",DAIRY_EGGS,Category mapping and preparation normalization
+56,"Joghurt, Vanille",Milch und Milchprodukte/Joghurt und Sauermilch,"Joghurt, Vanille",DAIRY_EGGS,Category mapping and preparation normalization
+14172,"Joghurtalternative aus Kokosnuss, mit Früchten oder Aroma, gezuckert",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Alternativen zu Milchprodukten,"Joghurtalternative aus Kokosnuss, mit Früchten oder Aroma",DAIRY_EGGS,Category mapping and preparation normalization
+14170,"Joghurtalternative aus Kokosnuss, nature",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Alternativen zu Milchprodukten,"Joghurtalternative aus Kokosnuss, nature",DAIRY_EGGS,Category mapping and preparation normalization
+14174,"Joghurtalternative aus Mandel, mit Früchten oder Aroma, gezuckert",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Alternativen zu Milchprodukten,"Joghurtalternative aus Mandel, mit Früchten oder Aroma",DAIRY_EGGS,Category mapping and preparation normalization
+14171,"Joghurtalternative aus Mandel, nature",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Alternativen zu Milchprodukten,"Joghurtalternative aus Mandel, nature",DAIRY_EGGS,Category mapping and preparation normalization
+13453,"Joghurtalternative aus Soja, mit Früchten oder Aroma, gezuckert",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Alternativen zu Milchprodukten,"Joghurtalternative aus Soja, mit Früchten oder Aroma",DAIRY_EGGS,Category mapping and preparation normalization
+13454,"Joghurtalternative aus Soja, mit Früchten oder Aroma, gezuckert, mit Calcium und Vitaminen angereichert",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Alternativen zu Milchprodukten,"Joghurtalternative aus Soja, mit Früchten oder Aroma",DAIRY_EGGS,Merge fortification variants
+13451,"Joghurtalternative aus Soja, nature",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Alternativen zu Milchprodukten,"Joghurtalternative aus Soja, nature",DAIRY_EGGS,Category mapping and preparation normalization
+13452,"Joghurtalternative aus Soja, nature, mit Calcium und Vitaminen angereichert",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Alternativen zu Milchprodukten,"Joghurtalternative aus Soja, nature",DAIRY_EGGS,Merge fortification variants
+391,"Johannisbeere, rot, roh",Früchte/Früchte frisch,"Johannisbeere, rot",FRUIT,Category mapping and preparation normalization
+392,"Johannisbeere, schwarz, roh",Früchte/Früchte frisch,"Johannisbeere, schwarz",FRUIT,Category mapping and preparation normalization
+1592,"Johannisbeerwähe/-kuchen, hausgemacht (mit süssem Mürbeteig)","Süssigkeiten/Kuchen, Torten und Cake;Gerichte/Kuchen und Gratins",,,Prepared dish or supplement
+1595,"Johannisbeerwähe/-kuchen, hausgemacht, gebacken (mit Kuchenteig)","Süssigkeiten/Kuchen, Torten und Cake;Gerichte/Kuchen und Gratins",,,Prepared dish or supplement
+1593,"Johannisbeerwähe/-kuchen, hausgmacht, gebacken (mit Blätterteig)","Süssigkeiten/Kuchen, Torten und Cake;Gerichte/Kuchen und Gratins",,,Prepared dish or supplement
+983,"Kaffee löslich, Pulver",Alkoholfreie Getränke/Kaffee,"Kaffee löslich, Pulver",DRINKS,Category mapping and preparation normalization
+994,"Kaffee, schwarz, ungezuckert",Alkoholfreie Getränke/Kaffee,Kaffee,DRINKS,Common grocery name
+69,Kaffeerahm,Fette und Öle/Rahm,Kaffeerahm,DAIRY_EGGS,Category mapping and preparation normalization
+583,Kakaobutter,Fette und Öle/Fette,Kakaobutter,PANTRY,"Cocoa butter is a baking ingredient, not dairy"
+14214,"Kakaogetränk, gezuckert, Pulver",Süssigkeiten/Schokolade und Kakaoerzeugnisse,"Kakaogetränk, Pulver",SWEETS_SNACKS,Category mapping and preparation normalization
+14220,"Kakaogetränk, gezuckert, zubereitet (mit Milch)",Alkoholfreie Getränke/Kakaogetränke;Milch und Milchprodukte/Milch- und Joghurtgetränke,Kakaogetränk,DRINKS,Category mapping and preparation normalization
+978,"Kakaopulver, entölt, ohne Zucker",Süssigkeiten/Schokolade und Kakaoerzeugnisse,"Kakaopulver, entölt",SWEETS_SNACKS,Category mapping and preparation normalization
+581,"Kakaopulver, ohne Zucker",Süssigkeiten/Schokolade und Kakaoerzeugnisse,Kakaopulver,SWEETS_SNACKS,Category mapping and preparation normalization
+393,"Kaki, roh",Früchte/Früchte frisch,Kaki,FRUIT,Category mapping and preparation normalization
+1071,"Kalb, Brust, gekocht (ohne Zugabe von Fett und Salz)",Fleisch und Innereien/Kalb,"Kalb, Brust",MEAT_FISH,Category mapping and preparation normalization
+1,"Kalb, Brust, roh",Fleisch und Innereien/Kalb,"Kalb, Brust",MEAT_FISH,Category mapping and preparation normalization
+662,"Kalb, Eckstück, roh",Fleisch und Innereien/Kalb,"Kalb, Eckstück",MEAT_FISH,Category mapping and preparation normalization
+660,"Kalb, Filet, roh",Fleisch und Innereien/Kalb,"Kalb, Filet",MEAT_FISH,Category mapping and preparation normalization
+11,"Kalb, Gehacktes, roh",Fleisch und Innereien/Kalb,"Kalb, Gehacktes",MEAT_FISH,Category mapping and preparation normalization
+13325,"Kalb, Geschnetzeltes, gebraten (ohne Zugabe von Fett und Salz)",Fleisch und Innereien/Kalb,"Kalb, Geschnetzeltes",MEAT_FISH,Category mapping and preparation normalization
+13,"Kalb, Geschnetzeltes, roh",Fleisch und Innereien/Kalb,"Kalb, Geschnetzeltes",MEAT_FISH,Category mapping and preparation normalization
+13377,"Kalb, Haxe, geschmort (ohne Zugabe von Fett und Salz)",Fleisch und Innereien/Kalb,"Kalb, Haxe",MEAT_FISH,Category mapping and preparation normalization
+661,"Kalb, Haxe, roh",Fleisch und Innereien/Kalb,"Kalb, Haxe",MEAT_FISH,Category mapping and preparation normalization
+2,"Kalb, Kotelett, roh",Fleisch und Innereien/Kalb,"Kalb, Kotelett",MEAT_FISH,Category mapping and preparation normalization
+10,"Kalb, Leber, roh",Fleisch und Innereien/Kalb,"Kalb, Leber",MEAT_FISH,Category mapping and preparation normalization
+672,"Kalb, Milken, roh",Fleisch und Innereien/Kalb,"Kalb, Milken",MEAT_FISH,Category mapping and preparation normalization
+673,"Kalb, Niere, roh",Fleisch und Innereien/Kalb,"Kalb, Niere",MEAT_FISH,Category mapping and preparation normalization
+13324,"Kalb, Nierstück, Steak, gebraten (ohne Zugabe von Fett und Salz)",Fleisch und Innereien/Kalb,"Kalb, Nierstück, Steak",MEAT_FISH,Category mapping and preparation normalization
+3,"Kalb, Nierstück, Steak, roh",Fleisch und Innereien/Kalb,"Kalb, Nierstück, Steak",MEAT_FISH,Category mapping and preparation normalization
+14,"Kalb, Runder Mocken, roh",Fleisch und Innereien/Kalb,"Kalb, Runder Mocken",MEAT_FISH,Category mapping and preparation normalization
+1073,"Kalb, Schulter, Braten, im Ofen gebraten (ohne Zugabe von Fett und Salz)",Fleisch und Innereien/Kalb,"Kalb, Schulter, Braten",MEAT_FISH,Category mapping and preparation normalization
+658,"Kalb, Schulter, Braten, roh",Fleisch und Innereien/Kalb,"Kalb, Schulter, Braten",MEAT_FISH,Category mapping and preparation normalization
+15,"Kalb, Voressen, roh",Fleisch und Innereien/Kalb,"Kalb, Voressen",MEAT_FISH,Category mapping and preparation normalization
+674,"Kalb, Zunge, roh",Fleisch und Innereien/Kalb,"Kalb, Zunge",MEAT_FISH,Category mapping and preparation normalization
+1106,"Kalbfleisch (Durchschnitt exkl. Innereien, Kotelett), roh",Fleisch und Innereien/Kalb,Kalbfleisch,MEAT_FISH,Category mapping and preparation normalization
+1080,Kalbsbratwurst,Fleisch- und Wurstwaren/Brühwurstware,Kalbsbratwurst,MEAT_FISH,Category mapping and preparation normalization
+14183,"Kalbsbratwurst, gebraten (ohne Zusatz von Fett und Salz)",Fleisch- und Wurstwaren/Brühwurstware,Kalbsbratwurst,MEAT_FISH,Category mapping and preparation normalization
+1676,"Kalbsgeschnetzeltes an Currysauce, hausgemacht",Fleisch und Innereien/Kalb,,,Prepared dish stored outside the source Gerichte category
+1667,"Kalbspiccata, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+13316,"Kalbsplätzli, gebraten (ohne Zugabe von Fett und Salz)",Fleisch und Innereien/Kalb,Kalbsplätzli,MEAT_FISH,Category mapping and preparation normalization
+1681,"Kalbsplätzli, gebraten in HOLL-Rapsöl",Fleisch und Innereien/Kalb,Kalbsplätzli,MEAT_FISH,Category mapping and preparation normalization
+1669,"Kalbsragout mit Sauce, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+764,"Kalmar, roh","Fisch/Meeresfrüchte, Krusten- und Schalentiere",Kalmar,MEAT_FISH,Category mapping and preparation normalization
+13486,Kandierte Kastanien,Süssigkeiten/Sonstige Süssigkeiten,Kandierte Kastanien,SWEETS_SNACKS,Category mapping and preparation normalization
+13329,"Kaninchen (Durchschnitt), gekocht (ohne Zusatz von Fett und Salz)",Fleisch und Innereien/Sonstige Tierarten,Kaninchen,MEAT_FISH,Category mapping and preparation normalization
+686,"Kaninchen (Durchschnitt), roh",Fleisch und Innereien/Sonstige Tierarten,Kaninchen,MEAT_FISH,Category mapping and preparation normalization
+16,"Kaninchen, Filet, roh",Fleisch und Innereien/Sonstige Tierarten,"Kaninchen, Filet",MEAT_FISH,Category mapping and preparation normalization
+14282,"Kapern, in Essig eingelegt",Gemüse/Gemüse gekocht (inkl. Konserven),"Kapern, in Essig eingelegt",VEGETABLES,Category mapping and preparation normalization
+1002,"Karotte, gedämpft (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Karotte,VEGETABLES,Category mapping and preparation normalization
+355,"Karotte, roh",Gemüse/Gemüse frisch,Karotte,VEGETABLES,Category mapping and preparation normalization
+566,Karottensaft,Alkoholfreie Getränke/Frucht- und Gemüsesäfte;Gemüse/Gemüsesäfte,Karottensaft,DRINKS,Category mapping and preparation normalization
+14259,"Kartoffel, früh, ungeschält, im Wasser gekocht (ohne Salz)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Kartoffeln und andere stärkereiche Knollen",Kartoffeln,VEGETABLES,Merge cooking variants
+1057,"Kartoffel, geschält, gedämpft (ohne Zugabe von Salz)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Kartoffeln und andere stärkereiche Knollen",Kartoffeln,VEGETABLES,Merge cooking variants
+813,"Kartoffel, geschält, roh","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Kartoffeln und andere stärkereiche Knollen",Kartoffeln,VEGETABLES,Common grocery name
+14258,"Kartoffel, ungeschält, im Ofen gebacken (ohne Zugabe von Fett und Salz)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Kartoffeln und andere stärkereiche Knollen",Kartoffeln,VEGETABLES,Merge cooking variants
+860,Kartoffelflocken mit Milchpulver und Salz (Instant-Kartoffelstock),"Getreideprodukte, Hülsenfrüchte und Kartoffeln/Kartoffeln und andere stärkereiche Knollen",Kartoffelflocken,PANTRY,Instant mash flakes are shelf-stable
+14197,"Kartoffelgnocchi, gekocht","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Kartoffeln und andere stärkereiche Knollen",Gnocchi,CHILLED,Fresh gnocchi
+1599,"Kartoffelgratin dauphinois, zubereitet",Gerichte/Kuchen und Gratins,,,Prepared dish or supplement
+1600,"Kartoffelgratin Savoyer Art, zubereitet",Gerichte/Kuchen und Gratins,,,Prepared dish or supplement
+1517,Kartoffelsalat mit Essig-Öl-Sauce,Gerichte/Salate,,,Prepared dish or supplement
+1516,Kartoffelsalat mit Mayonnaise-Joghurt-Sauce,Gerichte/Salate,,,Prepared dish or supplement
+497,Kartoffelstärke,"Getreideprodukte, Hülsenfrüchte und Kartoffeln/Mehle und Stärke",Kartoffelstärke,PANTRY,Category mapping and preparation normalization
+1518,"Kartoffelstock, zubereitet (mit halbentrahmter Milch und Butter)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Kartoffeln und andere stärkereiche Knollen",,,Prepared dish or supplement
+1519,"Kartoffelstock, zubereitet (mit Rahm und Butter)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Kartoffeln und andere stärkereiche Knollen",,,Prepared dish or supplement
+863,"Kartoffelstock, zubereitet (mit Vollmilch und Butter)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Kartoffeln und andere stärkereiche Knollen",,,Prepared dish or supplement
+539,Käse in Salzlake (Kuhmilch),Milch und Milchprodukte/Weichkäse,Käse in Salzlake,DAIRY_EGGS,Category mapping and preparation normalization
+549,Käse in Salzlake (Schaf- und Ziegenmilch),Milch und Milchprodukte/Weichkäse,Käse in Salzlake,DAIRY_EGGS,Category mapping and preparation normalization
+14152,"Käsealternative, aus Cashewnuss",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Alternativen zu Milchprodukten,"Käsealternative, aus Cashewnuss",DAIRY_EGGS,Category mapping and preparation normalization
+14151,"Käsealternative, aus Kokosöl und Stärke",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Alternativen zu Milchprodukten,"Käsealternative, aus Kokosöl und Stärke",DAIRY_EGGS,Category mapping and preparation normalization
+1544,"Käsekuchen, gebacken (mit Blätterteig)",Gerichte/Kuchen und Gratins,,,Prepared dish or supplement
+1543,"Käsekuchen, gebacken (mit Kuchenteig)",Gerichte/Kuchen und Gratins,,,Prepared dish or supplement
+60,Käsereibutter,Fette und Öle/Fette,Käsereibutter,DAIRY_EGGS,Category mapping and preparation normalization
+1601,"Käseschnitte, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1572,Kebab im Fladenbrot,Gerichte/Sandwiches,,,Prepared dish or supplement
+1012,"Kefe, gedämpft (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Kefe,VEGETABLES,Category mapping and preparation normalization
+438,"Kefe, roh",Gemüse/Gemüse frisch,Kefe,VEGETABLES,Category mapping and preparation normalization
+635,Ketchup,Verschiedenes/Saucen,Ketchup,SPICES_SAUCES,Category mapping and preparation normalization
+1059,"Kichererbse, gekocht (ohne Zugabe von Fett und Salz)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Hülsenfrüchte","Kichererbse, getrocknet",PANTRY,Category mapping and preparation normalization
+439,"Kichererbse, getrocknet","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Hülsenfrüchte","Kichererbse, getrocknet",PANTRY,Category mapping and preparation normalization
+644,Kirsch,Alkoholhaltige Getränke/Spirituosen,Kirsch,DRINKS,Category mapping and preparation normalization
+1052,"Kirsche, gedünstet, abgetropft (ohne Zugabe von Zucker)",Früchte/Früchte gekocht (inkl. Konserven),Kirsche,FRUIT,Category mapping and preparation normalization
+394,"Kirsche, roh",Früchte/Früchte frisch,Kirsche,FRUIT,Category mapping and preparation normalization
+1545,"Kirschenwähe/-kuchen, hausgemacht, gebacken (mit Blätterteig)","Süssigkeiten/Kuchen, Torten und Cake;Gerichte/Kuchen und Gratins",,,Prepared dish or supplement
+1546,"Kirschenwähe/-kuchen, hausgemacht, gebacken (mit Kuchenteig)","Süssigkeiten/Kuchen, Torten und Cake;Gerichte/Kuchen und Gratins",,,Prepared dish or supplement
+395,"Kiwi, roh",Früchte/Früchte frisch,Kiwi,FRUIT,Category mapping and preparation normalization
+918,"Knäckebrot, Vollkorn","Brote, Flocken und Frühstückscerealien/Knäckebrote, Zwieback, Crackers und Waffeln","Knäckebrot, Vollkorn",BAKERY,Category mapping and preparation normalization
+920,"Knäckebrot, Vollkorn mit Leinsamen","Brote, Flocken und Frühstückscerealien/Knäckebrote, Zwieback, Crackers und Waffeln","Knäckebrot, Vollkorn mit Leinsamen",BAKERY,Category mapping and preparation normalization
+919,"Knäckebrot, Vollkorn mit Sesam","Brote, Flocken und Frühstückscerealien/Knäckebrote, Zwieback, Crackers und Waffeln","Knäckebrot, Vollkorn mit Sesam",BAKERY,Category mapping and preparation normalization
+356,"Knoblauch, roh",Gemüse/Gemüse frisch,Knoblauch,VEGETABLES,Category mapping and preparation normalization
+1013,"Knollensellerie, gedämpft (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Knollensellerie,VEGETABLES,Category mapping and preparation normalization
+357,"Knollensellerie, roh",Gemüse/Gemüse frisch,Knollensellerie,VEGETABLES,Category mapping and preparation normalization
+1399,Knöpflimehl,"Getreideprodukte, Hülsenfrüchte und Kartoffeln/Mehle und Stärke",Knöpflimehl,PANTRY,Category mapping and preparation normalization
+945,"Knuspermüeslimischung mit Früchten, gezuckert","Brote, Flocken und Frühstückscerealien/Müeslimischungen und Frühstückscerealien",Knuspermüeslimischung mit Früchten,PANTRY,Category mapping and preparation normalization
+944,"Knuspermüeslimischung mit Nüssen and Samen, gezuckert","Brote, Flocken und Frühstückscerealien/Müeslimischungen und Frühstückscerealien",Knuspermüeslimischung mit Nüssen and Samen,PANTRY,Category mapping and preparation normalization
+948,Knuspermüeslimischung mit Schokolade,"Brote, Flocken und Frühstückscerealien/Müeslimischungen und Frühstückscerealien",Knuspermüeslimischung mit Schokolade,PANTRY,Category mapping and preparation normalization
+14123,"Knuspermüeslimischung, angereichert mit Vitaminen und Mineralien","Brote, Flocken und Frühstückscerealien/Müeslimischungen und Frühstückscerealien","Knuspermüeslimischung, angereichert mit Vitaminen und Mineralien",PANTRY,Category mapping and preparation normalization
+14104,"Knuspermüeslimischung, gezuckert (Durchschnitt)","Brote, Flocken und Frühstückscerealien/Müeslimischungen und Frühstückscerealien",Knuspermüeslimischung,PANTRY,Category mapping and preparation normalization
+51,Kochbutter,Fette und Öle/Fette,Kochbutter,DAIRY_EGGS,Category mapping and preparation normalization
+1118,Kochpökelware (Durchschnitt),Fleisch- und Wurstwaren/Kochwurstware,Kochpökelware,MEAT_FISH,Category mapping and preparation normalization
+762,Kochsalz mit Jod,"Verschiedenes/Salz, Gewürze und Aromen",Kochsalz mit Jod,SPICES_SAUCES,Category mapping and preparation normalization
+10457,Kochsalz mit Jod und Fluor,"Verschiedenes/Salz, Gewürze und Aromen",Kochsalz mit Jod und Fluor,SPICES_SAUCES,Category mapping and preparation normalization
+634,Kochsalz ohne Jod und Fluor,"Verschiedenes/Salz, Gewürze und Aromen",Kochsalz ohne Jod und Fluor,SPICES_SAUCES,Category mapping and preparation normalization
+704,Kochspeck,Fleisch- und Wurstwaren/Rohwurstware,Kochspeck,MEAT_FISH,Category mapping and preparation normalization
+1116,Kochwürste (Durchschnitt),Fleisch- und Wurstwaren/Kochwurstware,Kochwürste,MEAT_FISH,Category mapping and preparation normalization
+10582,"Kohlgemüse (Durchschnitt), gekocht (ohne Zugabe von Salz und Fett)",Gemüse/Gemüse gekocht (inkl. Konserven),Kohlgemüse,VEGETABLES,Category mapping and preparation normalization
+1167,"Kohlgemüse (Durchschnitt), roh",Gemüse/Gemüse frisch,Kohlgemüse,VEGETABLES,Category mapping and preparation normalization
+1014,"Kohlrabi, gedämpft (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Kohlrabi,VEGETABLES,Category mapping and preparation normalization
+449,"Kohlrabi, roh",Gemüse/Gemüse frisch,Kohlrabi,VEGETABLES,Category mapping and preparation normalization
+601,Kokosfett,Fette und Öle/Fette,Kokosfett,SPICES_SAUCES,Category mapping and preparation normalization
+14303,Kokosmakrone,Süssigkeiten/Guetzli,Kokosmakrone,SWEETS_SNACKS,Category mapping and preparation normalization
+888,"Kokosmakrone, hausgemacht",Süssigkeiten/Guetzli,Kokosmakrone,SWEETS_SNACKS,Category mapping and preparation normalization
+284,Kokosnuss,"Nüsse, Samen und Ölfrüchte",Kokosnuss,FRUIT,Whole fresh coconut belongs with produce
+742,"Kokosnuss, getrocknet (Kokosrapseln, Kokosflocken)","Nüsse, Samen und Ölfrüchte","Kokosnuss, getrocknet",PANTRY,Category mapping and preparation normalization
+14124,"Kokosnussgetränk, nature",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Pflanzliche Getränke,"Kokosnussgetränk, nature",DAIRY_EGGS,Category mapping and preparation normalization
+14132,"Kokosnussgetränk, nature mit Calcium und Vitaminen angereichert",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Pflanzliche Getränke,"Kokosnussgetränk, nature",DAIRY_EGGS,Merge fortification variants
+13458,Kokosnussmilch,Fette und Öle/Rahm,Kokosmilch,PANTRY,Culinary coconut milk is a pantry cooking ingredient
+13907,Kokoswasser,Alkoholfreie Getränke/Sonstige Getränke,Kokoswasser,DRINKS,Category mapping and preparation normalization
+526,"Kondensmilch, gezuckert",Milch und Milchprodukte/Milch,Kondensmilch,DAIRY_EGGS,Category mapping and preparation normalization
+527,"Kondensmilch, ungezuckert",Milch und Milchprodukte/Milch,Kondensmilch,DAIRY_EGGS,Category mapping and preparation normalization
+696,Konfitüre,Süssigkeiten/Konfitüren und süsse Brotaufstriche,Konfitüre,SWEETS_SNACKS,Category mapping and preparation normalization
+697,"Konfitüre, energievermindert mit Süssstoffen",Süssigkeiten/Konfitüren und süsse Brotaufstriche,"Konfitüre, energievermindert mit Süssstoffen",SWEETS_SNACKS,Category mapping and preparation normalization
+448,"Kopfsalat, roh",Gemüse/Gemüse frisch,Kopfsalat,VEGETABLES,Category mapping and preparation normalization
+13322,"Kotelett (Durchschnitt aus Kalb, Schwein, Lamm), gebraten (ohne Zusatz von Fett und Salz)",Fleisch und Innereien,Kotelett,MEAT_FISH,Category mapping and preparation normalization
+1107,"Kotelett (Durchschnitt aus Kalb, Schwein, Lamm), roh",Fleisch und Innereien,Kotelett,MEAT_FISH,Category mapping and preparation normalization
+1099,"Krustentiere (Durchschnitt), roh","Fisch/Meeresfrüchte, Krusten- und Schalentiere",Krustentiere,MEAT_FISH,Category mapping and preparation normalization
+1176,"Kuchenteig (mit Butter), ungebacken","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teige",Kuchenteig,CHILLED,Category mapping and preparation normalization
+906,"Kuchenteig (mit pflanzlichem Fett), ungebacken","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teige",Kuchenteig,CHILLED,Category mapping and preparation normalization
+13417,"Kuchenteig, Vollkorn (mit Butter), ungebacken","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teige","Kuchenteig, Vollkorn",CHILLED,Category mapping and preparation normalization
+13416,"Kuchenteig, Vollkorn (mit pflanzichem Fett), ungebacken","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teige","Kuchenteig, Vollkorn",CHILLED,Category mapping and preparation normalization
+1662,"Kürbis-Piccata, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1020,"Kürbis, gedämpft (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Kürbis,VEGETABLES,Category mapping and preparation normalization
+480,"Kürbis, roh",Gemüse/Gemüse frisch,Kürbis,VEGETABLES,Category mapping and preparation normalization
+276,Kürbiskerne,"Nüsse, Samen und Ölfrüchte",Kürbiskerne,PANTRY,Category mapping and preparation normalization
+13404,Kürbiskernöl,Fette und Öle/Öle,Kürbiskernöl,SPICES_SAUCES,Category mapping and preparation normalization
+1656,"Kürbisscheiben, paniert, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+193,"Lachs, geräuchert",Fisch/Meeresfische,"Lachs, geräuchert",MEAT_FISH,Category mapping and preparation normalization
+210,"Lachs, Wildfang, roh",Fisch/Meeresfische,"Lachs, Wildfang",MEAT_FISH,Category mapping and preparation normalization
+13354,"Lachs, Zucht, Filet, gedämpft (ohne Zusatz von Fett und Salz)",Fisch/Meeresfische,"Lachs, Zucht, Filet",MEAT_FISH,Category mapping and preparation normalization
+194,"Lachs, Zucht, roh",Fisch/Meeresfische,"Lachs, Zucht",MEAT_FISH,Category mapping and preparation normalization
+13273,"Lamm, Filet, ""medium"" gebraten (ohne Zusatz von Fett und Salz)","Fleisch und Innereien/Lamm, Schaf","Lamm, Filet",MEAT_FISH,Category mapping and preparation normalization
+675,"Lamm, Filet, roh","Fleisch und Innereien/Lamm, Schaf","Lamm, Filet",MEAT_FISH,Category mapping and preparation normalization
+13304,"Lamm, Gigot, gebraten (ohne Zusatz von Fett und Salz)","Fleisch und Innereien/Lamm, Schaf","Lamm, Gigot",MEAT_FISH,Category mapping and preparation normalization
+4,"Lamm, Gigot, roh (Schweiz, Neuseeland)","Fleisch und Innereien/Lamm, Schaf","Lamm, Gigot",MEAT_FISH,Category mapping and preparation normalization
+5,"Lamm, Kotelett, roh (Schweiz)","Fleisch und Innereien/Lamm, Schaf","Lamm, Kotelett",MEAT_FISH,Category mapping and preparation normalization
+17,"Lamm, Nierstück, roh (Australien, Neuseeland)","Fleisch und Innereien/Lamm, Schaf","Lamm, Nierstück",MEAT_FISH,Category mapping and preparation normalization
+18,"Lamm, Racks, roh (Australien, Neuseeland)","Fleisch und Innereien/Lamm, Schaf","Lamm, Racks",MEAT_FISH,Category mapping and preparation normalization
+19,"Lamm, Voressen, roh (Schweiz)","Fleisch und Innereien/Lamm, Schaf","Lamm, Voressen",MEAT_FISH,Category mapping and preparation normalization
+1110,"Lamm/Schaf (Durchschnitt exkl. Innereien, Kotelett), roh","Fleisch und Innereien/Lamm, Schaf",Lamm/Schaf,MEAT_FISH,Category mapping and preparation normalization
+1673,"Lammragout mit Sauce, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1090,Landjäger,Fleisch- und Wurstwaren/Rohwurstware,Landjäger,MEAT_FISH,Category mapping and preparation normalization
+1184,"Latte macchiato, ungezuckert",Milch und Milchprodukte/Milch- und Joghurtgetränke;Alkoholfreie Getränke/Kaffee,Latte macchiato,DRINKS,Category mapping and preparation normalization
+441,"Lattich, roh",Gemüse/Gemüse frisch,Lattich,VEGETABLES,Category mapping and preparation normalization
+1015,"Lauch, gedünstet (ohne Zugabe von Fett und Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Lauch,VEGETABLES,Category mapping and preparation normalization
+358,"Lauch, roh",Gemüse/Gemüse frisch,Lauch,VEGETABLES,Category mapping and preparation normalization
+832,Laugenbrötli (mit jodiertem Kochsalz),"Brote, Flocken und Frühstückscerealien/Brote und Brotwaren",Laugenbrötli,BAKERY,Category mapping and preparation normalization
+14296,"Laugengebäck trocken (Bretzel, Sticks)",Salzige Snacks/Salzsticks und Bretzel,Laugengebäck trocken,SWEETS_SNACKS,Category mapping and preparation normalization
+835,Laugengipfeli (mit jodiertem Kochsalz),"Brote, Flocken und Frühstückscerealien/Brote und Brotwaren",Laugengipfeli,BAKERY,Category mapping and preparation normalization
+13320,"Leber (Durchschnitt aus Rind, Kalb, Schwein), gebraten (ohne Zusatz von Fett und Salz)",Fleisch und Innereien,Leber,MEAT_FISH,Category mapping and preparation normalization
+10377,"Leber (Durchschnitt aus Rind, Kalb, Schwein), roh",Fleisch und Innereien,Leber,MEAT_FISH,Category mapping and preparation normalization
+776,Leberwurst,Fleisch- und Wurstwaren/Kochwurstware,Leberwurst,MEAT_FISH,Category mapping and preparation normalization
+14287,Lebkuchen,Süssigkeiten/Sonstige süsse Backwaren,Lebkuchen,SWEETS_SNACKS,Category mapping and preparation normalization
+13405,"Leinöl, kaltgepresst",Fette und Öle/Öle,"Leinöl, kaltgepresst",SPICES_SAUCES,Category mapping and preparation normalization
+277,Leinsamen,"Nüsse, Samen und Ölfrüchte",Leinsamen,PANTRY,Category mapping and preparation normalization
+10534,Lemon Curd,Süssigkeiten/Cremen und Pudding,Lemon Curd,SWEETS_SNACKS,Category mapping and preparation normalization
+531,Limburger (Münster),Milch und Milchprodukte/Hartkäse,Limburger,DAIRY_EGGS,Category mapping and preparation normalization
+595,"Limonade, mit Aroma, gezuckert",Alkoholfreie Getränke/Süssgetränke,"Limonade, mit Aroma",DRINKS,Category mapping and preparation normalization
+1060,"Linse, ganz, gekocht (ohne Zugabe von Fett und Salz)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Hülsenfrüchte","Linse, ganz, getrocknet",PANTRY,Category mapping and preparation normalization
+370,"Linse, ganz, getrocknet","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Hülsenfrüchte","Linse, ganz, getrocknet",PANTRY,Category mapping and preparation normalization
+13386,"Linse, geschält, gekocht (ohne Zugabe von Fett und Salz)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Hülsenfrüchte","Linse, getrocknet",PANTRY,Category mapping and preparation normalization
+13385,"Linse, geschält, getrocknet","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Hülsenfrüchte","Linse, getrocknet",PANTRY,Category mapping and preparation normalization
+14286,Linzertorte,"Süssigkeiten/Kuchen, Torten und Cake",Linzertorte,SWEETS_SNACKS,Category mapping and preparation normalization
+13883,"Litschi, roh",Früchte/Früchte frisch,Litschi,FRUIT,Category mapping and preparation normalization
+852,Löffelbiscuit,Süssigkeiten/Guetzli,Löffelbiscuit,SWEETS_SNACKS,Category mapping and preparation normalization
+786,Luganighe,Fleisch- und Wurstwaren/Rohwurstware,Luganighe,MEAT_FISH,Category mapping and preparation normalization
+1083,Lyoner,Fleisch- und Wurstwaren/Brühwurstware,Lyoner,MEAT_FISH,Category mapping and preparation normalization
+878,Madeleine (mit Butter),Süssigkeiten/Sonstige süsse Backwaren,Madeleine,SWEETS_SNACKS,Category mapping and preparation normalization
+14117,Madeleine (mit Pflanzenöl),Süssigkeiten/Sonstige süsse Backwaren,Madeleine,SWEETS_SNACKS,Category mapping and preparation normalization
+64,"Magermilch, UHT",Milch und Milchprodukte/Milch,Magermilch,DAIRY_EGGS,Category mapping and preparation normalization
+578,Magermilchpulver,Milch und Milchprodukte/Milch,Magermilchpulver,DAIRY_EGGS,Category mapping and preparation normalization
+879,"Mailänderli, hausgemacht",Süssigkeiten/Guetzli,Mailänderli,SWEETS_SNACKS,Category mapping and preparation normalization
+14136,"Mais-Bällchen, knusprig mit Honig","Brote, Flocken und Frühstückscerealien/Müeslimischungen und Frühstückscerealien","Mais-Bällchen, knusprig mit Honig",PANTRY,Category mapping and preparation normalization
+932,Mais-Chips (Apérogebäck),Salzige Snacks/Chips,Mais-Chips,SWEETS_SNACKS,Category mapping and preparation normalization
+1032,"Mais, gedämpft (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Mais,VEGETABLES,Category mapping and preparation normalization
+432,"Mais, roh",Gemüse/Gemüse frisch,Mais,VEGETABLES,Category mapping and preparation normalization
+1619,"Maisgriess, gekocht","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Mais",Maisgriess,PANTRY,Category mapping and preparation normalization
+425,"Maisgriess, trocken","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Mais",Maisgriess,PANTRY,Category mapping and preparation normalization
+412,Maiskeimöl,Fette und Öle/Öle,Maiskeimöl,SPICES_SAUCES,Category mapping and preparation normalization
+633,"Maiskölbchen, in Essig eingelegt",Gemüse/Gemüse gekocht (inkl. Konserven),"Maiskölbchen, in Essig eingelegt",VEGETABLES,Category mapping and preparation normalization
+426,Maisstärke,"Getreideprodukte, Hülsenfrüchte und Kartoffeln/Mehle und Stärke",Maisstärke,PANTRY,Category mapping and preparation normalization
+14298,"Maiswaffel, nature","Brote, Flocken und Frühstückscerealien/Knäckebrote, Zwieback, Crackers und Waffeln","Maiswaffel, nature",BAKERY,Category mapping and preparation normalization
+13434,"Malzgetränk mit Kakao, mit Vitaminen und Mineralien angereichert, Pulver",Süssigkeiten/Schokolade und Kakaoerzeugnisse,"Malzgetränk mit Kakao, mit Vitaminen und Mineralien angereichert, Pulver",SWEETS_SNACKS,Category mapping and preparation normalization
+14050,"Malzgetränk mit Kakao, mit Vitaminen und Mineralien angereichert, zubereitet (mit Milch)",Alkoholfreie Getränke/Malzextrakthaltige Getränke;Milch und Milchprodukte/Milch- und Joghurtgetränke,"Malzgetränk mit Kakao, mit Vitaminen und Mineralien angereichert",DRINKS,Category mapping and preparation normalization
+397,"Mandarine, roh",Früchte/Früchte frisch,Mandarine,FRUIT,Category mapping and preparation normalization
+273,Mandel,"Nüsse, Samen und Ölfrüchte",Mandel,PANTRY,Category mapping and preparation normalization
+278,"Mandel, geröstet ohne Fett, gesalzen","Salzige Snacks/Gesalzene Nüsse, Samen, Kerne","Mandel, gesalzen",SWEETS_SNACKS,Category mapping and preparation normalization
+269,"Mandel, geröstet, gesalzen","Salzige Snacks/Gesalzene Nüsse, Samen, Kerne","Mandel, gesalzen",SWEETS_SNACKS,Category mapping and preparation normalization
+14113,"Mandelgetränk, nature",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Pflanzliche Getränke,"Mandelgetränk, nature",DAIRY_EGGS,Category mapping and preparation normalization
+14131,"Mandelgetränk, nature, mit Calcium und Vitaminen angereichert",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Pflanzliche Getränke,"Mandelgetränk, nature",DAIRY_EGGS,Category mapping and preparation normalization
+13884,"Mango, getrocknet",Früchte/Früchte getrocknet,"Mango, getrocknet",FRUIT,Category mapping and preparation normalization
+396,"Mango, roh",Früchte/Früchte frisch,Mango,FRUIT,Category mapping and preparation normalization
+1016,"Mangold, gedämpft (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Mangold,VEGETABLES,Category mapping and preparation normalization
+450,"Mangold, roh",Gemüse/Gemüse frisch,Mangold,VEGETABLES,Category mapping and preparation normalization
+14054,"Maniok, Wurzelknolle, gekocht (ohne Zugabe von Salz)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Kartoffeln und andere stärkereiche Knollen","Maniok, Wurzelknolle",VEGETABLES,Category mapping and preparation normalization
+13918,"Maniok, Wurzelknolle, roh","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Kartoffeln und andere stärkereiche Knollen","Maniok, Wurzelknolle",VEGETABLES,Category mapping and preparation normalization
+209,"Margarine, 35 - 40 % Fett",Fette und Öle/Fette,Margarine,DAIRY_EGGS,Category mapping and preparation normalization
+208,"Margarine, ohne Butter, 70 - 80 % Fett",Fette und Öle/Fette,Margarine,DAIRY_EGGS,Category mapping and preparation normalization
+898,Marmorkuchen,"Süssigkeiten/Kuchen, Torten und Cake",Marmorkuchen,SWEETS_SNACKS,Category mapping and preparation normalization
+14300,Marroni-Püree (für Vermicelles),Süssigkeiten/Sonstige Süssigkeiten,Marroni-Püree,SWEETS_SNACKS,Category mapping and preparation normalization
+14288,Marzipan,Süssigkeiten/Sonstige Süssigkeiten,Marzipan,SWEETS_SNACKS,Category mapping and preparation normalization
+485,Mascarpone,Milch und Milchprodukte/Frischkäse und Quark,Mascarpone,DAIRY_EGGS,Category mapping and preparation normalization
+771,Mayonnaise,Fette und Öle/Mayonnaisen,Mayonnaise,SPICES_SAUCES,Category mapping and preparation normalization
+1682,"Mayonnaise mit Rapsöl, hausgemacht",Fette und Öle/Mayonnaisen,Mayonnaise mit Rapsöl,SPICES_SAUCES,Category mapping and preparation normalization
+772,"Mayonnaise, kalorienvermindert",Fette und Öle/Mayonnaisen,"Mayonnaise, kalorienvermindert",SPICES_SAUCES,Category mapping and preparation normalization
+1135,Mehl (Durchschnitt),"Getreideprodukte, Hülsenfrüchte und Kartoffeln/Mehle und Stärke",Mehl,PANTRY,Category mapping and preparation normalization
+1136,"Mehl, hell (Durchschnitt)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Mehle und Stärke","Mehl, hell",PANTRY,Category mapping and preparation normalization
+14266,"Mehlomelette mit Apfelmus, zubereitet",Gerichte/Sonstige süsse Gerichte,,,Prepared dish or supplement
+1524,"Mehlomeletten mit Champignonfüllung, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1525,"Mehlomeletten mit Gemüsefüllung, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1523,"Mehlomeletten mit Käse, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1695,"Mehlomeletten mit Nutella, zubereitet",Gerichte/Sonstige süsse Gerichte,,,Prepared dish or supplement
+1526,"Mehlomeletten mit Schinken, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1527,"Mehlomeletten mit Speck, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1694,"Mehlomeletten mit Zimt und Zucker, zubereitet",Gerichte/Sonstige süsse Gerichte,,,Prepared dish or supplement
+1522,"Mehlomeletten, hausgemacht, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+732,"Melasse, Melassesirup",Süssigkeiten/Konfitüren und süsse Brotaufstriche,"Melasse, Melassesirup",SWEETS_SNACKS,Category mapping and preparation normalization
+14289,Meringue-Schale,Süssigkeiten/Sonstige Süssigkeiten,Meringue-Schale,SWEETS_SNACKS,Category mapping and preparation normalization
+13977,"Miesmuschel, gekocht","Fisch/Meeresfrüchte, Krusten- und Schalentiere",Miesmuschel,MEAT_FISH,Category mapping and preparation normalization
+761,"Miesmuschel, roh","Fisch/Meeresfrüchte, Krusten- und Schalentiere",Miesmuschel,MEAT_FISH,Category mapping and preparation normalization
+1194,Milch (Durchschnitt),Milch und Milchprodukte/Milch,Milch,DAIRY_EGGS,Category mapping and preparation normalization
+1185,"Milchkaffee dunkel, ungezuckert",Milch und Milchprodukte/Milch- und Joghurtgetränke;Alkoholfreie Getränke/Kaffee,Milchkaffee dunkel,DRINKS,Category mapping and preparation normalization
+1186,"Milchkaffee hell, ungezuckert",Milch und Milchprodukte/Milch- und Joghurtgetränke;Alkoholfreie Getränke/Kaffee,Milchkaffee hell,DRINKS,Category mapping and preparation normalization
+1187,"Milchkaffee, ungezuckert",Milch und Milchprodukte/Milch- und Joghurtgetränke;Alkoholfreie Getränke/Kaffee,Milchkaffee,DRINKS,Category mapping and preparation normalization
+1513,"Milchreis, zubereitet (mit teilentrahmter Milch, ohne Zugabe von Zucker)",Gerichte/Müesli und Brei,,,Prepared dish or supplement
+1514,"Milchreis, zubereitet (mit Vollmilch, ohne Zugabe von Zucker)",Gerichte/Müesli und Brei,,,Prepared dish or supplement
+195,Milchschokolade,Süssigkeiten/Schokolade und Kakaoerzeugnisse,Milchschokolade,SWEETS_SNACKS,Category mapping and preparation normalization
+654,Milchschokolade mit Alkoholfüllung,Süssigkeiten/Schokolade und Kakaoerzeugnisse,Milchschokolade mit Alkoholfüllung,SWEETS_SNACKS,Category mapping and preparation normalization
+655,"Milchschokolade mit Crèmefüllung (Gianduja, Nougat)",Süssigkeiten/Schokolade und Kakaoerzeugnisse,Milchschokolade mit Crèmefüllung,SWEETS_SNACKS,Category mapping and preparation normalization
+643,Milchschokolade mit Mandel-Honig-Nougat,Süssigkeiten/Schokolade und Kakaoerzeugnisse,Milchschokolade mit Mandel-Honig-Nougat,SWEETS_SNACKS,Category mapping and preparation normalization
+612,Milchschokolade mit Nüssen,Süssigkeiten/Schokolade und Kakaoerzeugnisse,Milchschokolade mit Nüssen,SWEETS_SNACKS,Category mapping and preparation normalization
+641,"Milchschokolade mit Weinbeeren, Nüssen und Mandeln",Süssigkeiten/Schokolade und Kakaoerzeugnisse,"Milchschokolade mit Weinbeeren, Nüssen und Mandeln",SWEETS_SNACKS,Category mapping and preparation normalization
+671,Minestrone,Gerichte/Eintöpfe und Suppen,,,Prepared dish or supplement
+1087,Minipic Würstchen,Fleisch- und Wurstwaren/Rohwurstware,,,Named branded sausage despite appearing in the generic sheet
+1053,"Mirabelle, gedünstet, abgetropft (ohne Zugabe von Zucker)",Früchte/Früchte gekocht (inkl. Konserven),Mirabelle,FRUIT,Category mapping and preparation normalization
+403,"Mirabelle, roh",Früchte/Früchte frisch,Mirabelle,FRUIT,Category mapping and preparation normalization
+602,"Molke, süss",Milch und Milchprodukte/Milch- und Joghurtgetränke,"Molke, süss",DAIRY_EGGS,Category mapping and preparation normalization
+1039,"Morchel, gedünstet (ohne Zugabe von Fett und Salz)",Gemüse/Pilze,Morchel,VEGETABLES,Category mapping and preparation normalization
+457,"Morchel, roh",Gemüse/Pilze,Morchel,VEGETABLES,Category mapping and preparation normalization
+819,Mortadella,Fleisch- und Wurstwaren/Brühwurstware,Mortadella,MEAT_FISH,Category mapping and preparation normalization
+717,Mostbröckli,Fleisch- und Wurstwaren/Rohwurstware,Mostbröckli,MEAT_FISH,Category mapping and preparation normalization
+82,Mozzarella,Milch und Milchprodukte/Frischkäse und Quark,Mozzarella,DAIRY_EGGS,Category mapping and preparation normalization
+942,"Müeslimischung, Getreideflocken mit Früchten und Nüssen, gezuckert","Brote, Flocken und Frühstückscerealien/Müeslimischungen und Frühstückscerealien","Müeslimischung, Getreideflocken mit Früchten und Nüssen",PANTRY,Category mapping and preparation normalization
+943,"Müeslimischung, Getreideflocken mit Früchten und Nüssen, ungesüsst","Brote, Flocken und Frühstückscerealien/Müeslimischungen und Frühstückscerealien","Müeslimischung, Getreideflocken mit Früchten und Nüssen, ungesüsst",PANTRY,Category mapping and preparation normalization
+14044,"Mürbeteig (mit Butter), süss, gebacken","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teige","Mürbeteig, süss",CHILLED,Category mapping and preparation normalization
+14043,"Mürbeteig (mit Butter), süss, ungebacken","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teige","Mürbeteig, süss",CHILLED,Category mapping and preparation normalization
+14045,"Mürbeteig (mit pflanzlichem Fett), süss, gebacken","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teige","Mürbeteig, süss",CHILLED,Category mapping and preparation normalization
+909,"Mürbeteig (mit pflanzlichem Fett), süss, ungebacken","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teige","Mürbeteig, süss",CHILLED,Category mapping and preparation normalization
+844,Mütschli,"Brote, Flocken und Frühstückscerealien/Brote und Brotwaren",Mütschli,BAKERY,Category mapping and preparation normalization
+1579,"Nasi Goreng, zubereitet",Gerichte/Asiatische Gerichte,,,Prepared dish or supplement
+404,"Nektarine, roh",Früchte/Früchte frisch,Nektarine,FRUIT,Category mapping and preparation normalization
+14148,"Nugget, vegan, aus Pflanzenproteinen, roh","Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Alternativen zu Fleisch, Fleischwaren, Fisch oder Ei","Nugget, vegan, aus Pflanzenproteinen",CHILLED,Category mapping and preparation normalization
+14294,Nuss-Stängeli,Süssigkeiten/Guetzli,Nuss-Stängeli,SWEETS_SNACKS,Category mapping and preparation normalization
+913,Nussgipfel aus Blätterteig,Süssigkeiten/Sonstige süsse Backwaren,Nussgipfel aus Blätterteig,SWEETS_SNACKS,Category mapping and preparation normalization
+914,Nussgipfel aus Hefeteig,Süssigkeiten/Sonstige süsse Backwaren,Nussgipfel aus Hefeteig,SWEETS_SNACKS,Category mapping and preparation normalization
+372,"Nüsslisalat, roh",Gemüse/Gemüse frisch,Nüsslisalat,VEGETABLES,Category mapping and preparation normalization
+915,Nussschnecke aus Hefeteig,Süssigkeiten/Sonstige süsse Backwaren,Nussschnecke aus Hefeteig,SWEETS_SNACKS,Category mapping and preparation normalization
+818,"Ofen-Frites, tiefgekühlt","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Kartoffeln und andere stärkereiche Knollen",Ofen-Frites (tiefgekühlt),FROZEN,Category mapping and preparation normalization
+492,"Olive, grün, in Salzlake, abgetropft","Nüsse, Samen und Ölfrüchte","Olive, grün, in Salzlake",PANTRY,Category mapping and preparation normalization
+493,"Olive, schwarz","Nüsse, Samen und Ölfrüchte","Olive, schwarz",PANTRY,Category mapping and preparation normalization
+591,Olivenöl,Fette und Öle/Öle,Olivenöl,SPICES_SAUCES,Category mapping and preparation normalization
+405,"Orange, roh",Früchte/Früchte frisch,Orange,FRUIT,Category mapping and preparation normalization
+855,Orangeat,Süssigkeiten/Sonstige Süssigkeiten,Orangeat,SWEETS_SNACKS,Category mapping and preparation normalization
+572,Orangennektar,Alkoholfreie Getränke/Süssgetränke;Alkoholfreie Getränke/Frucht- und Gemüsesäfte,Orangennektar,DRINKS,Category mapping and preparation normalization
+576,Orangensaft,Früchte/Fruchtsäfte;Alkoholfreie Getränke/Frucht- und Gemüsesäfte,Orangensaft,DRINKS,Category mapping and preparation normalization
+708,Palmöl - Palmfett,Fette und Öle/Öle;Fette und Öle/Fette,Palmöl - Palmfett,SPICES_SAUCES,Category mapping and preparation normalization
+202,Panettone,Süssigkeiten/Sonstige süsse Backwaren,Panettone,SWEETS_SNACKS,Category mapping and preparation normalization
+750,Paniermehl,"Getreideprodukte, Hülsenfrüchte und Kartoffeln/Mehle und Stärke",Paniermehl,PANTRY,Category mapping and preparation normalization
+779,Pantli,Fleisch- und Wurstwaren/Rohwurstware,Pantli,MEAT_FISH,Category mapping and preparation normalization
+13440,"Papaya, reif, roh",Früchte/Früchte frisch,"Papaya, reif",FRUIT,Category mapping and preparation normalization
+663,Paprika (Gewürz),"Verschiedenes/Salz, Gewürze und Aromen",Paprika,SPICES_SAUCES,Category mapping and preparation normalization
+279,Paranuss,"Nüsse, Samen und Ölfrüchte",Paranuss,PANTRY,Category mapping and preparation normalization
+845,Pariserbrot,"Brote, Flocken und Frühstückscerealien/Brote und Brotwaren",Pariserbrot,BAKERY,Category mapping and preparation normalization
+482,Parmesan,Milch und Milchprodukte/Hartkäse,Parmesan,DAIRY_EGGS,Category mapping and preparation normalization
+986,"Passionsfrucht, roh",Früchte/Früchte frisch,Passionsfrucht,FRUIT,Category mapping and preparation normalization
+13443,"Pastinake, gekocht (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Pastinake,VEGETABLES,Category mapping and preparation normalization
+13439,"Pastinake, roh",Gemüse/Gemüse frisch,Pastinake,VEGETABLES,Category mapping and preparation normalization
+1017,"Peperoni, grün, gedünstet (ohne Zugabe von Fett und Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),"Peperoni, grün",VEGETABLES,Category mapping and preparation normalization
+359,"Peperoni, grün, roh",Gemüse/Gemüse frisch,"Peperoni, grün",VEGETABLES,Category mapping and preparation normalization
+1018,"Peperoni, rot, gedünstet (ohne Zugabe von Fett und Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),"Peperoni, rot",VEGETABLES,Category mapping and preparation normalization
+360,"Peperoni, rot, roh",Gemüse/Gemüse frisch,"Peperoni, rot",VEGETABLES,Category mapping and preparation normalization
+13459,"Pestosauce, grün",Verschiedenes/Saucen,"Pestosauce, grün",SPICES_SAUCES,Category mapping and preparation normalization
+13447,"Pestosauce, rot",Verschiedenes/Saucen,"Pestosauce, rot",SPICES_SAUCES,Category mapping and preparation normalization
+373,"Petersilie, roh",Gemüse/Kräuter,Petersilie,VEGETABLES,Category mapping and preparation normalization
+14074,Petit Beurre,Süssigkeiten/Guetzli,Petit Beurre,SWEETS_SNACKS,Category mapping and preparation normalization
+884,Petit Beurre mit Schokolade,Süssigkeiten/Guetzli,Petit Beurre mit Schokolade,SWEETS_SNACKS,Category mapping and preparation normalization
+14067,"Petit Beurre, Vollkorn",Süssigkeiten/Guetzli,"Petit Beurre, Vollkorn",SWEETS_SNACKS,Category mapping and preparation normalization
+463,"Pfefferminze, roh",Gemüse/Kräuter,Pfefferminze,VEGETABLES,Category mapping and preparation normalization
+13328,"Pferd, Filet, gebraten (ohne Zusatz von Fett und Salz)",Fleisch und Innereien/Sonstige Tierarten,"Pferd, Filet",MEAT_FISH,Category mapping and preparation normalization
+685,"Pferd, Filet, roh",Fleisch und Innereien/Sonstige Tierarten,"Pferd, Filet",MEAT_FISH,Category mapping and preparation normalization
+1670,"Pferderagout mit Sauce, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+624,"Pfirsich in Sirup, Konserve, abgetropft",Früchte/Früchte gekocht (inkl. Konserven),Pfirsich in Sirup (Konserve),FRUIT,Category mapping and preparation normalization
+625,"Pfirsich mit Süssungsmittel, Konserve, abgetropft",Früchte/Früchte gekocht (inkl. Konserven),Pfirsich mit Süssungsmittel (Konserve),FRUIT,Category mapping and preparation normalization
+401,"Pfirsich, gelb, roh",Früchte/Früchte frisch,"Pfirsich, gelb",FRUIT,Category mapping and preparation normalization
+1054,"Pflaume, gedünstet, abgetropft (ohne Zugabe von Zucker)",Früchte/Früchte gekocht (inkl. Konserven),Pflaume,FRUIT,Category mapping and preparation normalization
+475,"Pflaume, getrocknet",Früchte/Früchte getrocknet,"Pflaume, getrocknet",FRUIT,Category mapping and preparation normalization
+474,"Pflaume, roh",Früchte/Früchte frisch,Pflaume,FRUIT,Category mapping and preparation normalization
+1528,"Pflaumenwähe/-kuchen, hausgemacht, gebacken (mit Blätterteig)","Süssigkeiten/Kuchen, Torten und Cake;Gerichte/Kuchen und Gratins",,,Prepared dish or supplement
+1530,"Pflaumenwähe/-kuchen, hausgemacht, gebacken (mit Kuchenteig)","Süssigkeiten/Kuchen, Torten und Cake;Gerichte/Kuchen und Gratins",,,Prepared dish or supplement
+1129,"Pilz (Durchschnitt), gedünstet (ohne Zugabe von Fett und Salz)",Gemüse/Pilze,Pilz,VEGETABLES,Category mapping and preparation normalization
+1128,"Pilz (Durchschnitt), roh",Gemüse/Pilze,Pilz,VEGETABLES,Category mapping and preparation normalization
+1585,"Pilzrisotto, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+683,"Pilzsauce, gebunden",Verschiedenes/Saucen,"Pilzsauce, gebunden",SPICES_SAUCES,Category mapping and preparation normalization
+688,Pilzsuppe,Gerichte/Eintöpfe und Suppen,,,Prepared dish or supplement
+283,Pinienkerne,"Nüsse, Samen und Ölfrüchte",Pinienkerne,PANTRY,Category mapping and preparation normalization
+274,Pistazie,"Nüsse, Samen und Ölfrüchte",Pistazie,PANTRY,Category mapping and preparation normalization
+1532,"Pizza al tonno, gebacken",Gerichte/Italienische Gerichte,,,Prepared dish or supplement
+1533,"Pizza Calzone, gebacken",Gerichte/Italienische Gerichte,,,Prepared dish or supplement
+1534,"Pizza Hawaii, gebacken",Gerichte/Italienische Gerichte,,,Prepared dish or supplement
+1535,"Pizza Margherita, gebacken",Gerichte/Italienische Gerichte,,,Prepared dish or supplement
+1540,"Pizza mit Gemüse, gebacken",Gerichte/Italienische Gerichte,,,Prepared dish or supplement
+1536,"Pizza mit Mascarpone und Rucola, gebacken",Gerichte/Italienische Gerichte,,,Prepared dish or supplement
+1537,"Pizza Prosciutto e Funghi, gebacken",Gerichte/Italienische Gerichte,,,Prepared dish or supplement
+1538,"Pizza Prosciutto, gebacken",Gerichte/Italienische Gerichte,,,Prepared dish or supplement
+1539,"Pizza Quattro Formaggi, gebacken",Gerichte/Italienische Gerichte,,,Prepared dish or supplement
+14158,"Pizzateig (mit Olivenöl), gebacken","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teige",Pizzateig,CHILLED,Category mapping and preparation normalization
+907,"Pizzateig (mit Olivenöl), ungebacken","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teige",Pizzateig,CHILLED,Category mapping and preparation normalization
+13319,"Plätzli (Durchschnitt aus Geflügel, Kalb, Rind, Schwein), gebraten (ohne Zusatz von Fett und Salz)",Fleisch und Innereien,Plätzli,MEAT_FISH,Category mapping and preparation normalization
+14052,"Plätzli (Durchschnitt aus Rind, Kalb, Schwein, Geflügel), paniert, gebraten",Fleisch und Innereien,Plätzli,MEAT_FISH,Category mapping and preparation normalization
+1101,"Plätzli (Durchschnitt aus Rind, Kalb, Schwein, Geflügel), roh",Fleisch und Innereien,Plätzli,MEAT_FISH,Category mapping and preparation normalization
+10546,"Polenta nera (aus Maisgriess und Buchweizenmehl), gekocht","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Mais",Polenta nera,PANTRY,Category mapping and preparation normalization
+12982,Pommes Chips,Salzige Snacks/Chips,Pommes Chips,SWEETS_SNACKS,Category mapping and preparation normalization
+12983,Pommes Chips fettreduziert,Salzige Snacks/Chips,Pommes Chips fettreduziert,SWEETS_SNACKS,Category mapping and preparation normalization
+10450,"Pommes Frites (im Ofen gebacken), ungesalzen","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Kartoffeln und andere stärkereiche Knollen","Pommes Frites, ungesalzen",VEGETABLES,Category mapping and preparation normalization
+10449,"Pommes Frites (in HO Sonnenblumenöl frittiert), ungesalzen","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Kartoffeln und andere stärkereiche Knollen","Pommes Frites, ungesalzen",VEGETABLES,Category mapping and preparation normalization
+424,Popcorn,Salzige Snacks/Sonstige salzige Snacks,Popcorn,SWEETS_SNACKS,Category mapping and preparation normalization
+516,"Portwein, 18.5 vol%",Alkoholhaltige Getränke/Wein,Portwein,DRINKS,Category mapping and preparation normalization
+20,"Poulet, Brust, mit Haut, roh",Fleisch und Innereien/Geflügel,"Poulet, Brust, mit Haut",MEAT_FISH,Category mapping and preparation normalization
+22,"Poulet, Brust, ohne Haut, roh",Fleisch und Innereien/Geflügel,"Poulet, Brust",MEAT_FISH,Category mapping and preparation normalization
+13276,"Poulet, Brust, Schnitzel oder Geschnetzeltes, gebraten (ohne Zusatz von Fett und Salz)",Fleisch und Innereien/Geflügel,"Poulet, Brust",MEAT_FISH,Cooked chicken breast is the same cut
+13309,"Poulet, ganz, mit Haut, gebraten (ohne Zusatz von Fett und Salz)",Fleisch und Innereien/Geflügel,"Poulet, ganz, mit Haut",MEAT_FISH,Category mapping and preparation normalization
+711,"Poulet, ganz, mit Haut, roh",Fleisch und Innereien/Geflügel,"Poulet, ganz, mit Haut",MEAT_FISH,Category mapping and preparation normalization
+13310,"Poulet, Schenkel, mit Haut, gebraten (ohne Zusatz von Fett und Salz)",Fleisch und Innereien/Geflügel,"Poulet, Schenkel, mit Haut",MEAT_FISH,Category mapping and preparation normalization
+24,"Poulet, Schenkel, mit Haut, roh",Fleisch und Innereien/Geflügel,"Poulet, Schenkel, mit Haut",MEAT_FISH,Category mapping and preparation normalization
+26,"Poulet, Schenkel, ohne Haut, roh",Fleisch und Innereien/Geflügel,"Poulet, Schenkel",MEAT_FISH,Category mapping and preparation normalization
+1674,"Pouletgeschnetzeltes an Currysauce, hausgemacht",Fleisch und Innereien/Geflügel,,,Prepared dish stored outside the source Gerichte category
+987,"Preiselbeere, roh",Früchte/Früchte frisch,Preiselbeere,FRUIT,Category mapping and preparation normalization
+874,Prussien,Süssigkeiten/Guetzli,Prussien,SWEETS_SNACKS,Category mapping and preparation normalization
+806,"Pudding, Caramel",Süssigkeiten/Cremen und Pudding,"Pudding, Caramel",SWEETS_SNACKS,Category mapping and preparation normalization
+810,"Pudding, Schokolade",Süssigkeiten/Cremen und Pudding,"Pudding, Schokolade",SWEETS_SNACKS,Category mapping and preparation normalization
+809,"Pudding, Vanille",Süssigkeiten/Cremen und Pudding,"Pudding, Vanille",SWEETS_SNACKS,Category mapping and preparation normalization
+14137,"Puffreis, knusprig","Brote, Flocken und Frühstückscerealien/Müeslimischungen und Frühstückscerealien","Puffreis, knusprig",PANTRY,Category mapping and preparation normalization
+13501,"Quark, mit Früchten, gezuckert",Milch und Milchprodukte/Frischkäse und Quark,"Quark, mit Früchten",DAIRY_EGGS,Category mapping and preparation normalization
+571,"Quark, nature, halbfett",Milch und Milchprodukte/Frischkäse und Quark,"Quark, nature",DAIRY_EGGS,Category mapping and preparation normalization
+71,"Quark, nature, mager",Milch und Milchprodukte/Frischkäse und Quark,"Quark, nature",DAIRY_EGGS,Category mapping and preparation normalization
+70,"Quark, nature, Rahm",Milch und Milchprodukte/Frischkäse und Quark,"Quark, nature, Rahm",DAIRY_EGGS,Category mapping and preparation normalization
+1182,"Quarkblätterteig (mit Butter), ungebacken","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teige",Quarkblätterteig,CHILLED,Category mapping and preparation normalization
+1181,"Quarkblätterteig (mit pflanzlichem Fett), ungebacken","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teige",Quarkblätterteig,CHILLED,Category mapping and preparation normalization
+1542,"Quiche Lorraine, gebacken (mit Blätterteig)",Gerichte/Kuchen und Gratins,,,Prepared dish or supplement
+1541,"Quiche Lorraine, gebacken (mit Kuchenteig)",Gerichte/Kuchen und Gratins,,,Prepared dish or supplement
+13396,"Quinoa, gekocht (ohne Zugabe von Salz und Fett)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Sonstige Getreideprodukte",Quinoa,PANTRY,Category mapping and preparation normalization
+13394,"Quinoa, roh","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Sonstige Getreideprodukte",Quinoa,PANTRY,Category mapping and preparation normalization
+1055,"Quitte, gekocht, abgetropft (ohne Zugabe von Zucker)",Früchte/Früchte gekocht (inkl. Konserven),Quitte,FRUIT,Category mapping and preparation normalization
+476,"Quitte, roh",Früchte/Früchte frisch,Quitte,FRUIT,Category mapping and preparation normalization
+532,Raclettekäse,Milch und Milchprodukte/Hartkäse,Raclettekäse,DAIRY_EGGS,Category mapping and preparation normalization
+456,"Radieschen, roh",Gemüse/Gemüse frisch,Radieschen,VEGETABLES,Category mapping and preparation normalization
+1195,Rahm (Durchschnitt),Fette und Öle/Rahm,Rahm,DAIRY_EGGS,Category mapping and preparation normalization
+14206,"Rahmglace, Aroma",Süssigkeiten/Glacen auf Milchbasis,"Rahmglace, Aroma",FROZEN,Category mapping and preparation normalization
+694,"Rahmglace, Frucht",Süssigkeiten/Glacen auf Milchbasis,"Rahmglace, Frucht",FROZEN,Category mapping and preparation normalization
+953,Rahmkaramellen,"Süssigkeiten/Bonbons, Frucht- und Kaugummi",Rahmkaramellen,SWEETS_SNACKS,Category mapping and preparation normalization
+14240,"Rahmspinat, gekocht",Gemüse/Gemüse tiefgekühlt,Rahmspinat,FROZEN,Category mapping and preparation normalization
+1019,"Rande, gedämpft (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Rande,VEGETABLES,Category mapping and preparation normalization
+451,"Rande, roh",Gemüse/Gemüse frisch,Rande,VEGETABLES,Category mapping and preparation normalization
+600,Rapsöl,Fette und Öle/Öle,Rapsöl,SPICES_SAUCES,Category mapping and preparation normalization
+1069,"Rapsöl HOLL (high oleic, low linolenic)",Fette und Öle/Öle,Rapsöl HOLL,SPICES_SAUCES,Category mapping and preparation normalization
+1665,"Ratatouille, zubereitet",Gemüse/Gemüse gekocht (inkl. Konserven),,,Prepared dish or supplement
+533,Reblochon,Milch und Milchprodukte/Weichkäse,Reblochon,DAIRY_EGGS,Category mapping and preparation normalization
+28,"Reh, Ragout, roh",Fleisch und Innereien/Wild,"Reh, Ragout",MEAT_FISH,Category mapping and preparation normalization
+29,"Reh, Schnitzel, roh",Fleisch und Innereien/Wild,"Reh, Schnitzel",MEAT_FISH,Category mapping and preparation normalization
+1196,Reibkäse,Milch und Milchprodukte/Hartkäse,Reibkäse,DAIRY_EGGS,Category mapping and preparation normalization
+1065,"Reis parboiled, gekocht in Salzwasser (unjodiert)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Reis",Reis parboiled,PANTRY,Merge cooked and dry parboiled rice
+419,"Reis parboiled, trocken","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Reis",Reis parboiled,PANTRY,Merge cooked and dry parboiled rice
+1066,"Reis poliert, gekocht in Salzwasser (unjodiert)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Reis",Reis,PANTRY,Common white rice grocery name
+427,"Reis poliert, trocken","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Reis",Reis,PANTRY,Merge cooked and dry white rice
+1067,"Reis unpoliert, gekocht in Salzwasser (unjodiert)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Reis",Vollkornreis,PANTRY,Common brown rice grocery name
+428,"Reis unpoliert, trocken","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Reis",Vollkornreis,PANTRY,Merge cooked and dry brown rice
+13450,"Reisgetränk, nature",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Pflanzliche Getränke,"Reisgetränk, nature",DAIRY_EGGS,Category mapping and preparation normalization
+14133,"Reisgetränk, nature mit Calcium angereichert",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Pflanzliche Getränke,"Reisgetränk, nature",DAIRY_EGGS,Merge fortification variants
+361,"Rettich, roh",Gemüse/Gemüse frisch,Rettich,VEGETABLES,Category mapping and preparation normalization
+362,"Rhabarber, roh",Früchte/Früchte frisch,Rhabarber,FRUIT,Category mapping and preparation normalization
+13477,"Rhabarberkompott, gezuckert",Früchte/Früchte gekocht (inkl. Konserven),Rhabarberkompott,FRUIT,Category mapping and preparation normalization
+1547,"Rhabarberwähe/-kuchen, hausgemacht, gebacken (mit Blätterteig)","Süssigkeiten/Kuchen, Torten und Cake;Gerichte/Kuchen und Gratins",,,Prepared dish or supplement
+1548,"Rhabarberwähe/-kuchen, hausgemacht, gebacken (mit Kuchenteig)","Süssigkeiten/Kuchen, Torten und Cake;Gerichte/Kuchen und Gratins",,,Prepared dish or supplement
+1072,"Rind, Brust, gekocht (ohne Zugabe von Fett und Salz)",Fleisch und Innereien/Rind,"Rind, Brust",MEAT_FISH,Category mapping and preparation normalization
+719,"Rind, Brust, roh",Fleisch und Innereien/Rind,"Rind, Brust",MEAT_FISH,Category mapping and preparation normalization
+640,"Rind, Eckstück, roh",Fleisch und Innereien/Rind,"Rind, Eckstück",MEAT_FISH,Category mapping and preparation normalization
+13258,"Rind, Entrecôte, ""medium"" gebraten (ohne Zusatz von Fett und Salz)",Fleisch und Innereien/Rind,"Rind, Entrecôte",MEAT_FISH,Category mapping and preparation normalization
+30,"Rind, Entrecôte, roh",Fleisch und Innereien/Rind,"Rind, Entrecôte",MEAT_FISH,Category mapping and preparation normalization
+13262,"Rind, Filet, ""medium"" gebraten (ohne Zustatz von Fett und Salz)",Fleisch und Innereien/Rind,"Rind, Filet",MEAT_FISH,Category mapping and preparation normalization
+639,"Rind, Filet, roh",Fleisch und Innereien/Rind,"Rind, Filet",MEAT_FISH,Category mapping and preparation normalization
+13297,"Rind, Gehacktes, gebraten (ohne Zusatz von Fett und Salz)",Fleisch und Innereien/Rind,"Rind, Gehacktes",MEAT_FISH,Category mapping and preparation normalization
+6,"Rind, Gehacktes, mager, roh",Fleisch und Innereien/Rind,"Rind, Gehacktes",MEAT_FISH,Category mapping and preparation normalization
+14237,"Rind, Gehacktes, roh",Fleisch und Innereien/Rind,"Rind, Gehacktes",MEAT_FISH,Category mapping and preparation normalization
+37,"Rind, Geschnetzeltes, roh",Fleisch und Innereien/Rind,"Rind, Geschnetzeltes",MEAT_FISH,Category mapping and preparation normalization
+648,"Rind, Hals, roh",Fleisch und Innereien/Rind,"Rind, Hals",MEAT_FISH,Category mapping and preparation normalization
+32,"Rind, Hohrücken, roh",Fleisch und Innereien/Rind,"Rind, Hohrücken",MEAT_FISH,Category mapping and preparation normalization
+657,"Rind, Leber, roh",Fleisch und Innereien/Rind,"Rind, Leber",MEAT_FISH,Category mapping and preparation normalization
+34,"Rind, Runder Mocken, roh",Fleisch und Innereien/Rind,"Rind, Runder Mocken",MEAT_FISH,Category mapping and preparation normalization
+1075,"Rind, Schulter, Braten ""medium"", im Ofen gebraten (ohne Zugabe von Fett und Salz)",Fleisch und Innereien/Rind,"Rind, Schulter, Braten",MEAT_FISH,Merge doneness variants
+1074,"Rind, Schulter, Braten ""rare"", im Ofen gebraten (ohne Zugabe von Fett und Salz)",Fleisch und Innereien/Rind,"Rind, Schulter, Braten",MEAT_FISH,Merge doneness variants
+1076,"Rind, Schulter, Braten ""well done"", im Ofen gebraten (ohne Zugabe von Fett und Salz)",Fleisch und Innereien/Rind,"Rind, Schulter, Braten",MEAT_FISH,Merge doneness variants
+638,"Rind, Schulter, Braten, roh",Fleisch und Innereien/Rind,"Rind, Schulter, Braten",MEAT_FISH,Category mapping and preparation normalization
+35,"Rind, Siedfleisch, durchzogen,  roh",Fleisch und Innereien/Rind,"Rind, Siedfleisch, durchzogen",MEAT_FISH,Category mapping and preparation normalization
+13291,"Rind, Siedfleisch, durchzogen, gekocht (ohne Zusatz von Fett und Salz)",Fleisch und Innereien/Rind,"Rind, Siedfleisch, durchzogen",MEAT_FISH,Category mapping and preparation normalization
+13292,"Rind, Siedfleisch, mager, gekocht (ohne Zusatz von Fett and Salz)",Fleisch und Innereien/Rind,"Rind, Siedfleisch",MEAT_FISH,Category mapping and preparation normalization
+36,"Rind, Siedfleisch, mager, roh",Fleisch und Innereien/Rind,"Rind, Siedfleisch",MEAT_FISH,Category mapping and preparation normalization
+38,"Rind, Voressen, roh",Fleisch und Innereien/Rind,"Rind, Voressen",MEAT_FISH,Category mapping and preparation normalization
+656,"Rind, Zunge, roh",Fleisch und Innereien/Rind,"Rind, Zunge",MEAT_FISH,Category mapping and preparation normalization
+1103,"Rindfleisch (Durchschnitt exkl. Innereien, Rippensteak), roh",Fleisch und Innereien/Rind,Rindfleisch,MEAT_FISH,Category mapping and preparation normalization
+1672,"Rindsragout mit Sauce, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+14280,"Rindstatar, zubereitet",Fleisch und Innereien/Rind,,,Prepared dish or supplement
+701,"Rippli (Nierstück), roh",Fleisch- und Wurstwaren/Kochwurstware,Rippli,MEAT_FISH,Category mapping and preparation normalization
+14255,"Risotto mit Käse, hausgemacht","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Reis",,,Prepared dish stored outside the source Gerichte category
+1584,"Risotto ohne Käse, zubereitet","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Reis",,,Prepared dish or supplement
+1189,"Ristretto crème, ungezuckert",Alkoholfreie Getränke/Kaffee,Ristretto crème,DRINKS,Category mapping and preparation normalization
+1677,"Riz Casimir mit Kalbfleisch, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1675,"Riz Casimir mit Poulet, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+830,Roggenbrot mit Sauerteig,"Brote, Flocken und Frühstückscerealien/Brote und Brotwaren",Roggenbrot mit Sauerteig,BAKERY,Category mapping and preparation normalization
+748,"Roggenmehl, halbweiss, Typ 815","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Mehle und Stärke","Roggenmehl, halbweiss",PANTRY,Category mapping and preparation normalization
+752,"Roggenmehl, Ruch, Typ 1050","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Mehle und Stärke","Roggenmehl, Ruch",PANTRY,Category mapping and preparation normalization
+749,"Roggenmehl, Vollkorn, Schrot, Typ 1800","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Mehle und Stärke","Roggenmehl, Vollkorn, Schrot",PANTRY,Category mapping and preparation normalization
+846,Roggenschrotbrot,"Brote, Flocken und Frühstückscerealien/Brote und Brotwaren",Roggenschrotbrot,BAKERY,Category mapping and preparation normalization
+707,Rohessspeck,Fleisch- und Wurstwaren/Rohwurstware,Rohessspeck,MEAT_FISH,Category mapping and preparation normalization
+1117,Rohpökelwaren (Durchschnitt),Fleisch- und Wurstwaren/Rohwurstware,Rohpökelwaren,MEAT_FISH,Category mapping and preparation normalization
+693,Rohschinken,Fleisch- und Wurstwaren/Rohwurstware,Rohschinken,MEAT_FISH,Category mapping and preparation normalization
+1115,Rohwürste mit abgebrochener Reifung (Durchschnitt),Fleisch- und Wurstwaren/Rohwurstware,Rohwürste mit abgebrochener Reifung,MEAT_FISH,Category mapping and preparation normalization
+1114,Rohwürste/Dauerwürste (Durchschnitt),Fleisch- und Wurstwaren/Rohwurstware,Rohwürste/Dauerwürste,MEAT_FISH,Category mapping and preparation normalization
+429,Rollgerste,"Getreideprodukte, Hülsenfrüchte und Kartoffeln/Sonstige Getreideprodukte",Rollgerste,PANTRY,Category mapping and preparation normalization
+14200,"Rollgerste, gekocht in Salzwasser (unjodiert)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Sonstige Getreideprodukte",Rollgerste,PANTRY,Category mapping and preparation normalization
+805,Rollmops,Fisch/Fischerzeugnisse,Rollmops,MEAT_FISH,Category mapping and preparation normalization
+718,Rollschinken,Fleisch- und Wurstwaren/Kochwurstware,Rollschinken,MEAT_FISH,Category mapping and preparation normalization
+13333,"Rollschinken, gekocht (ohne Zusatz von Fett und Salz)",Fleisch- und Wurstwaren/Kochwurstware,Rollschinken,MEAT_FISH,Category mapping and preparation normalization
+484,Roquefort,Milch und Milchprodukte/Weichkäse,Roquefort,DAIRY_EGGS,Category mapping and preparation normalization
+1021,"Rosenkohl, gedämpft (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Rosenkohl,VEGETABLES,Category mapping and preparation normalization
+363,"Rosenkohl, roh",Gemüse/Gemüse frisch,Rosenkohl,VEGETABLES,Category mapping and preparation normalization
+477,"Rosine, getrocknet",Früchte/Früchte getrocknet,"Rosine, getrocknet",FRUIT,Category mapping and preparation normalization
+14269,"Rosmarin, getrocknet",Gemüse/Kräuter,"Rosmarin, getrocknet",SPICES_SAUCES,Category mapping and preparation normalization
+462,"Rosmarin, roh",Gemüse/Kräuter,Rosmarin,VEGETABLES,Category mapping and preparation normalization
+858,"Rösti (Fertig-Rösti), ungebraten","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Kartoffeln und andere stärkereiche Knollen","Rösti, ungebraten",VEGETABLES,Category mapping and preparation normalization
+1022,"Rotkohl, gedünstet (ohne Zugabe von Fett und Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Rotkohl,VEGETABLES,Category mapping and preparation normalization
+364,"Rotkohl, roh",Gemüse/Gemüse frisch,Rotkohl,VEGETABLES,Category mapping and preparation normalization
+829,Ruchbrot,"Brote, Flocken und Frühstückscerealien/Brote und Brotwaren",Ruchbrot,BAKERY,Category mapping and preparation normalization
+14077,Ruchbrot (mit jodiertem Kochsalz),"Brote, Flocken und Frühstückscerealien/Brote und Brotwaren",Ruchbrot,BAKERY,Category mapping and preparation normalization
+468,"Rucola, roh",Gemüse/Gemüse frisch,Rucola,VEGETABLES,Category mapping and preparation normalization
+916,Rüeblitorte,"Süssigkeiten/Kuchen, Torten und Cake",Rüeblitorte,SWEETS_SNACKS,Category mapping and preparation normalization
+1604,"Rührei mit Champignons, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1605,"Rührei mit Käse, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1603,"Rührei mit Kräutern, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1606,"Rührei mit Schinken, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1602,"Rührei, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1607,"Russischer Salat, zubereitet",Gerichte/Salate,,,Prepared dish or supplement
+875,"Sablé, Butter, hausgemacht",Süssigkeiten/Guetzli,"Sablé, Butter",SWEETS_SNACKS,Category mapping and preparation normalization
+783,Salametti,Fleisch- und Wurstwaren/Rohwurstware,Salametti,MEAT_FISH,Category mapping and preparation normalization
+1091,Salami,Fleisch- und Wurstwaren/Rohwurstware,Salami,MEAT_FISH,Category mapping and preparation normalization
+1094,Salami (Billiglinie),Fleisch- und Wurstwaren/Rohwurstware,Salami,MEAT_FISH,Category mapping and preparation normalization
+1201,"Salatsauce französisch, hausgemacht (mit Rapsöl)",Fette und Öle/Salatsaucen,Salatsauce französisch,SPICES_SAUCES,Category mapping and preparation normalization
+1200,"Salatsauce italienisch, hausgemacht (mit Olivenöl)",Fette und Öle/Salatsaucen,Salatsauce italienisch,SPICES_SAUCES,Category mapping and preparation normalization
+13503,"Salatsauce, französisch",Fette und Öle/Salatsaucen,Salatsauce französisch,SPICES_SAUCES,Merge punctuation-only naming variants
+13502,"Salatsauce, italienisch",Fette und Öle/Salatsaucen,Salatsauce italienisch,SPICES_SAUCES,Merge punctuation-only naming variants
+461,"Salbei, roh",Gemüse/Kräuter,Salbei,VEGETABLES,Category mapping and preparation normalization
+1089,Salsiz,Fleisch- und Wurstwaren/Rohwurstware,Salsiz,MEAT_FISH,Category mapping and preparation normalization
+1687,"Saltimbocca, gebraten in HOLL-Rapsöl",Fleisch und Innereien/Kalb,,,Prepared dish stored outside the source Gerichte category
+14088,"Salz, Himalayasalz","Verschiedenes/Salz, Gewürze und Aromen",Salz,SPICES_SAUCES,"One basic salt entry, source variants remain searchable aliases"
+14087,"Salz, Meersalz, Fleur de sel","Verschiedenes/Salz, Gewürze und Aromen",Salz,SPICES_SAUCES,"One basic salt entry, source variants remain searchable aliases"
+14086,"Salz, Meersalz, Standard, weiss, ohne zugesetztes Jod und Fluor","Verschiedenes/Salz, Gewürze und Aromen",Salz,SPICES_SAUCES,"One basic salt entry, source variants remain searchable aliases"
+1170,"Samen, Kerne, Nüsse (Durchschnitt), ungesalzen","Nüsse, Samen und Ölfrüchte","Samen, Kerne, Nüsse, ungesalzen",PANTRY,Category mapping and preparation normalization
+10562,"Samosa, frittiert",Gerichte/Asiatische Gerichte,,,Prepared dish or supplement
+10561,"Samosa, gebacken",Gerichte/Asiatische Gerichte,,,Prepared dish or supplement
+1551,Sandwich (Baguette) mit Aufschnitt,Gerichte/Sandwiches,,,Prepared dish or supplement
+1505,Sandwich (Baguette) mit Fleischkäse,Gerichte/Sandwiches,,,Prepared dish or supplement
+1559,Sandwich (Baguette) mit Halbhartkäse,Gerichte/Sandwiches,,,Prepared dish or supplement
+1561,Sandwich (Baguette) mit Mozzarella,Gerichte/Sandwiches,,,Prepared dish or supplement
+1549,Sandwich (Baguette) mit Rohschinken,Gerichte/Sandwiches,,,Prepared dish or supplement
+1555,Sandwich (Baguette) mit Salami,Gerichte/Sandwiches,,,Prepared dish or supplement
+1557,Sandwich (Baguette) mit Schinken,Gerichte/Sandwiches,,,Prepared dish or supplement
+1553,Sandwich (Baguette) mit Trockenfleisch,Gerichte/Sandwiches,,,Prepared dish or supplement
+1521,Sandwich (Baguette) mit Weichkäse,Gerichte/Sandwiches,,,Prepared dish or supplement
+1552,Sandwich (Ruchbrot) mit Aufschnitt,Gerichte/Sandwiches,,,Prepared dish or supplement
+1506,Sandwich (Ruchbrot) mit Fleischkäse,Gerichte/Sandwiches,,,Prepared dish or supplement
+1560,Sandwich (Ruchbrot) mit Halbhartkäse,Gerichte/Sandwiches,,,Prepared dish or supplement
+1562,Sandwich (Ruchbrot) mit Mozzarella,Gerichte/Sandwiches,,,Prepared dish or supplement
+1550,Sandwich (Ruchbrot) mit Rohschinken,Gerichte/Sandwiches,,,Prepared dish or supplement
+1556,Sandwich (Ruchbrot) mit Salami,Gerichte/Sandwiches,,,Prepared dish or supplement
+1558,Sandwich (Ruchbrot) mit Schinken,Gerichte/Sandwiches,,,Prepared dish or supplement
+1554,Sandwich (Ruchbrot) mit Trockenfleisch,Gerichte/Sandwiches,,,Prepared dish or supplement
+1520,Sandwich (Ruchbrot) mit Weichkäse,Gerichte/Sandwiches,,,Prepared dish or supplement
+414,"Sardelle im Öl, abgetropft",Fisch/Meeresfische,Sardelle im Öl,MEAT_FISH,Category mapping and preparation normalization
+10532,Sardellenpaste,Verschiedenes/Aufstriche,Sardellenpaste,SPICES_SAUCES,Seasoning paste
+413,"Sardine im Öl, abgetropft",Fisch/Meeresfische,Sardine im Öl,MEAT_FISH,Category mapping and preparation normalization
+13978,"Sardine, in Tomatensauce, Konserve",Fisch/Meeresfische,"Sardine, in Tomatensauce (Konserve)",MEAT_FISH,Category mapping and preparation normalization
+757,"Sardine, roh",Fisch/Meeresfische,Sardine,MEAT_FISH,Category mapping and preparation normalization
+781,Saucisse aux choux,Fleisch- und Wurstwaren/Rohwurstware,Saucisse aux choux,MEAT_FISH,Category mapping and preparation normalization
+780,Saucisson,Fleisch- und Wurstwaren/Rohwurstware,Saucisson,MEAT_FISH,Category mapping and preparation normalization
+1088,Saucisson vaudois,Fleisch- und Wurstwaren/Rohwurstware,Saucisson vaudois,MEAT_FISH,Category mapping and preparation normalization
+13341,"Saucisson, gekocht (ohne Zusatz von Fett und Salz)",Fleisch- und Wurstwaren/Rohwurstware,Saucisson,MEAT_FISH,Category mapping and preparation normalization
+647,"Sauerkraut, in Essig eingelegt",Gemüse/Gemüse gekocht (inkl. Konserven),"Sauerkraut, in Essig eingelegt",VEGETABLES,Category mapping and preparation normalization
+574,Sauerrahm,Fette und Öle/Rahm,Sauerrahm,DAIRY_EGGS,Category mapping and preparation normalization
+575,Saurer Halbrahm,Fette und Öle/Rahm,Saurer Halbrahm,DAIRY_EGGS,Category mapping and preparation normalization
+552,Sbrinz,Milch und Milchprodukte/Hartkäse,Sbrinz,DAIRY_EGGS,Category mapping and preparation normalization
+767,"Scampi (Kaisergranat), roh","Fisch/Meeresfrüchte, Krusten- und Schalentiere",Scampi,MEAT_FISH,Category mapping and preparation normalization
+13384,Schafmilch,Milch und Milchprodukte/Milch,Schafmilch,DAIRY_EGGS,Category mapping and preparation normalization
+14281,"Schalotte, roh",Gemüse/Gemüse frisch,Schalotte,VEGETABLES,Category mapping and preparation normalization
+551,Schaumwein,Alkoholhaltige Getränke/Wein,Schaumwein,DRINKS,Category mapping and preparation normalization
+13446,Schinkengipfeli,Salzige Snacks/Blätterteiggebäcke;Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+563,"Schmelzkäse, Scheibe, Rahm",Milch und Milchprodukte/Käseerzeugnisse,"Schmelzkäse, Scheibe, Rahm",DAIRY_EGGS,Category mapping and preparation normalization
+558,"Schmelzkäse, Scheibe, viertelfett",Milch und Milchprodukte/Käseerzeugnisse,"Schmelzkäse, Scheibe",DAIRY_EGGS,Category mapping and preparation normalization
+559,"Schmelzkäse, Scheibe, vollfett",Milch und Milchprodukte/Käseerzeugnisse,"Schmelzkäse, Scheibe",DAIRY_EGGS,Category mapping and preparation normalization
+565,"Schmelzkäse, streichfähig, Rahm",Milch und Milchprodukte/Käseerzeugnisse,"Schmelzkäse, streichfähig, Rahm",DAIRY_EGGS,Category mapping and preparation normalization
+560,"Schmelzkäse, streichfähig, viertelfett",Milch und Milchprodukte/Käseerzeugnisse,"Schmelzkäse, streichfähig",DAIRY_EGGS,Category mapping and preparation normalization
+561,"Schmelzkäse, streichfähig, vollfett",Milch und Milchprodukte/Käseerzeugnisse,"Schmelzkäse, streichfähig",DAIRY_EGGS,Category mapping and preparation normalization
+374,"Schnittlauch, roh",Gemüse/Kräuter,Schnittlauch,VEGETABLES,Category mapping and preparation normalization
+1685,Schnitzelbrot mit Cocktailsauce,Gerichte/Sandwiches,,,Prepared dish or supplement
+1686,Schnitzelbrot mit Tartarsauce,Gerichte/Sandwiches,,,Prepared dish or supplement
+14038,Schoggibrötli,Süssigkeiten/Sonstige süsse Backwaren,Schoggibrötli,SWEETS_SNACKS,Category mapping and preparation normalization
+196,"Schokolade, dunkel (bitter)",Süssigkeiten/Schokolade und Kakaoerzeugnisse,"Schokolade, dunkel",SWEETS_SNACKS,Category mapping and preparation normalization
+197,"Schokolade, weiss",Süssigkeiten/Schokolade und Kakaoerzeugnisse,"Schokolade, weiss",SWEETS_SNACKS,Category mapping and preparation normalization
+889,"Schokoladencake/ -gugelhopf/ -muffin, hausgemacht","Süssigkeiten/Kuchen, Torten und Cake",Schokoladencake/ -gugelhopf/ -muffin,SWEETS_SNACKS,Category mapping and preparation normalization
+807,Schokoladencrème,Süssigkeiten/Cremen und Pudding,Schokoladencrème,SWEETS_SNACKS,Category mapping and preparation normalization
+14230,"Schokoladenkuchen, feucht, hausgemacht","Süssigkeiten/Kuchen, Torten und Cake","Schokoladenkuchen, feucht",SWEETS_SNACKS,Category mapping and preparation normalization
+14302,"Schokoladenmousse, hausgemacht",Gerichte/Sonstige süsse Gerichte,,,Prepared dish or supplement
+960,Schokoladenpulver,Süssigkeiten/Schokolade und Kakaoerzeugnisse,Schokoladenpulver,SWEETS_SNACKS,Category mapping and preparation normalization
+415,"Scholle, roh",Fisch/Meeresfische,Scholle,MEAT_FISH,Category mapping and preparation normalization
+14035,Schümliguetzli,Süssigkeiten/Guetzli,Schümliguetzli,SWEETS_SNACKS,Category mapping and preparation normalization
+14039,Schümliguetzli mit Schokolade,Süssigkeiten/Guetzli,Schümliguetzli mit Schokolade,SWEETS_SNACKS,Category mapping and preparation normalization
+791,Schützenwurst,Fleisch- und Wurstwaren/Brühwurstware,Schützenwurst,MEAT_FISH,Category mapping and preparation normalization
+883,Schwarzwälder Kirschtorte,"Süssigkeiten/Kuchen, Torten und Cake",Schwarzwälder Kirschtorte,SWEETS_SNACKS,Category mapping and preparation normalization
+1023,"Schwarzwurzel, gedämpft (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Schwarzwurzel,VEGETABLES,Category mapping and preparation normalization
+452,"Schwarzwurzel, roh",Gemüse/Gemüse frisch,Schwarzwurzel,VEGETABLES,Category mapping and preparation normalization
+39,"Schwein, Brustspitz, roh",Fleisch und Innereien/Schwein,"Schwein, Brustspitz",MEAT_FISH,Category mapping and preparation normalization
+13270,"Schwein, Eckstück, Plätzli, gebraten (ohne Zusatz von Fett und Salz)",Fleisch und Innereien/Schwein,"Schwein, Eckstück, Plätzli",MEAT_FISH,Category mapping and preparation normalization
+679,"Schwein, Eckstück, roh",Fleisch und Innereien/Schwein,"Schwein, Eckstück",MEAT_FISH,Category mapping and preparation normalization
+13269,"Schwein, Filet, gebraten (ohne Zusatz von Fett und Salz)",Fleisch und Innereien/Schwein,"Schwein, Filet",MEAT_FISH,Category mapping and preparation normalization
+677,"Schwein, Filet, roh",Fleisch und Innereien/Schwein,"Schwein, Filet",MEAT_FISH,Category mapping and preparation normalization
+7,"Schwein, Gehacktes, roh",Fleisch und Innereien/Schwein,"Schwein, Gehacktes",MEAT_FISH,Category mapping and preparation normalization
+13285,"Schwein, Geschnetzeltes, gebraten (ohne Zusatz von Fett und Salz)",Fleisch und Innereien/Schwein,"Schwein, Geschnetzeltes",MEAT_FISH,Category mapping and preparation normalization
+40,"Schwein, Geschnetzeltes, roh",Fleisch und Innereien/Schwein,"Schwein, Geschnetzeltes",MEAT_FISH,Category mapping and preparation normalization
+13284,"Schwein, Hals, Steak, gebraten (ohne Zusatz von Fett und Salz)",Fleisch und Innereien/Schwein,"Schwein, Hals, Steak",MEAT_FISH,Category mapping and preparation normalization
+41,"Schwein, Hals, Steak, roh",Fleisch und Innereien/Schwein,"Schwein, Hals, Steak",MEAT_FISH,Category mapping and preparation normalization
+13289,"Schwein, Haxe, geschmort (ohne zusatz von Fett und Salz)",Fleisch und Innereien/Schwein,"Schwein, Haxe",MEAT_FISH,Category mapping and preparation normalization
+678,"Schwein, Haxe, roh",Fleisch und Innereien/Schwein,"Schwein, Haxe",MEAT_FISH,Category mapping and preparation normalization
+13283,"Schwein, Kotelett, gebraten (ohne Zusatz von Fett und Salz)",Fleisch und Innereien/Schwein,"Schwein, Kotelett",MEAT_FISH,Category mapping and preparation normalization
+8,"Schwein, Kotelett, roh",Fleisch und Innereien/Schwein,"Schwein, Kotelett",MEAT_FISH,Category mapping and preparation normalization
+689,"Schwein, Leber, roh",Fleisch und Innereien/Schwein,"Schwein, Leber",MEAT_FISH,Category mapping and preparation normalization
+42,"Schwein, Nierstück, roh",Fleisch und Innereien/Schwein,"Schwein, Nierstück",MEAT_FISH,Category mapping and preparation normalization
+43,"Schwein, Runder Mocken, roh",Fleisch und Innereien/Schwein,"Schwein, Runder Mocken",MEAT_FISH,Category mapping and preparation normalization
+1077,"Schwein, Schulter, Braten ""medium"", im Ofen gebraten (ohne Zugabe von Fett und Salz)",Fleisch und Innereien/Schwein,"Schwein, Schulter, Braten",MEAT_FISH,Category mapping and preparation normalization
+1079,"Schwein, Schulter, Braten ""well done"", im Ofen gebraten (ohne Zugabe von Fett und Salz)",Fleisch und Innereien/Schwein,"Schwein, Schulter, Braten",MEAT_FISH,Category mapping and preparation normalization
+676,"Schwein, Schulter, Braten, roh",Fleisch und Innereien/Schwein,"Schwein, Schulter, Braten",MEAT_FISH,Category mapping and preparation normalization
+9,"Schwein, Voressen, roh",Fleisch und Innereien/Schwein,"Schwein, Voressen",MEAT_FISH,Category mapping and preparation normalization
+1102,"Schweinefleisch (Durchschnitt exkl. Innereien, Kotelett, Haxe), roh",Fleisch und Innereien/Schwein,Schweinefleisch,MEAT_FISH,Category mapping and preparation normalization
+594,Schweineschmalz,Fette und Öle/Fette,Schweineschmalz,SPICES_SAUCES,Category mapping and preparation normalization
+1085,Schweinsbratwurst,Fleisch- und Wurstwaren/Rohwurstware,Schweinsbratwurst,MEAT_FISH,Category mapping and preparation normalization
+14089,"Schweinsbratwurst, gebraten (ohne Zusatz von Fett und Salz)",Fleisch- und Wurstwaren/Rohwurstware,Schweinsbratwurst,MEAT_FISH,Category mapping and preparation normalization
+1668,"Schweinspiccata, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1671,"Schweinsragout mit Sauce, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1086,Schweinswurst,Fleisch- und Wurstwaren/Brühwurstware,Schweinswurst,MEAT_FISH,Category mapping and preparation normalization
+760,"Seehecht, roh",Fisch/Meeresfische,Seehecht,MEAT_FISH,Category mapping and preparation normalization
+754,"Seelachs, roh",Fisch/Meeresfische,Seelachs,MEAT_FISH,Category mapping and preparation normalization
+755,"Seezunge, roh",Fisch/Meeresfische,Seezunge,MEAT_FISH,Category mapping and preparation normalization
+14118,Seitan,Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Pflanzliche Proteinlieferanten,Seitan,CHILLED,Category mapping and preparation normalization
+1660,"Sellerie-Piccata, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1655,"Selleriescheiben, paniert, zubereitet",Gemüse/Gemüse gekocht (inkl. Konserven),,,Prepared dish or supplement
+1463,Semmeli,"Brote, Flocken und Frühstückscerealien/Brote und Brotwaren",Semmeli,BAKERY,Category mapping and preparation normalization
+13464,Senf,Verschiedenes/Saucen,Senf,SPICES_SAUCES,Category mapping and preparation normalization
+14107,Sesamöl,Fette und Öle/Öle,Sesamöl,SPICES_SAUCES,Category mapping and preparation normalization
+280,Sesamsamen ungeschält,"Nüsse, Samen und Ölfrüchte",Sesamsamen ungeschält,PANTRY,Category mapping and preparation normalization
+408,"Sesamsamen, geschält","Nüsse, Samen und Ölfrüchte",Sesamsamen,PANTRY,Category mapping and preparation normalization
+515,"Sherry, 18.5 vol%",Alkoholhaltige Getränke/Wein,Sherry,DRINKS,Category mapping and preparation normalization
+1697,"Siedfleischsalat, zubereitet",Gerichte/Salate,,,Prepared dish or supplement
+494,"Silberzwiebel, in Essig eingelegt",Gemüse/Gemüse gekocht (inkl. Konserven),"Silberzwiebel, in Essig eingelegt",VEGETABLES,Category mapping and preparation normalization
+569,Sirup unverdünnt,Alkoholfreie Getränke/Sirup,Sirup,DRINKS,Common syrup grocery name
+1132,Sirup zubereitet (verdünnt im Verhältnis 1:5.5),Alkoholfreie Getränke/Süssgetränke,Sirup,DRINKS,Prepared dilution is the same syrup grocery
+14147,"Soja, texturiert (Granulat, Schnetzel), trocken",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Pflanzliche Proteinlieferanten,"Soja, texturiert",PANTRY,Dry textured soy is shelf-stable
+1061,"Sojabohne, gekocht (ohne Zugabe von Fett und Salz)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Hülsenfrüchte","Sojabohne, getrocknet",PANTRY,Category mapping and preparation normalization
+442,"Sojabohne, getrocknet","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Hülsenfrüchte","Sojabohne, getrocknet",PANTRY,Category mapping and preparation normalization
+72,"Sojagetränk, nature",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Pflanzliche Getränke,"Sojagetränk, nature",DAIRY_EGGS,Category mapping and preparation normalization
+14129,"Sojagetränk, nature, mit Calcium and Vitaminen angereichert",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Pflanzliche Getränke,"Sojagetränk, nature",DAIRY_EGGS,Merge fortification variants
+14223,"Sojagetränk, Schokolade",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Pflanzliche Getränke,"Sojagetränk, Schokolade",DAIRY_EGGS,Category mapping and preparation normalization
+996,"Sojamehl, entfettet","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Mehle und Stärke","Sojamehl, entfettet",PANTRY,Category mapping and preparation normalization
+995,"Sojamehl, vollfett","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Mehle und Stärke",Sojamehl,PANTRY,Category mapping and preparation normalization
+603,Sojaöl,Fette und Öle/Öle,Sojaöl,SPICES_SAUCES,Category mapping and preparation normalization
+13456,Sojasauce,Verschiedenes/Saucen,Sojasauce,SPICES_SAUCES,Category mapping and preparation normalization
+466,"Sojasprossen, roh",Gemüse/Sprossen und Keimlinge,Sojasprossen,VEGETABLES,Category mapping and preparation normalization
+281,Sonnenblumenkerne,"Nüsse, Samen und Ölfrüchte",Sonnenblumenkerne,PANTRY,Category mapping and preparation normalization
+598,Sonnenblumenöl,Fette und Öle/Öle,Sonnenblumenöl,SPICES_SAUCES,Category mapping and preparation normalization
+1068,"Sonnenblumenöl HO (high oleic), raffiniert",Fette und Öle/Öle,"Sonnenblumenöl HO, raffiniert",SPICES_SAUCES,Category mapping and preparation normalization
+892,"Sorbet, Frucht",Süssigkeiten/Glacen auf Wasserbasis,"Sorbet, Frucht",FROZEN,Category mapping and preparation normalization
+1024,"Spargel (weiss und grün), gedämpft (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Spargel,VEGETABLES,Category mapping and preparation normalization
+443,"Spargel (weiss und grün), roh",Gemüse/Gemüse frisch,Spargel,VEGETABLES,Category mapping and preparation normalization
+14162,"Spargel, grün, roh",Gemüse/Gemüse frisch,"Spargel, grün",VEGETABLES,Category mapping and preparation normalization
+14161,"Spargel, weiss, roh",Gemüse/Gemüse frisch,"Spargel, weiss",VEGETABLES,Category mapping and preparation normalization
+14198,Spätzli gebraten (ohne Zugabe von Fett und Salz),"Getreideprodukte, Hülsenfrüchte und Kartoffeln/Sonstige Getreideprodukte",Spätzli,CHILLED,Merge fried preparation with fresh pasta
+14184,Spätzli gebraten mit Butter,"Getreideprodukte, Hülsenfrüchte und Kartoffeln/Sonstige Getreideprodukte",Spätzli,CHILLED,Merge fried preparation with fresh pasta
+14180,"Spätzli, gekocht, abgetropft, hausgemacht","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Sonstige Getreideprodukte",Spätzli,CHILLED,Fresh pasta
+1025,"Spinat, gedämpft (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Spinat,VEGETABLES,Category mapping and preparation normalization
+365,"Spinat, roh",Gemüse/Gemüse frisch,Spinat,VEGETABLES,Category mapping and preparation normalization
+1567,"Spinatkuchen, gebacken (mit Blätterteig)",Gerichte/Kuchen und Gratins,,,Prepared dish or supplement
+1566,"Spinatkuchen, gebacken (mit Kuchenteig)",Gerichte/Kuchen und Gratins,,,Prepared dish or supplement
+646,"Spirituosen 40 vol% (z.B. Vodka, Gin)",Alkoholhaltige Getränke/Spirituosen,Spirituosen 40 vol%,DRINKS,Category mapping and preparation normalization
+917,Spitzbube (Mürbeteiggebäck mit Konfitüre),Süssigkeiten/Sonstige süsse Backwaren,Spitzbube,SWEETS_SNACKS,Category mapping and preparation normalization
+843,St. Galler Bürli (halbweiss),"Brote, Flocken und Frühstückscerealien/Brote und Brotwaren",St. Galler Bürli,BAKERY,Category mapping and preparation normalization
+792,St. Galler Schüblig,Fleisch- und Wurstwaren/Brühwurstware,St. Galler Schüblig,MEAT_FISH,Category mapping and preparation normalization
+570,St. Paulin,Milch und Milchprodukte/Hartkäse,St. Paulin,DAIRY_EGGS,Category mapping and preparation normalization
+400,"Stachelbeere, roh",Früchte/Früchte frisch,Stachelbeere,FRUIT,Category mapping and preparation normalization
+1026,"Stangensellerie, gedämpft (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Stangensellerie,VEGETABLES,Category mapping and preparation normalization
+366,"Stangensellerie, roh",Gemüse/Gemüse frisch,Stangensellerie,VEGETABLES,Category mapping and preparation normalization
+1040,"Steinpilz, gedünstet (ohne Zugabe von Fett und Salz)",Gemüse/Pilze,Steinpilz,VEGETABLES,Category mapping and preparation normalization
+455,"Steinpilz, roh",Gemüse/Pilze,Steinpilz,VEGETABLES,Category mapping and preparation normalization
+13418,"Strudelteig, ungebacken","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teige",Strudelteig,CHILLED,Category mapping and preparation normalization
+770,Surimi,Fisch/Fischerzeugnisse,Surimi,MEAT_FISH,Category mapping and preparation normalization
+13407,"Süsskartoffel, gedämpft (ohne Zugabe von Salz)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Kartoffeln und andere stärkereiche Knollen",Süsskartoffel,VEGETABLES,Category mapping and preparation normalization
+14262,"Süsskartoffel, im Ofen gebacken (ohne Zubage von Fett und Salz)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Kartoffeln und andere stärkereiche Knollen",Süsskartoffel,VEGETABLES,Category mapping and preparation normalization
+13406,"Süsskartoffel, roh","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Kartoffeln und andere stärkereiche Knollen",Süsskartoffel,VEGETABLES,Category mapping and preparation normalization
+1609,"Taboulé, zubereitet (mit Bulgur)",Gerichte/Salate,,,Prepared dish or supplement
+1610,"Taboulé, zubereitet (mit Couscous)",Gerichte/Salate,,,Prepared dish or supplement
+1684,"Tartarsauce mit Rapsöl-Mayonnaise, hausgemacht",Verschiedenes/Saucen,Tartarsauce mit Rapsöl-Mayonnaise,SPICES_SAUCES,Category mapping and preparation normalization
+14231,Tarte au citron,"Süssigkeiten/Kuchen, Torten und Cake",Tarte au citron,SWEETS_SNACKS,Category mapping and preparation normalization
+803,"Tee, ungezuckert",Alkoholfreie Getränke/Tee,Tee,DRINKS,Category mapping and preparation normalization
+1062,"Teigwaren mit Ei, gekocht im Salzwasser (unjodiert)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teigwaren",Teigwaren mit Ei,PANTRY,Category mapping and preparation normalization
+799,"Teigwaren mit Ei, trocken","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teigwaren",Teigwaren mit Ei,PANTRY,Category mapping and preparation normalization
+1063,"Teigwaren ohne Ei, gekocht im Salzwasser (unjodiert)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teigwaren",Teigwaren ohne Ei,PANTRY,Category mapping and preparation normalization
+800,"Teigwaren ohne Ei, trocken","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teigwaren",Teigwaren ohne Ei,PANTRY,Category mapping and preparation normalization
+1064,"Teigwaren ohne Ei, Vollkorn, gekocht im Salzwasser (unjodiert)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teigwaren","Teigwaren ohne Ei, Vollkorn",PANTRY,Category mapping and preparation normalization
+801,"Teigwaren ohne Ei, Vollkorn, trocken","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teigwaren","Teigwaren ohne Ei, Vollkorn",PANTRY,Category mapping and preparation normalization
+13462,"Teigwaren, frisch, gefüllt mit Fleisch, gekocht (ohne Zugabe von Fett und Salz)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teigwaren",Ravioli mit Fleisch,CHILLED,Fresh filled pasta
+13498,"Teigwaren, frisch, gefüllt mit Spinat und Ricotta, gekocht (ohne Zugabe von Fett und Salz)","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teigwaren",Ravioli mit Spinat und Ricotta,CHILLED,Fresh filled pasta
+13489,"Teigwaren, frisch, gefüllt mit Spinat und Ricotta, roh","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Teigwaren",Ravioli mit Spinat und Ricotta,CHILLED,Merge raw and cooked fresh filled pasta
+1611,"Teigwarenauflauf mit Schinken, zubereitet",Gerichte/Kuchen und Gratins,,,Prepared dish or supplement
+1598,Teigwarensalat mit französischer Sauce,Gerichte/Salate,,,Prepared dish or supplement
+1597,Teigwarensalat mit italienischer Sauce,Gerichte/Salate,,,Prepared dish or supplement
+59,"Teilentrahmte Milch, pasteurisiert",Milch und Milchprodukte/Milch,Teilentrahmte Milch,DAIRY_EGGS,Category mapping and preparation normalization
+61,"Teilentrahmte Milch, UHT",Milch und Milchprodukte/Milch,Teilentrahmte Milch,DAIRY_EGGS,Category mapping and preparation normalization
+14251,"Tempeh, nature",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Pflanzliche Proteinlieferanten,"Tempeh, nature",CHILLED,Category mapping and preparation normalization
+774,Terrine de Campagne,Fleisch- und Wurstwaren/Kochwurstware,Terrine de Campagne,MEAT_FISH,Category mapping and preparation normalization
+828,Tessinerbrot,"Brote, Flocken und Frühstückscerealien/Brote und Brotwaren",Tessinerbrot,BAKERY,Category mapping and preparation normalization
+495,Tête de Moine,Milch und Milchprodukte/Hartkäse,Tête de Moine,DAIRY_EGGS,Category mapping and preparation normalization
+418,"Thon im Öl, abgetropft",Fisch/Meeresfische,Thon im Öl,MEAT_FISH,Category mapping and preparation normalization
+417,"Thon im Wasser, abgetropft",Fisch/Meeresfische,Thon im Wasser,MEAT_FISH,Category mapping and preparation normalization
+1613,Thonsalat an Essig-Öl-Sauce (aus Thon im Wasser),Gerichte/Salate,,,Prepared dish or supplement
+756,"Thunfisch, roh",Fisch/Meeresfische,Thunfisch,MEAT_FISH,Category mapping and preparation normalization
+460,"Thymian, roh",Gemüse/Kräuter,Thymian,VEGETABLES,Category mapping and preparation normalization
+556,"Tilsiter, pasteurisiert, vollfett",Milch und Milchprodukte/Hartkäse,Tilsiter,DAIRY_EGGS,Category mapping and preparation normalization
+557,"Tilsiter, Rohmilch, vollfett",Milch und Milchprodukte/Hartkäse,Tilsiter,DAIRY_EGGS,Category mapping and preparation normalization
+14023,Tiramisu,Gerichte/Sonstige süsse Gerichte,,,Prepared dish or supplement
+887,Tirolercake,"Süssigkeiten/Kuchen, Torten und Cake",Tirolercake,SWEETS_SNACKS,Category mapping and preparation normalization
+827,Toastbrot mit Butter,"Brote, Flocken und Frühstückscerealien/Brote und Brotwaren",Toastbrot mit Butter,BAKERY,Category mapping and preparation normalization
+826,Toastbrot mit Pflanzenölen,"Brote, Flocken und Frühstückscerealien/Brote und Brotwaren",Toastbrot mit Pflanzenölen,BAKERY,Category mapping and preparation normalization
+825,"Toastbrot, Vollkorn","Brote, Flocken und Frühstückscerealien/Brote und Brotwaren","Toastbrot, Vollkorn",BAKERY,Category mapping and preparation normalization
+14109,"Toastbrot,dunkel oder Mehrkorn","Brote, Flocken und Frühstückscerealien/Brote und Brotwaren","Toastbrot, dunkel oder Mehrkorn",BAKERY,Category mapping and preparation normalization
+13437,"Tofu, fest, nature (Durchschnitt)",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Pflanzliche Proteinlieferanten,Tofu,CHILLED,Common grocery name
+14167,"Tofu, fest, nature (Durchschnitt), gebraten (ohne Zugabe von Fett und Salz)",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Pflanzliche Proteinlieferanten,Tofu,CHILLED,Merge cooked tofu
+14120,"Tofu, fest, nature (hergestellt mit Calciumsalz)",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Pflanzliche Proteinlieferanten,Tofu,CHILLED,Merge production variants
+14119,"Tofu, fest, nature (hergestellt mit Nigari)",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Pflanzliche Proteinlieferanten,Tofu,CHILLED,Merge production variants
+14090,"Tofu, geräuchert (Durchschnitt)",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Pflanzliche Proteinlieferanten,"Tofu, geräuchert",CHILLED,Category mapping and preparation normalization
+14168,"Tofu, geräuchert (Durchschnitt), gebraten (ohne Zugabe von Fett und Salz)",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Pflanzliche Proteinlieferanten,"Tofu, geräuchert",CHILLED,Category mapping and preparation normalization
+14122,"Tofu, geräuchert (hergestellt mit Calciumsalz)",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Pflanzliche Proteinlieferanten,"Tofu, geräuchert",CHILLED,Category mapping and preparation normalization
+14121,"Tofu, geräuchert (hergestellt mit Nigari)",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Pflanzliche Proteinlieferanten,"Tofu, geräuchert",CHILLED,Category mapping and preparation normalization
+13438,"Tofu, seidig (weich), nature",Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Pflanzliche Proteinlieferanten,"Tofu, seidig, nature",CHILLED,Category mapping and preparation normalization
+1027,"Tomate, gedünstet (ohne Zugabe von Fett und Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Tomaten,VEGETABLES,Cooked tomato uses the same fresh grocery
+637,"Tomate, geschält (Konserve)",Gemüse/Gemüse gekocht (inkl. Konserven),Tomaten (Konserve),VEGETABLES,Keep canned tomatoes separate from fresh
+13463,"Tomate, getrocknet",Gemüse/Gemüse getrocknet,"Tomate, getrocknet",VEGETABLES,Category mapping and preparation normalization
+13490,"Tomate, getrocknet, in Öl eingelegt, abgetropft",Gemüse/Gemüse getrocknet,"Tomate, getrocknet, in Öl eingelegt",VEGETABLES,Category mapping and preparation normalization
+348,"Tomate, roh",Gemüse/Gemüse frisch,Tomaten,VEGETABLES,Common shopping name; merge fresh and cooked tomato
+1617,"Tomatenkuchen, gebacken (mit Blätterteig)",Gerichte/Kuchen und Gratins,,,Prepared dish or supplement
+1618,"Tomatenkuchen, gebacken (mit Kuchenteig)",Gerichte/Kuchen und Gratins,,,Prepared dish or supplement
+636,Tomatenpüree,Gemüse/Gemüse gekocht (inkl. Konserven),Tomatenmark,SPICES_SAUCES,Tomato concentrate belongs with cooking sauces
+10567,"Tomatenrisotto, hausgemacht",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+564,Tomatensaft,Alkoholfreie Getränke/Frucht- und Gemüsesäfte;Gemüse/Gemüsesäfte,Tomatensaft,DRINKS,Category mapping and preparation normalization
+667,Tomatensauce,Verschiedenes/Saucen,Tomatensauce,SPICES_SAUCES,Category mapping and preparation normalization
+670,Tomatensuppe,Gerichte/Eintöpfe und Suppen,,,Prepared dish or supplement
+615,Tomme,Milch und Milchprodukte/Weichkäse,Tomme,DAIRY_EGGS,Category mapping and preparation normalization
+13442,"Topinambur, gekocht (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Topinambur,VEGETABLES,Category mapping and preparation normalization
+13441,"Topinambur, roh",Gemüse/Gemüse frisch,Topinambur,VEGETABLES,Category mapping and preparation normalization
+478,"Traube, weiss, roh",Früchte/Früchte frisch,"Traube, weiss",FRUIT,Category mapping and preparation normalization
+592,Traubenkernöl,Fette und Öle/Öle,Traubenkernöl,SPICES_SAUCES,Category mapping and preparation normalization
+573,Traubensaft,Früchte/Fruchtsäfte;Alkoholfreie Getränke/Frucht- und Gemüsesäfte,Traubensaft,DRINKS,Category mapping and preparation normalization
+768,Traubenzucker,Süssigkeiten/Zucker und Süssstoffe,Traubenzucker,PANTRY,Category mapping and preparation normalization
+47,Trinkwasser (Mittelwert Schweiz),Alkoholfreie Getränke/Trinkwasser,Trinkwasser,DRINKS,Category mapping and preparation normalization
+709,Trockenfleisch,Fleisch- und Wurstwaren/Rohwurstware,Trockenfleisch,MEAT_FISH,Category mapping and preparation normalization
+14291,"Trutenbrust, gepökelt, gekocht, in Scheiben",Fleisch- und Wurstwaren/Kochwurstware,"Trutenbrust, gepökelt, in Scheiben",MEAT_FISH,Category mapping and preparation normalization
+13275,"Truthahn, Brust, Schnitzel oder Geschnetzeltes, gebraten (ohne Zusatz von Fett und Salz)",Fleisch und Innereien/Geflügel,"Truthahn, Brust, Schnitzel oder Geschnetzeltes",MEAT_FISH,Category mapping and preparation normalization
+713,"Truthahn, Brust, Schnitzel oder Geschnetzeltes, roh",Fleisch und Innereien/Geflügel,"Truthahn, Brust, Schnitzel oder Geschnetzeltes",MEAT_FISH,Category mapping and preparation normalization
+14003,Tzatziki,Verschiedenes/Saucen,Tzatziki,CHILLED,Refrigerated dip
+534,Vacherin Mont d'Or,Milch und Milchprodukte/Weichkäse,Vacherin Mont d'Or,DAIRY_EGGS,Category mapping and preparation normalization
+13413,"Vanillecrème, hausgemacht, gekocht",Süssigkeiten/Cremen und Pudding,Vanillecrème,SWEETS_SNACKS,Category mapping and preparation normalization
+1202,Vinaigrette (mit Rapsöl),Fette und Öle/Salatsaucen,Vinaigrette,SPICES_SAUCES,Category mapping and preparation normalization
+1680,Vitello tonnato mit Garnitur,Fleisch und Innereien/Kalb,,,"Prepared Vitello tonnato dish, despite meat category"
+1679,Vitello tonnato ohne Garnitur,Fleisch und Innereien/Kalb,,,"Prepared Vitello tonnato dish, despite meat category"
+802,Vollkornreiswaffel,"Brote, Flocken und Frühstückscerealien/Knäckebrote, Zwieback, Crackers und Waffeln",Vollkornreiswaffel,BAKERY,Category mapping and preparation normalization
+14278,Vollkornreiswaffel mit Honig oder Früchten,"Brote, Flocken und Frühstückscerealien/Knäckebrote, Zwieback, Crackers und Waffeln",Vollkornreiswaffel mit Honig oder Früchten,BAKERY,Category mapping and preparation normalization
+14277,Vollkornreiswaffel mit süssem Überzug,"Brote, Flocken und Frühstückscerealien/Knäckebrote, Zwieback, Crackers und Waffeln",Vollkornreiswaffel mit süssem Überzug,BAKERY,Category mapping and preparation normalization
+62,"Vollmilch, pasteurisiert",Milch und Milchprodukte/Milch,Milch,DAIRY_EGGS,One ordinary full milk entry
+14126,"Vollmilch, standardisiert, 3.5% Fett, UHT",Milch und Milchprodukte/Milch,Milch,DAIRY_EGGS,Standardized full milk is the same basic grocery
+63,"Vollmilch, UHT",Milch und Milchprodukte/Milch,Milch,DAIRY_EGGS,UHT and pasteurized full milk are one basic grocery
+585,Vollmilchpulver,Milch und Milchprodukte/Milch,Vollmilchpulver,DAIRY_EGGS,Category mapping and preparation normalization
+65,"Vollrahm, pasteurisiert",Fette und Öle/Rahm,Rahm,DAIRY_EGGS,Use the common shopping name
+66,"Vollrahm, UHT",Fette und Öle/Rahm,Rahm,DAIRY_EGGS,Merge heat-treatment variants
+692,Vorderschinken,Fleisch- und Wurstwaren/Kochwurstware,Vorderschinken,MEAT_FISH,Category mapping and preparation normalization
+49,Vorzugsbutter,Fette und Öle/Fette,Butter,DAIRY_EGGS,Use the common shopping name
+14016,"Waffel, frisch",Süssigkeiten/Sonstige süsse Backwaren,"Waffel, frisch",SWEETS_SNACKS,Category mapping and preparation normalization
+14304,"Waffelguetzli, gefüllt, mit Schokoladenüberzug",Süssigkeiten/Guetzli,"Waffelguetzli, gefüllt, mit Schokoladenüberzug",SWEETS_SNACKS,Category mapping and preparation normalization
+824,Walliser Roggenbrot,"Brote, Flocken und Frühstückscerealien/Brote und Brotwaren",Walliser Roggenbrot,BAKERY,Category mapping and preparation normalization
+10542,Wasabi Paste,Verschiedenes/Saucen,Wasabi Paste,SPICES_SAUCES,Category mapping and preparation normalization
+893,Wassereis,Süssigkeiten/Glacen auf Wasserbasis,Wassereis,FROZEN,Category mapping and preparation normalization
+402,"Wassermelone, roh",Früchte/Früchte frisch,Wassermelone,FRUIT,Category mapping and preparation normalization
+954,"Weichkaramellen, Bonbons","Süssigkeiten/Bonbons, Frucht- und Kaugummi","Weichkaramellen, Bonbons",SWEETS_SNACKS,Category mapping and preparation normalization
+1197,Weichkäse (Durchschnitt ohne fettreduzierte Varianten),Milch und Milchprodukte/Weichkäse,Weichkäse,DAIRY_EGGS,Category mapping and preparation normalization
+13924,Weichkäse aus Ziegenmilch,Milch und Milchprodukte/Weichkäse,Weichkäse aus Ziegenmilch,DAIRY_EGGS,Category mapping and preparation normalization
+631,"Weichkäse, Doppelrahm",Milch und Milchprodukte/Weichkäse,"Weichkäse, Doppelrahm",DAIRY_EGGS,Category mapping and preparation normalization
+13392,"Weichkäse, Rahm",Milch und Milchprodukte/Weichkäse,"Weichkäse, Rahm",DAIRY_EGGS,Category mapping and preparation normalization
+13391,"Weichkäse, vollfett",Milch und Milchprodukte/Weichkäse,Weichkäse,DAIRY_EGGS,Category mapping and preparation normalization
+509,"Wein rot, 12 vol%",Alkoholhaltige Getränke/Wein,Wein rot,DRINKS,Category mapping and preparation normalization
+10477,"Wein rot, 13.5 vol%",Alkoholhaltige Getränke/Wein,Wein rot,DRINKS,Category mapping and preparation normalization
+508,"Wein rot, 9 vol%",Alkoholhaltige Getränke/Wein,Wein rot,DRINKS,Category mapping and preparation normalization
+510,"Wein weiss, 11 vol%",Alkoholhaltige Getränke/Wein,Wein weiss,DRINKS,Category mapping and preparation normalization
+511,"Wein weiss, 12.5 vol%",Alkoholhaltige Getränke/Wein,Wein weiss,DRINKS,Category mapping and preparation normalization
+10478,"Wein weiss, gespritzt, sauer",Alkoholhaltige Getränke/Wein,"Wein weiss, gespritzt, sauer",DRINKS,Category mapping and preparation normalization
+10479,"Wein weiss, gespritzt, süss",Alkoholhaltige Getränke/Wein,"Wein weiss, gespritzt, süss",DRINKS,Category mapping and preparation normalization
+823,Weissbrot,"Brote, Flocken und Frühstückscerealien/Brote und Brotwaren",Weissbrot,BAKERY,Category mapping and preparation normalization
+1028,"Weisskohl, gedämpft (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Weisskohl,VEGETABLES,Category mapping and preparation normalization
+1029,"Weisskohl, gedünstet (ohne Zugabe von Fett und Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Weisskohl,VEGETABLES,Category mapping and preparation normalization
+453,"Weisskohl, roh",Gemüse/Gemüse frisch,Weisskohl,VEGETABLES,Category mapping and preparation normalization
+1273,Weisswurst,Fleisch- und Wurstwaren/Brühwurstware,Weisswurst,MEAT_FISH,Category mapping and preparation normalization
+734,"Weizen (Weichweizen), ganzes Korn","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Sonstige Getreideprodukte","Weizen, ganzes Korn",PANTRY,Category mapping and preparation normalization
+939,"Weizenflocken, Vollkorn","Brote, Flocken und Frühstückscerealien/Flocken, Kleie und Keime","Weizenflocken, Vollkorn",PANTRY,Category mapping and preparation normalization
+430,Weizenkeime,"Brote, Flocken und Frühstückscerealien/Flocken, Kleie und Keime",Weizenkeime,PANTRY,Category mapping and preparation normalization
+593,Weizenkeimöl,Fette und Öle/Öle,Weizenkeimöl,SPICES_SAUCES,Category mapping and preparation normalization
+431,Weizenkleie,"Brote, Flocken und Frühstückscerealien/Flocken, Kleie und Keime",Weizenkleie,PANTRY,Category mapping and preparation normalization
+204,"Weizenmehl (Backmehl), Typ 550","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Mehle und Stärke",Weizenmehl,PANTRY,Category mapping and preparation normalization
+207,"Weizenmehl, halbweiss, Typ 720","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Mehle und Stärke","Weizenmehl, halbweiss",PANTRY,Category mapping and preparation normalization
+203,"Weizenmehl, Ruch, Typ 1100","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Mehle und Stärke","Weizenmehl, Ruch",PANTRY,Category mapping and preparation normalization
+206,"Weizenmehl, Vollkorn, Typ 1700","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Mehle und Stärke","Weizenmehl, Vollkorn",PANTRY,Category mapping and preparation normalization
+205,"Weizenmehl, weiss, Typ 400","Getreideprodukte, Hülsenfrüchte und Kartoffeln/Mehle und Stärke","Weizenmehl, weiss",PANTRY,Category mapping and preparation normalization
+1588,"Weizenotto, gekocht",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+897,Weizenstärke,"Getreideprodukte, Hülsenfrüchte und Kartoffeln/Mehle und Stärke",Weizenstärke,PANTRY,Category mapping and preparation normalization
+821,Weizenvollkornbrot,"Brote, Flocken und Frühstückscerealien/Brote und Brotwaren",Weizenvollkornbrot,BAKERY,Category mapping and preparation normalization
+514,"Wermut, 15 vol%",Alkoholhaltige Getränke/Wein,Wermut,DRINKS,Category mapping and preparation normalization
+1082,Wienerli,Fleisch- und Wurstwaren/Brühwurstware,Wienerli,MEAT_FISH,Category mapping and preparation normalization
+14221,Wienerli im Teig,Gerichte/Fast Food,,,Prepared dish or supplement
+1589,"Wienerli, gekocht",Fleisch- und Wurstwaren/Brühwurstware,Wienerli,MEAT_FISH,Category mapping and preparation normalization
+13281,"Wildfleisch (Durchschnitt), gekocht (ohne Zusatz von Fett und Salz)",Fleisch und Innereien/Wild,Wildfleisch,MEAT_FISH,Category mapping and preparation normalization
+1125,"Wildfleisch (Durchschnitt), roh",Fleisch und Innereien/Wild,Wildfleisch,MEAT_FISH,Category mapping and preparation normalization
+796,Wildfleischterrine,Fleisch und Innereien/Wild,Wildfleischterrine,MEAT_FISH,Category mapping and preparation normalization
+489,"Wildschwein (Durchschnitt), roh",Fleisch und Innereien/Wild,Wildschwein,MEAT_FISH,Category mapping and preparation normalization
+881,Willisauer Ringli,Süssigkeiten/Guetzli,Willisauer Ringli,SWEETS_SNACKS,Category mapping and preparation normalization
+1030,"Wirz, gedämpft (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Wirz,VEGETABLES,Category mapping and preparation normalization
+454,"Wirz, roh",Gemüse/Gemüse frisch,Wirz,VEGETABLES,Category mapping and preparation normalization
+13939,Worcester Sauce,Verschiedenes/Saucen,Worcester Sauce,SPICES_SAUCES,Category mapping and preparation normalization
+1569,"Wurst-Käse-Salat, zubereitet",Gerichte/Salate,,,Prepared dish or supplement
+14150,"Wurst, vegan, aus Seitan oder Weizeneiweiss","Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Alternativen zu Fleisch, Fleischwaren, Fisch oder Ei","Wurst, vegan, aus Seitan oder Weizeneiweiss",CHILLED,Category mapping and preparation normalization
+14149,"Wurst, vegan, aus Tofu oder Sojaeiweiss","Pflanzliche Proteinlieferanten und Alternativen zu tierischen Produkten/Alternativen zu Fleisch, Fleischwaren, Fisch oder Ei","Wurst, vegan, aus Tofu oder Sojaeiweiss",CHILLED,Category mapping and preparation normalization
+1568,"Wurstsalat, zubereitet",Gerichte/Salate,,,Prepared dish or supplement
+1162,"Wurzel- und Knollengemüse (Durchschnitt), gedämpft (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Wurzel- und Knollengemüse,VEGETABLES,Category mapping and preparation normalization
+1163,"Wurzel- und Knollengemüse (Durchschnitt), gedünstet (ohne Zugabe von Fett und Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Wurzel- und Knollengemüse,VEGETABLES,Category mapping and preparation normalization
+1161,"Wurzel- und Knollengemüse (Durchschnitt), gekocht (ohne Zugabe von Fett und Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Wurzel- und Knollengemüse,VEGETABLES,Category mapping and preparation normalization
+1267,"Wurzel- und Knollengemüse (Durchschnitt), roh",Gemüse/Gemüse frisch,Wurzel- und Knollengemüse,VEGETABLES,Category mapping and preparation normalization
+759,Zampone,Fleisch und Innereien/Schwein,Zampone,MEAT_FISH,Category mapping and preparation normalization
+687,"Ziege (Durchschnitt), roh",Fleisch und Innereien/Sonstige Tierarten,Ziege,MEAT_FISH,Category mapping and preparation normalization
+13926,"Ziegenfrischkäse, zum Streichen",Milch und Milchprodukte/Frischkäse und Quark,"Ziegenfrischkäse, zum Streichen",DAIRY_EGGS,Category mapping and preparation normalization
+528,Ziegenmilch,Milch und Milchprodukte/Milch,Ziegenmilch,DAIRY_EGGS,Category mapping and preparation normalization
+506,Ziger weiss,Milch und Milchprodukte/Frischkäse und Quark,Ziger weiss,DAIRY_EGGS,Category mapping and preparation normalization
+911,Zimt,"Verschiedenes/Salz, Gewürze und Aromen",Zimt,SPICES_SAUCES,Category mapping and preparation normalization
+876,"Zimtstern, hausgemacht",Süssigkeiten/Guetzli,Zimtstern,SWEETS_SNACKS,Category mapping and preparation normalization
+856,Zitronat,Süssigkeiten/Sonstige Süssigkeiten,Zitronat,SWEETS_SNACKS,Category mapping and preparation normalization
+398,"Zitrone, roh",Früchte/Früchte frisch,Zitrone,FRUIT,Category mapping and preparation normalization
+605,Zitronensaft,Früchte/Fruchtsäfte;Alkoholfreie Getränke/Frucht- und Gemüsesäfte,Zitronensaft,DRINKS,Category mapping and preparation normalization
+13951,Zitronenschale,Früchte/Früchte frisch,Zitronenschale,FRUIT,Category mapping and preparation normalization
+1126,"Zitrusfrüchte (Durchschnitt), roh",Früchte/Früchte frisch,Zitrusfrüchte,FRUIT,Category mapping and preparation normalization
+1661,"Zucchetti-Piccata, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+1654,"Zucchetti, gedämpft (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Zucchetti,VEGETABLES,Category mapping and preparation normalization
+1031,"Zucchetti, gedünstet (ohne Zugabe von Fett und Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Zucchetti,VEGETABLES,Category mapping and preparation normalization
+367,"Zucchetti, roh",Gemüse/Gemüse frisch,Zucchetti,VEGETABLES,Category mapping and preparation normalization
+1657,"Zucchettischeiben, paniert, zubereitet",Gerichte/Sonstige salzige/rezente Gerichte,,,Prepared dish or supplement
+471,"Zucker, braun",Süssigkeiten/Zucker und Süssstoffe,"Zucker, braun",PANTRY,Category mapping and preparation normalization
+470,"Zucker, weiss",Süssigkeiten/Zucker und Süssstoffe,Zucker,PANTRY,Common grocery name
+465,"Zuckerhutsalat, roh",Gemüse/Gemüse frisch,Zuckerhutsalat,VEGETABLES,Category mapping and preparation normalization
+632,Zuckermais (Konserve),Gemüse/Gemüse gekocht (inkl. Konserven),Zuckermais (Konserve),VEGETABLES,Category mapping and preparation normalization
+1033,"Zuckermais (Konserve), aufgewärmt (ohne Zugabe von Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Zuckermais (Konserve),VEGETABLES,Category mapping and preparation normalization
+399,"Zuckermelone (Honigmelone), roh",Früchte/Früchte frisch,Zuckermelone,FRUIT,Category mapping and preparation normalization
+882,Zuger Kirschtorte,"Süssigkeiten/Kuchen, Torten und Cake",Zuger Kirschtorte,SWEETS_SNACKS,Category mapping and preparation normalization
+10378,"Zunge (Durchschnitt aus Kalb und Rind), roh",Fleisch und Innereien/Kalb;Fleisch und Innereien/Rind,Zunge,MEAT_FISH,Category mapping and preparation normalization
+1056,"Zwetschge, gedünstet, abgetropft (ohne Zugabe von Zucker)",Früchte/Früchte gekocht (inkl. Konserven),Zwetschge,FRUIT,Category mapping and preparation normalization
+479,"Zwetschge, roh",Früchte/Früchte frisch,Zwetschge,FRUIT,Category mapping and preparation normalization
+1529,"Zwetschgenwähe/-kuchen, hausgemacht, gebacken (mit Blätterteig)","Süssigkeiten/Kuchen, Torten und Cake;Gerichte/Kuchen und Gratins",,,Prepared dish or supplement
+1531,"Zwetschgenwähe/-kuchen, hausgemacht, gebacken (mit Kuchenteig)","Süssigkeiten/Kuchen, Torten und Cake;Gerichte/Kuchen und Gratins",,,Prepared dish or supplement
+930,Zwieback,"Brote, Flocken und Frühstückscerealien/Knäckebrote, Zwieback, Crackers und Waffeln",Zwieback,BAKERY,Category mapping and preparation normalization
+929,"Zwieback, Vollkorn","Brote, Flocken und Frühstückscerealien/Knäckebrote, Zwieback, Crackers und Waffeln","Zwieback, Vollkorn",BAKERY,Category mapping and preparation normalization
+1035,"Zwiebel, gedünstet (ohne Zugabe von Fett und Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Zwiebel,VEGETABLES,Category mapping and preparation normalization
+1036,"Zwiebel, geröstet (ohne Zugabe von Fett und Salz)",Gemüse/Gemüse gekocht (inkl. Konserven),Zwiebel,VEGETABLES,Category mapping and preparation normalization
+368,"Zwiebel, roh",Gemüse/Gemüse frisch,Zwiebel,VEGETABLES,Category mapping and preparation normalization
+1615,"Zwiebelkuchen, gebacken (mit Blätterteig)",Gerichte/Kuchen und Gratins,,,Prepared dish or supplement
+1616,"Zwiebelkuchen, gebacken (mit Kuchenteig)",Gerichte/Kuchen und Gratins,,,Prepared dish or supplement

@@ -32,6 +32,20 @@ class GroceryApiTest {
         }
         assertEquals(HttpStatusCode.OK, response.status)
         assertEquals(listOf(remembered), Json.decodeFromString<List<GrocerySuggestion>>(response.bodyAsText()))
+
+        // The application reopened the persisted database above; one-letter searches
+        // must find saved products with their original category and identifier.
+        val oneLetter = client.post("/api/einkauf/suche") {
+            contentType(ContentType.Application.Json)
+            setBody("""{"query":"b"}""")
+        }
+        assertEquals(HttpStatusCode.OK, oneLetter.status)
+        assertEquals(listOf(remembered), Json.decodeFromString<List<GrocerySuggestion>>(oneLetter.bodyAsText()))
+        val blank = client.post("/api/einkauf/suche") {
+            contentType(ContentType.Application.Json)
+            setBody("""{"query":" "}""")
+        }
+        assertEquals(emptyList(), Json.decodeFromString<List<GrocerySuggestion>>(blank.bodyAsText()))
     }
 
     @Test fun `barcode lookup returns exact external product`() = testApplication {

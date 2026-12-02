@@ -9,6 +9,22 @@ import kotlin.test.assertEquals
 import kotlin.test.assertTrue
 
 class GroceryRepositoryTest {
+    @Test fun `saved custom products retain categories and support one letter unicode searches after reopening`() {
+        val database = Files.createTempDirectory("mampfi-grocery-unicode").resolve("test.db").toString()
+        val original = GroceryRepository(database)
+        val grocery = item("oil", 1, GroceryUnit.G).copy(
+            product = GroceryProductRef(GrocerySource.MANUAL, "manual:öl", "Öl"),
+            category = GroceryCategory.SPICES_SAUCES,
+        )
+        original.sync(GrocerySyncRequest("phone", 0, listOf(mutation("add-oil", GroceryMutationType.ADD, grocery))))
+        val reopened = GroceryRepository(database)
+        for (query in listOf("ö", "Ö", "o", "O")) {
+            assertEquals(listOf(GrocerySuggestion(grocery.product, grocery.category)), reopened.manualSuggestions(query), query)
+        }
+        assertTrue(reopened.manualSuggestions(" ").isEmpty())
+        assertTrue(reopened.manualSuggestions("%").isEmpty())
+    }
+
     @Test fun `suggestion reset runs once without clearing groceries`() {
         val database = Files.createTempDirectory("mampfi-grocery-reset").resolve("test.db").toString()
         val original = GroceryRepository(database)

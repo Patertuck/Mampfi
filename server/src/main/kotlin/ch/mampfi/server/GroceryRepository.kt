@@ -3,6 +3,8 @@ package ch.mampfi.server
 import kotlinx.serialization.json.Json
 import java.sql.Connection
 import java.sql.DriverManager
+import java.text.Normalizer
+import java.util.Locale
 
 internal data class GroceryImageReplacement(val item: GroceryItem, val previousImageUrl: String?)
 
@@ -30,18 +32,31 @@ class GroceryRepository(database: String) {
         GrocerySyncResponse(currentRevision(), changesSince(request.sinceRevision), acknowledged, rejected)
     }
 
-    @Synchronized fun manualSuggestions(query: String, limit: Int = 8): List<GrocerySuggestion> = connection.prepareStatement(
-        "SELECT product_json, category FROM grocery_products WHERE lower(name) LIKE ? ORDER BY last_used_at DESC LIMIT ?",
-    ).use { statement ->
-        statement.setString(1, "%${query.trim().lowercase()}%")
-        statement.setInt(2, limit)
-        statement.executeQuery().use { rows -> buildList {
-            while (rows.next()) add(GrocerySuggestion(
-                json.decodeFromString<GroceryProductRef>(rows.getString("product_json")),
-                GroceryCategory.valueOf(rows.getString("category")),
-            ))
-        } }
+    @Synchronized fun manualSuggestions(query: String, limit: Int = 8): List<GrocerySuggestion> {
+        val needle = searchKey(query)
+        if (needle.isEmpty()) return emptyList()
+        // SQLite lower() only folds ASCII. Normalize in Kotlin so Ö/ö and umlaut-
+        // free searches behave like the offline catalog, without a schema change.
+        return connection.prepareStatement(
+            "SELECT product_json, category FROM grocery_products ORDER BY last_used_at DESC",
+        ).use { statement ->
+            statement.executeQuery().use { rows -> buildList {
+                while (rows.next()) {
+                    val product = json.decodeFromString<GroceryProductRef>(rows.getString("product_json"))
+                    val name = searchKey(product.name)
+                    if (needle in name) add(GrocerySuggestion(product, GroceryCategory.valueOf(rows.getString("category"))) to name)
+                }
+            } }
+        }.sortedBy { (_, name) -> when {
+            name == needle -> 0
+            name.startsWith(needle) -> 1
+            else -> 2
+        } }.take(limit).map { it.first }
     }
+
+    private fun searchKey(value: String) = Normalizer.normalize(
+        value.trim().lowercase(Locale.ROOT).replace("ß", "ss"), Normalizer.Form.NFD,
+    ).replace(Regex("\\p{M}+"), "")
 
     private fun applyMutation(mutation: GroceryMutation): String? {
         return when (mutation.type) {

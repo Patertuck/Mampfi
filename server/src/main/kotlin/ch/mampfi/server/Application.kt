@@ -109,7 +109,7 @@ fun Application.module(
             }
             post("/suche") {
                 val query = call.receive<GrocerySearchRequest>().query.trim()
-                if (query.length < 2) {
+                if (query.isBlank()) {
                     call.respond(emptyList<GrocerySuggestion>())
                     return@post
                 }

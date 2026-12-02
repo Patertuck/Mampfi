@@ -205,6 +205,11 @@ fun EndpointSetupScreen(
             }
         }
 
+        Text(
+            "Lebensmitteldaten: Bundesamt für Lebensmittelsicherheit und Veterinärwesen BLV, Schweizer Nährwertdatenbank V7.1 (2026). naehrwertdaten.ch. Für die Einkaufssuche vereinfacht und kategorisiert.",
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
         Spacer(Modifier.height(8.dp))
     }
 }

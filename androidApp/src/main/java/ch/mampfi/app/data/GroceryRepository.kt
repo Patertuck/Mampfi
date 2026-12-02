@@ -1,6 +1,7 @@
 package ch.mampfi.app.data
 
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
@@ -30,7 +31,7 @@ class GroceryRepository(
     }
 
     suspend fun add(suggestion: GrocerySuggestion, baseQuantity: Double, unit: GroceryUnit, customUnit: String? = null, quantitySpecified: Boolean = true): Result<Unit> = runCatching {
-        addLocal(suggestion, baseQuantity, unit, customUnit, quantitySpecified)
+        addLocal(suggestion.copy(product = suggestion.product.copy(name = capitalizeGroceryName(suggestion.product.name))), baseQuantity, unit, customUnit, quantitySpecified)
         synchronize()
     }
 
@@ -72,12 +73,19 @@ class GroceryRepository(
     suspend fun restore(item: GroceryItem): Result<Unit> = mutate(item.copy(completedAt = null), GroceryMutationType.RESTORE)
     suspend fun delete(item: GroceryItem): Result<Unit> = mutate(item.copy(deleted = true), GroceryMutationType.DELETE)
 
-    suspend fun search(query: String): List<GrocerySuggestion> {
-        val trimmed = query.trim()
-        if (trimmed.length < 2) return emptyList()
-        val local = dao.suggestions(trimmed).map { json.decodeFromString<GrocerySuggestion>(it.json) }
-        val remote = runCatching { api.searchGroceries(GrocerySearchRequest(trimmed)) }.getOrDefault(emptyList())
-        return (local + remote).distinctBy { it.product.stableKey }
+    suspend fun localSuggestions(): List<GrocerySuggestion> = dao.allSuggestions().map {
+        json.decodeFromString<GrocerySuggestion>(it.json)
+    }
+
+    suspend fun remoteSuggestions(query: String): List<GrocerySuggestion> {
+        if (query.isBlank()) return emptyList()
+        return try {
+            api.searchGroceries(GrocerySearchRequest(query.trim()))
+        } catch (cancelled: CancellationException) {
+            throw cancelled
+        } catch (_: Exception) {
+            emptyList()
+        }
     }
 
     suspend fun lookupBarcode(barcode: String): GroceryBarcodeResult = runCatching {

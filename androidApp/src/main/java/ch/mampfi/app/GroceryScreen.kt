@@ -2,7 +2,6 @@
 package ch.mampfi.app
 
 import android.Manifest
-import android.app.Activity
 import android.content.pm.PackageManager
 import android.graphics.Bitmap
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -21,6 +20,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.text.input.KeyboardCapitalization
+import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.platform.LocalContext
@@ -30,11 +31,6 @@ import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import coil3.compose.AsyncImage
 import ch.mampfi.app.data.*
-import com.google.android.gms.common.api.ApiException
-import com.google.android.gms.common.api.CommonStatusCodes
-import com.google.mlkit.vision.barcode.common.Barcode
-import com.google.mlkit.vision.codescanner.GmsBarcodeScannerOptions
-import com.google.mlkit.vision.codescanner.GmsBarcodeScanning
 import kotlinx.coroutines.launch
 import java.time.Instant
 import java.time.ZoneId
@@ -54,42 +50,14 @@ internal fun GroceryScreen(vm: GroceryViewModel) {
     val suggestions by vm.suggestions.collectAsState()
     val active = remember(allItems) { allItems.filter { it.completedAt == null }.sortedWith(compareBy({ categoryOrder[it.category] }, { it.product.name.lowercase() })) }
     val history = remember(allItems) { allItems.filter { it.completedAt != null }.sortedByDescending { it.completedAt } }
-    var query by rememberSaveable { mutableStateOf("") }
+    var queryInput by rememberSaveable(stateSaver = TextFieldValue.Saver) { mutableStateOf(TextFieldValue("")) }
+    val query = queryInput.text
     var historyVisible by rememberSaveable { mutableStateOf(false) }
     var draft by remember { mutableStateOf<GrocerySuggestion?>(null) }
-    var unknownBarcode by rememberSaveable { mutableStateOf<String?>(null) }
     var editing by remember { mutableStateOf<GroceryItem?>(null) }
     val snackbar = remember { SnackbarHostState() }
     val scope = rememberCoroutineScope()
-    val activity = LocalContext.current as Activity
     val lifecycleOwner = LocalLifecycleOwner.current
-    val scanner = remember(activity) {
-        val options = GmsBarcodeScannerOptions.Builder()
-            .setBarcodeFormats(Barcode.FORMAT_EAN_8, Barcode.FORMAT_EAN_13, Barcode.FORMAT_UPC_A, Barcode.FORMAT_UPC_E)
-            .enableAutoZoom()
-            .build()
-        GmsBarcodeScanning.getClient(activity, options)
-    }
-    val scanBarcode: () -> Unit = {
-        scanner.startScan()
-            .addOnSuccessListener { scanned ->
-                val barcode = scanned.rawValue?.filter(Char::isDigit).orEmpty()
-                if (barcode.isBlank()) vm.showMessage("Der Barcode konnte nicht gelesen werden.")
-                else vm.lookupBarcode(barcode) { result ->
-                    when (result) {
-                        is GroceryBarcodeResult.Found -> draft = result.suggestion
-                        GroceryBarcodeResult.NotFound -> unknownBarcode = barcode
-                        GroceryBarcodeResult.Unavailable -> vm.showMessage("Produktdaten sind gerade nicht erreichbar.")
-                    }
-                }
-            }
-            .addOnFailureListener { error ->
-                if ((error as? ApiException)?.statusCode != CommonStatusCodes.CANCELED) {
-                    vm.showMessage("Scanner konnte nicht gestartet werden.")
-                }
-            }
-        Unit
-    }
 
     DisposableEffect(lifecycleOwner, vm) {
         val observer = LifecycleEventObserver { _, event ->
@@ -107,6 +75,7 @@ internal fun GroceryScreen(vm: GroceryViewModel) {
         }
     }
     LaunchedEffect(Unit) { vm.message.collect { snackbar.showSnackbar(it) } }
+    LaunchedEffect(vm) { vm.search(query) }
     Box(Modifier.fillMaxSize()) {
         LazyColumn(
             modifier = Modifier.fillMaxSize(),
@@ -130,31 +99,33 @@ internal fun GroceryScreen(vm: GroceryViewModel) {
             } else {
                 item {
                     OutlinedTextField(
-                        value = query,
-                        onValueChange = { query = it; vm.search(it) },
+                        value = queryInput,
+                        onValueChange = { queryInput = capitalizeGroceryInput(it); vm.search(queryInput.text) },
                         modifier = Modifier.fillMaxWidth(),
                         label = { Text("Was brauchst du?") },
                         leadingIcon = { Icon(Icons.Outlined.Search, null) },
                         trailingIcon = {
                             Row {
-                                if (query.isNotEmpty()) IconButton({ query = ""; vm.clearSearch() }) { Icon(Icons.Outlined.Close, "Leeren") }
-                                IconButton(onClick = scanBarcode) { Icon(Icons.Outlined.QrCodeScanner, "Barcode scannen") }
+                                if (query.isNotEmpty()) IconButton({ queryInput = TextFieldValue(""); vm.clearSearch() }) { Icon(Icons.Outlined.Close, "Leeren") }
                             }
                         },
                         singleLine = true,
+                        keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Sentences),
                     )
                 }
-                if (query.trim().length >= 2) {
-                    item {
+                if (query.isNotBlank()) {
+                    items(suggestions, key = { "suggestion:${it.product.stableKey}" }) { suggestion ->
+                        SuggestionRow(suggestion, false) { draft = it }
+                    }
+                    if (suggestions.none { grocerySearchKey(it.product.name) == grocerySearchKey(query) }) item {
                         SuggestionRow(
                             GrocerySuggestion(
-                                GroceryProductRef(GrocerySource.MANUAL, manualKey(query), query.trim()),
-                                GroceryCategory.OTHER,
+                                GroceryProductRef(GrocerySource.MANUAL, manualKey(query), capitalizeGroceryName(query.trim())),
+                                BasicGroceries.categoryFor(query),
                             ),
                             manual = true,
                         ) { draft = it }
                     }
-                    items(suggestions, key = { it.product.stableKey }) { suggestion -> SuggestionRow(suggestion, false) { draft = it } }
                     item { HorizontalDivider(Modifier.padding(vertical = 8.dp)) }
                 }
                 if (active.isEmpty() && query.isBlank()) item { EmptyGroceries("Die Einkaufsliste ist leer.") }
@@ -179,24 +150,6 @@ internal fun GroceryScreen(vm: GroceryViewModel) {
         SnackbarHost(snackbar, Modifier.align(Alignment.BottomCenter).padding(12.dp))
     }
 
-    unknownBarcode?.let { barcode ->
-        ManualBarcodeDialog(
-            barcode = barcode,
-            dismiss = { unknownBarcode = null },
-        ) { name ->
-            draft = GrocerySuggestion(
-                GroceryProductRef(
-                    source = GrocerySource.MANUAL,
-                    stableKey = "manual-barcode:$barcode",
-                    name = name,
-                    barcode = barcode,
-                ),
-                GroceryCategory.OTHER,
-            )
-            unknownBarcode = null
-        }
-    }
-
     draft?.let { suggestion ->
         GroceryAmountDialog(
             product = suggestion.product,
@@ -208,7 +161,7 @@ internal fun GroceryScreen(vm: GroceryViewModel) {
             dismiss = { draft = null },
         ) { quantity, unit, category, _ ->
             vm.add(suggestion.copy(category = category), quantity, unit)
-            query = ""; vm.clearSearch(); draft = null
+            queryInput = TextFieldValue(""); vm.clearSearch(); draft = null
         }
     }
     editing?.let { item ->
@@ -227,35 +180,23 @@ internal fun GroceryScreen(vm: GroceryViewModel) {
     }
 }
 
-@Composable private fun ManualBarcodeDialog(barcode: String, dismiss: () -> Unit, confirm: (String) -> Unit) {
-    var name by remember(barcode) { mutableStateOf("") }
-    AlertDialog(
-        onDismissRequest = dismiss,
-        title = { Text("Produkt nicht gefunden") },
-        text = {
-            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                Text("Barcode $barcode ist noch nicht in Open Food Facts. Gib dem Produkt einen Namen.")
-                OutlinedTextField(
-                    value = name,
-                    onValueChange = { name = it },
-                    label = { Text("Produktname") },
-                    singleLine = true,
-                )
-            }
-        },
-        confirmButton = { TextButton({ confirm(name.trim()) }, enabled = name.isNotBlank()) { Text("Weiter") } },
-        dismissButton = { TextButton(dismiss) { Text("Abbrechen") } },
-    )
-}
-
 @Composable private fun SuggestionRow(suggestion: GrocerySuggestion, manual: Boolean, select: (GrocerySuggestion) -> Unit) {
-    GroceryProductRow(
-        product = suggestion.product,
-        modifier = Modifier.fillMaxWidth().clickable { select(suggestion) },
-        headline = if (manual) "„${suggestion.product.name}“ manuell hinzufügen" else suggestion.product.name,
-        details = listOfNotNull(suggestion.product.brand, suggestion.product.packageSize, suggestion.category.label),
-        manual = manual,
-    )
+    val name = capitalizeGroceryName(suggestion.product.name)
+    Row(
+        modifier = Modifier.fillMaxWidth().clickable { select(suggestion) }.padding(horizontal = 12.dp, vertical = 10.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Text(
+            if (manual) "„$name“ manuell hinzufügen" else name,
+            modifier = Modifier.weight(1f),
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
+        )
+        if (!manual) {
+            Spacer(Modifier.width(12.dp))
+            Text(suggestion.category.label, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+    }
 }
 
 @Composable private fun GroceryRow(item: GroceryItem, complete: () -> Unit, edit: () -> Unit, delete: () -> Unit) {
