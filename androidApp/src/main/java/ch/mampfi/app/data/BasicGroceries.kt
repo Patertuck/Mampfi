@@ -31,6 +31,22 @@ object BasicGroceries {
     private val aliasesByName = entries.associate { entry ->
         grocerySearchKey(entry.suggestion.product.name) to entry.aliases.map(::grocerySearchKey)
     }
+    private val recipeNames = entries.groupBy { recipeIngredientKey(it.suggestion.product.name) }
+    private val recipeAliases = entries.flatMap { entry ->
+        entry.aliases.map { recipeIngredientKey(it) to entry }
+    }.groupBy({ it.first }, { it.second })
+
+    fun matchRecipeIngredient(name: String, categoryHint: GroceryCategory = GroceryCategory.OTHER): GrocerySuggestion? {
+        // The Swiss entry "Paprika" is the spice; bare recipe names can mean a vegetable.
+        if (grocerySearchKey(name) == "paprika" && categoryHint != GroceryCategory.SPICES_SAUCES) return null
+        for (key in listOf(recipeIngredientKey(name), recipeIngredientKey(name, removePreparation = true)).distinct()) {
+            if (key.isBlank()) continue
+            val candidates = (recipeNames[key] ?: recipeAliases[key]).orEmpty().distinctBy { it.suggestion.product.stableKey }
+            if (candidates.size == 1) return candidates.single().suggestion
+            if (candidates.size > 1) return null
+        }
+        return null
+    }
 
     private fun rank(suggestion: GrocerySuggestion, needle: String): Int {
         val key = grocerySearchKey(suggestion.product.name)

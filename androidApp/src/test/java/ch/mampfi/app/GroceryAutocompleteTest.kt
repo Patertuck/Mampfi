@@ -37,6 +37,24 @@ class GroceryAutocompleteTest {
         GroceryProductRef(GrocerySource.MANUAL, "manual:${name.lowercase()}", name), GroceryCategory.HOUSEHOLD_HYGIENE,
     )
 
+    @Test fun `recipe synonym merges into the same catalog grocery with its quantity`() = runTest {
+        val dao = MemoryDao()
+        val api = object : MealApi by unsupportedApi() {
+            override suspend fun syncGroceries(request: GrocerySyncRequest) = GrocerySyncResponse(
+                0, emptyList(), request.operations.map { it.operationId },
+            )
+        }
+        val repository = GroceryRepository(api, dao, "phone")
+        val zucchini = BasicGroceries.items.single { it.product.name == "Zucchetti" }
+        repository.add(zucchini, 500.0, GroceryUnit.G).getOrThrow()
+        val fromRecipe = RecipeIngredient(name = "Zucchini", amount = "250", unit = GroceryUnit.G).toGrocerySelection("250")!!
+        repository.addAll(listOf(fromRecipe)).getOrThrow()
+        val item = repository.items.first().single()
+        assertEquals(zucchini.product.stableKey, item.product.stableKey)
+        assertEquals(GroceryCategory.VEGETABLES, item.category)
+        assertEquals(750.0, item.baseQuantity)
+    }
+
     @Test fun `custom addition survives repository recreation and offline search with its category`() = runTest {
         val dao = MemoryDao()
         val offline = object : MealApi by unsupportedApi() {

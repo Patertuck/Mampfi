@@ -364,8 +364,12 @@ internal fun GroceryReviewDialog(
                 items(eligibleIngredients, key = { it.id }) { ingredient ->
                     val checked = ingredient.id in selected
                     val shown = shownAmount(ingredient)
-                    val existingMatches = remember(ingredient.name, groceryItems) {
-                        matchingActiveGroceries(ingredient.name, groceryItems)
+                    val catalogMatch = remember(ingredient.name, ingredient.category) {
+                        BasicGroceries.matchRecipeIngredient(ingredient.name, ingredient.category)
+                    }
+                    val existingMatches = remember(ingredient.name, catalogMatch, groceryItems) {
+                        (matchingActiveGroceries(ingredient.name, groceryItems) +
+                            catalogMatch?.let { matchingActiveGroceries(it.product.name, groceryItems) }.orEmpty()).distinctBy { it.id }
                     }
                     val amountInvalid = checked && ingredient.amount != null && shown.replace(',', '.').toDoubleOrNull()?.let { it <= 0 } != false
                     Surface(
@@ -377,7 +381,7 @@ internal fun GroceryReviewDialog(
                             Checkbox(checked, { value -> selected = if (value) selected + ingredient.id else selected - ingredient.id })
                             Column(Modifier.weight(1f).padding(horizontal = 4.dp)) {
                                 Text(ingredient.name, style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.Medium, maxLines = 2, overflow = TextOverflow.Ellipsis)
-                                Text(ingredient.category.label, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                Text((catalogMatch?.category ?: ingredient.category).label, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                                 existingMatches.forEach { existing ->
                                     Text(
                                         "Bereits im Einkaufswagen: ${existing.product.name} (${existing.formattedQuantity()})",
@@ -414,17 +418,6 @@ internal fun GroceryReviewDialog(
                 Text("${selected.size} hinzufügen")
             }
         },
-    )
-}
-
-private fun RecipeIngredient.toGrocerySelection(value: String?): RecipeGrocerySelection? {
-    val numeric = value?.replace(',', '.')?.toDoubleOrNull()
-    if (amount != null && (numeric == null || numeric <= 0)) return null
-    val multiplier = when (unit) { GroceryUnit.KG, GroceryUnit.L -> 1000.0; GroceryUnit.DL -> 100.0; else -> 1.0 }
-    val key = name.trim().lowercase(Locale.GERMAN).replace(Regex("[^a-z0-9äöüéèà]+"), "-").trim('-')
-    return RecipeGrocerySelection(
-        GrocerySuggestion(GroceryProductRef(GrocerySource.RECIPE, "recipe:$key", name.trim()), category),
-        (numeric ?: 0.0) * multiplier, unit, customUnit, amount != null,
     )
 }
 
