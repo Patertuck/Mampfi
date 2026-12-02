@@ -15,6 +15,7 @@ import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.Edit
 import androidx.compose.material.icons.automirrored.outlined.ArrowBack
 import androidx.compose.material.icons.outlined.CalendarMonth
 import androidx.compose.material.icons.outlined.DeleteOutline
@@ -66,6 +67,7 @@ internal fun SharedMealEditScreen(vm: MealViewModel, mealId: String, done: () ->
     var ingredients by remember(meal.id) { mutableStateOf(meal.ingredients) }
     var recipeSteps by remember(meal.id) { mutableStateOf(meal.recipeSteps) }
     var manualRecipeEditorVisible by remember { mutableStateOf(false) }
+    var ingredientEditorVisible by remember { mutableStateOf(false) }
     var confirmDiscard by remember { mutableStateOf(false) }
     var validationRequested by remember { mutableStateOf(false) }
     var saving by remember { mutableStateOf(false) }
@@ -135,6 +137,7 @@ internal fun SharedMealEditScreen(vm: MealViewModel, mealId: String, done: () ->
                     updateLink = { link = it },
                     editManualRecipe = { manualRecipeEditorVisible = true },
                     clearManualRecipe = { recipeServings = null; ingredients = emptyList(); recipeSteps = emptyList() },
+                    editImportedIngredients = { ingredientEditorVisible = true },
                 )
                 OutlinedTextField(
                     value = note,
@@ -155,6 +158,14 @@ internal fun SharedMealEditScreen(vm: MealViewModel, mealId: String, done: () ->
             }
         }
     } }
+    if (ingredientEditorVisible) IngredientEditorDialog(
+        meal.copy(name = name.trim(), rezeptLink = link.ifBlank { null }, recipeServings = recipeServings, ingredients = ingredients, recipeSteps = recipeSteps),
+        { ingredientEditorVisible = false },
+    ) { updated ->
+        recipeServings = updated.recipeServings
+        ingredients = updated.ingredients
+        ingredientEditorVisible = false
+    }
     if (manualRecipeEditorVisible) ManualRecipeEditorDialog(
         meal.copy(name = name.trim(), rezeptLink = null, recipeServings = recipeServings, ingredients = ingredients, recipeSteps = recipeSteps),
         { manualRecipeEditorVisible = false },
@@ -239,6 +250,7 @@ internal fun EditScreen(vm: MealViewModel, groceryVm: GroceryViewModel, date: Lo
     var ingredients by remember(selectedMeal) { mutableStateOf(selectedMeal?.ingredients.orEmpty()) }
     var recipeSteps by remember(selectedMeal) { mutableStateOf(selectedMeal?.recipeSteps.orEmpty()) }
     var manualRecipeEditorVisible by remember { mutableStateOf(false) }
+    var ingredientEditorVisible by remember { mutableStateOf(false) }
     val existingRating = existingEntry?.bewertung
     var ratingOne by remember(existingEntry) { mutableStateOf(existingRating?.werte?.getOrNull(0)?.toString().orEmpty()) }
     var ratingTwo by remember(existingEntry) { mutableStateOf(existingRating?.werte?.getOrNull(1)?.toString().orEmpty()) }
@@ -322,6 +334,13 @@ internal fun EditScreen(vm: MealViewModel, groceryVm: GroceryViewModel, date: Lo
             FormSection("Zutaten") {
                 RecipeIngredientSummary(ingredientMeal)
                 if (!ingredientMeal.hatManuellesRezept()) {
+                    if (ingredientMeal.ingredients.isNotEmpty()) OutlinedButton(
+                        { ingredientEditorVisible = true }, Modifier.fillMaxWidth(),
+                    ) {
+                        Icon(Icons.Outlined.Edit, null)
+                        Spacer(Modifier.width(6.dp))
+                        Text("Zutaten bearbeiten")
+                    }
                     OutlinedButton(
                         onClick = {
                             if (ingredientMeal.ingredients.isEmpty()) {
@@ -426,6 +445,16 @@ internal fun EditScreen(vm: MealViewModel, groceryVm: GroceryViewModel, date: Lo
         },
         dismissButton = { TextButton({ reloadIngredientsConfirmationVisible = false }) { Text("Abbrechen") } },
     )
+    if (ingredientEditorVisible) IngredientEditorDialog(
+        (selectedMeal ?: chosen ?: Mahlzeit(name = name.trim())).copy(
+            rezeptLink = link.ifBlank { null }, recipeServings = recipeServings, ingredients = ingredients, recipeSteps = recipeSteps,
+        ),
+        { ingredientEditorVisible = false },
+    ) { updated ->
+        recipeServings = updated.recipeServings
+        ingredients = updated.ingredients
+        ingredientEditorVisible = false
+    }
     if (manualRecipeEditorVisible) ManualRecipeEditorDialog(
         (selectedMeal ?: chosen ?: Mahlzeit(name = name.trim())).copy(
             name = name.trim(), rezeptLink = null, recipeServings = recipeServings, ingredients = ingredients, recipeSteps = recipeSteps,

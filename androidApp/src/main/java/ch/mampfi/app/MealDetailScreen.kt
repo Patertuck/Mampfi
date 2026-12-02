@@ -257,35 +257,6 @@ internal fun RecipeIngredientSummary(meal: Mahlzeit) {
 }
 
 @Composable
-private fun IngredientEditorDialog(meal: Mahlzeit, dismiss: () -> Unit, save: (Mahlzeit) -> Unit) {
-    var servings by remember(meal.id, meal.recipeServings) { mutableStateOf(meal.recipeServings?.toString().orEmpty()) }
-    var ingredients by remember(meal.id, meal.ingredients) { mutableStateOf(meal.ingredients) }
-    AlertDialog(
-        onDismissRequest = dismiss,
-        title = { Text("Zutaten bearbeiten") },
-        text = {
-            Column(Modifier.heightIn(max = 520.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                OutlinedTextField(servings, { servings = it.filter(Char::isDigit) }, label = { Text("Personen") }, singleLine = true)
-                LazyColumn(Modifier.weight(1f, fill = false), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    items(ingredients, key = { it.id }) { ingredient ->
-                        RecipeIngredientEditRow(
-                            ingredient,
-                            change = { changed -> ingredients = ingredients.map { if (it.id == changed.id) changed else it } },
-                            delete = { ingredients = ingredients.filterNot { it.id == ingredient.id } },
-                        )
-                    }
-                }
-                TextButton({ ingredients = ingredients + RecipeIngredient(name = "") }) { Icon(Icons.Outlined.Add, null); Text("Zutat hinzufügen") }
-            }
-        },
-        confirmButton = {
-            TextButton({ save(meal.copy(recipeServings = servings.toIntOrNull(), ingredients = ingredients.filter { it.name.isNotBlank() })) }, enabled = servings.toIntOrNull()?.let { it > 0 } == true || ingredients.isEmpty()) { Text("Speichern") }
-        },
-        dismissButton = { TextButton(dismiss) { Text("Abbrechen") } },
-    )
-}
-
-@Composable
 internal fun GroceryReviewDialog(
     meal: Mahlzeit,
     groceryItems: List<GroceryItem>,

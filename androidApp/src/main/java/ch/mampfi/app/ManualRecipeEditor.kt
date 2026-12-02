@@ -74,6 +74,7 @@ internal fun RecipeChoiceEditor(
     updateLink: (String) -> Unit,
     editManualRecipe: () -> Unit,
     clearManualRecipe: () -> Unit,
+    editImportedIngredients: (() -> Unit)? = null,
 ) {
     val hasManualRecipe = link.isBlank() && (recipeServings != null || ingredients.isNotEmpty() || steps.isNotEmpty())
     var pendingSwitch by remember { mutableStateOf<RecipeSwitch?>(null) }
@@ -109,6 +110,11 @@ internal fun RecipeChoiceEditor(
         }
     } else {
         RecipeLinkField(link, editingExistingMeal) { updateLink(it) }
+        if (ingredients.isNotEmpty() && editImportedIngredients != null) OutlinedButton(editImportedIngredients, Modifier.fillMaxWidth()) {
+            Icon(Icons.Outlined.Edit, null)
+            Spacer(Modifier.width(6.dp))
+            Text("Zutaten bearbeiten")
+        }
         OutlinedButton(
             onClick = { if (link.isBlank()) editManualRecipe() else pendingSwitch = RecipeSwitch.TO_MANUAL },
             modifier = Modifier.fillMaxWidth(),

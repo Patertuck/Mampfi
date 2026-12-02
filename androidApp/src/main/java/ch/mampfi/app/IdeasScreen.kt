@@ -192,6 +192,7 @@ internal fun IdeaEditScreen(
     var ingredients by remember(selectedIdea) { mutableStateOf(selectedIdea?.ingredients.orEmpty()) }
     var recipeSteps by remember(selectedIdea) { mutableStateOf(selectedIdea?.recipeSteps.orEmpty()) }
     var manualRecipeEditorVisible by remember { mutableStateOf(false) }
+    var ingredientEditorVisible by remember { mutableStateOf(false) }
     var confirmDelete by remember { mutableStateOf(false) }
     var confirmDiscard by remember { mutableStateOf(false) }
     var validationRequested by remember { mutableStateOf(false) }
@@ -298,6 +299,7 @@ internal fun IdeaEditScreen(
                     updateLink = { link = it },
                     editManualRecipe = { manualRecipeEditorVisible = true },
                     clearManualRecipe = { recipeServings = null; ingredients = emptyList(); recipeSteps = emptyList() },
+                    editImportedIngredients = { ingredientEditorVisible = true },
                 )
                 OutlinedTextField(
                     value = note,
@@ -341,6 +343,16 @@ internal fun IdeaEditScreen(
         }, colors = ButtonDefaults.textButtonColors(contentColor = MaterialTheme.colorScheme.error)) { Text("Entfernen") } },
         dismissButton = { TextButton({ confirmDelete = false }) { Text("Abbrechen") } },
     )
+    if (ingredientEditorVisible) IngredientEditorDialog(
+        (selectedIdea ?: Mahlzeit(name = name.trim())).copy(
+            rezeptLink = link.ifBlank { null }, recipeServings = recipeServings, ingredients = ingredients, recipeSteps = recipeSteps,
+        ),
+        { ingredientEditorVisible = false },
+    ) { updated ->
+        recipeServings = updated.recipeServings
+        ingredients = updated.ingredients
+        ingredientEditorVisible = false
+    }
     if (manualRecipeEditorVisible) ManualRecipeEditorDialog(
         (selectedIdea ?: Mahlzeit(name = name.trim())).copy(
             name = name.trim(), rezeptLink = null, recipeServings = recipeServings, ingredients = ingredients, recipeSteps = recipeSteps,
