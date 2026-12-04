@@ -396,11 +396,18 @@ private fun WeekCalendarCell(date: LocalDate, mealCount: Int, hasAwayEntry: Bool
                     Text(date.dayOfMonth.toString(), style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
                 }
             }
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(2.dp)) {
-                if (hasAwayEntry) Icon(Icons.Outlined.Restaurant, "Auswärts essen", Modifier.size(18.dp), tint = MaterialTheme.colorScheme.secondary)
-                if (mealCount > 0) {
-                    Surface(color = MaterialTheme.colorScheme.secondaryContainer, shape = MaterialTheme.shapes.extraSmall) {
-                        Text(mealCount.toString(), Modifier.padding(horizontal = 6.dp, vertical = 1.dp), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSecondaryContainer)
+            BoxWithConstraints(Modifier.fillMaxWidth()) {
+                val awayIconSize = (maxWidth * 0.65f).coerceIn(24.dp, 32.dp)
+                FlowRow(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(2.dp, Alignment.CenterHorizontally),
+                    verticalArrangement = Arrangement.spacedBy(2.dp),
+                ) {
+                    if (hasAwayEntry) Icon(Icons.Outlined.Restaurant, "Auswärts essen", Modifier.size(awayIconSize), tint = MaterialTheme.colorScheme.secondary)
+                    if (mealCount > 0) {
+                        Surface(color = MaterialTheme.colorScheme.secondaryContainer, shape = MaterialTheme.shapes.extraSmall) {
+                            Text(mealCount.toString(), Modifier.padding(horizontal = 6.dp, vertical = 1.dp), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSecondaryContainer)
+                        }
                     }
                 }
             }
@@ -481,11 +488,13 @@ private fun WeekAgendaMealCard(meal: Mahlzeit, occurrence: MahlzeitEintrag, clic
 
 @Composable
 private fun AwayEntryCard(entry: AuswaertsEintrag, modifier: Modifier = Modifier, click: () -> Unit) = Card(
-    modifier = modifier.fillMaxWidth().height(88.dp).clickable(onClick = click),
+    modifier = modifier.fillMaxWidth().heightIn(min = 88.dp).clickable(onClick = click),
     colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.secondaryContainer),
 ) {
-    Row(Modifier.fillMaxSize().padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
-        Icon(Icons.Outlined.Restaurant, contentDescription = null, tint = MaterialTheme.colorScheme.onSecondaryContainer)
+    Row(Modifier.padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
+        Box(Modifier.size(64.dp), contentAlignment = Alignment.Center) {
+            Icon(Icons.Outlined.Restaurant, contentDescription = null, modifier = Modifier.size(24.dp), tint = MaterialTheme.colorScheme.onSecondaryContainer)
+        }
         Column(Modifier.padding(start = 12.dp).weight(1f)) {
             Text("Auswärts essen", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
             entry.notiz?.let { Text(it, maxLines = 1, overflow = TextOverflow.Ellipsis, color = MaterialTheme.colorScheme.onSecondaryContainer) }
