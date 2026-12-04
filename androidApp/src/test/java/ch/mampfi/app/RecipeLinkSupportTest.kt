@@ -13,10 +13,12 @@ class RecipeLinkSupportTest {
         assertTrue(isSupportedRecipeLink("https://app.kptncook.com/de/recipes/example/d1b96d10"))
     }
 
-    @Test fun `rejects insecure malformed and lookalike recipe links`() {
+    @Test fun `accepts any publisher and rejects unsafe URL shapes`() {
         assertFalse(isSupportedRecipeLink("http://share.kptncook.com/Dh4a/n7482bp6"))
-        assertFalse(isSupportedRecipeLink("https://share.kptncook.acom/Dh4a/n7482bp6"))
-        assertFalse(isSupportedRecipeLink("https://share.kptncook.com.example.test/Dh4a/n7482bp6"))
+        assertTrue(isSupportedRecipeLink("https://www.chefkoch.de/rezepte/test"))
+        assertTrue(isSupportedRecipeLink("https://another-publisher.example/recipe"))
+        assertFalse(isSupportedRecipeLink("https://user:pass@example.com/recipe"))
+        assertFalse(isSupportedRecipeLink("https://example.com:8080/recipe"))
         assertFalse(isSupportedRecipeLink("not a URL"))
     }
 

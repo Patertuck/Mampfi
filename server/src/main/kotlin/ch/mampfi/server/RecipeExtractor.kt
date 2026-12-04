@@ -1,13 +1,5 @@
 package ch.mampfi.server
 
-import io.ktor.client.HttpClient
-import io.ktor.client.engine.cio.CIO
-import io.ktor.client.plugins.HttpTimeout
-import io.ktor.client.request.get
-import io.ktor.client.request.headers
-import io.ktor.client.statement.bodyAsText
-import io.ktor.http.HttpHeaders
-import io.ktor.http.isSuccess
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonArray
@@ -15,7 +7,6 @@ import kotlinx.serialization.json.JsonElement
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.contentOrNull
-import kotlinx.serialization.json.jsonPrimitive
 import org.jsoup.Jsoup
 import org.jsoup.nodes.Element
 import java.math.BigDecimal
@@ -30,107 +21,103 @@ import java.util.UUID
 
 interface RecipeExtractor { suspend fun extract(url: String): RecipeExtractResponse }
 
-class SupportedRecipeExtractor(private val client: HttpClient = HttpClient(CIO) {
-    followRedirects = false
-    install(HttpTimeout) { requestTimeoutMillis = 10_000; connectTimeoutMillis = 5_000; socketTimeoutMillis = 10_000 }
-}) : RecipeExtractor {
+class SupportedRecipeExtractor internal constructor(
+    private val fetcher: RecipePageFetcher,
+) : RecipeExtractor {
+    constructor() : this(SafeRecipePageFetcher())
     private val json = Json { ignoreUnknownKeys = true }
 
     override suspend fun extract(url: String): RecipeExtractResponse {
-        val uri = url.toRecipeUri()
-        val provider = RecipeProvider.forHost(uri.host)
-            ?: throw IllegalArgumentException("Dieser Rezept-Link wird noch nicht unterstützt")
-        return parse(fetch(uri, provider), provider.source)
-    }
-
-    private suspend fun fetch(initialUri: URI, provider: RecipeProvider): String {
-        var uri = initialUri
-        repeat(MAX_REDIRECTS + 1) { redirectCount ->
-            val response = client.get(uri.toString()) {
-                headers.append(HttpHeaders.UserAgent, "Mampfi/1.0 (private recipe planner)")
-            }
-            if (response.status.isSuccess()) {
-                val body = response.bodyAsText()
-                require(body.length <= MAX_BODY_LENGTH) { "Rezeptseite ist zu gross" }
-                return body
-            }
-            if (response.status.value !in 300..399) {
-                error("${provider.label} antwortete mit ${response.status.value}")
-            }
-            if (redirectCount == MAX_REDIRECTS) error("Zu viele Weiterleitungen beim Laden des Rezepts")
-            val location = response.headers[HttpHeaders.Location]
-                ?: error("Ungültige Weiterleitung beim Laden des Rezepts")
-            val redirected = runCatching { uri.resolve(location) }
-                .getOrElse { throw IllegalArgumentException("Ungültige Weiterleitung beim Laden des Rezepts") }
-            require(redirected.scheme.equals("https", ignoreCase = true) && redirected.host?.lowercase() in provider.hosts) {
-                "Nicht unterstützte Weiterleitung beim Laden des Rezepts"
-            }
-            uri = redirected
+        recipeUri(url)
+        val page = fetcher.fetch(url)
+        val host = URI(page.url).host.lowercase()
+        // Preserve the existing source labels without provider-specific parsing.
+        val source = when {
+            host == "fooby.ch" || host.endsWith(".fooby.ch") -> "FOOBY"
+            host == "kptncook.com" || host.endsWith(".kptncook.com") -> "KPTNCOOK"
+            else -> host
         }
-        error("Rezeptseite konnte nicht geladen werden")
+        return parse(page.html, source, page.url)
     }
 
-    internal fun parse(html: String, source: String = RecipeProvider.FOOBY.source): RecipeExtractResponse {
-        val document = Jsoup.parse(html)
-        val recipeJson = document.select("script[type=application/ld+json]").asSequence()
-            .mapNotNull { runCatching { json.parseToJsonElement(it.data()) }.getOrNull() }
-            .flatMap(::jsonObjects)
-            .firstOrNull { node -> node["@type"].hasRecipeType() }
+    private data class Candidate(val name: String?, val yield: String?, val lines: List<String>, val urls: List<String>, val main: Boolean = false)
 
-        val structuredIngredients = recipeJson?.get("recipeIngredient")?.jsonArrayOrNull()
-            ?.mapNotNull { it.jsonPrimitive.contentOrNull }
-            ?.takeIf { it.isNotEmpty() }
-            ?.mapNotNull(::parseIngredient)
-        val ingredients = structuredIngredients ?: if (source == RecipeProvider.KPTNCOOK.source) {
-            document.select("[itemprop=ingredients]").mapNotNull(::parseKptnCookIngredient).distinctBy(::ingredientKey)
-        } else {
-            document.select("[itemprop=recipeIngredient], .recipe-ingredients li, .ingredient-list li, [class*=ingredient] li")
-                .map { it.text() }.filter { it.isNotBlank() }.distinct().mapNotNull(::parseIngredient)
+    internal fun parse(html: String, source: String = "FOOBY", pageUrl: String = ""): RecipeExtractResponse {
+        val document = Jsoup.parse(html, pageUrl)
+        val roots = document.select("script[type=application/ld+json]").mapNotNull {
+            runCatching { json.parseToJsonElement(it.data()) }.getOrNull()
         }
-        require(ingredients.isNotEmpty()) { "Auf dieser Seite konnten keine Zutaten erkannt werden" }
-
-        val yield = recipeJson?.get("recipeYield")?.let(::yieldText)
-            ?: document.selectFirst("[itemprop=recipeYield]")?.text()
-        val title = recipeJson?.get("name")?.jsonPrimitive?.contentOrNull
-            ?: document.selectFirst("[itemprop=name]")?.text()
-            ?: document.selectFirst("h1")?.text()
-            ?: document.title().takeIf { it.isNotBlank() }
-        return RecipeExtractResponse(
-            source = source,
-            title = title,
-            recipeServings = yield?.let(::servingsFromYield),
-            ingredients = ingredients,
-        )
+        val objects = roots.flatMap { jsonObjects(it).toList() }
+        val mainIds = objects.flatMap { node ->
+            val value = node["mainEntity"]
+            when (value) {
+                is JsonPrimitive -> listOfNotNull(value.contentOrNull)
+                is JsonObject -> listOfNotNull(value["@id"].text())
+                else -> emptyList()
+            }
+        }.toSet()
+        val mainObjects = objects.mapNotNull { it["mainEntity"] as? JsonObject }.toSet()
+        val candidates = objects.filter { it["@type"].hasRecipeType() }.map { node ->
+            val urls = listOfNotNull(node["url"].text(), node["@id"].text(), node["mainEntityOfPage"].text(),
+                (node["mainEntityOfPage"] as? JsonObject)?.get("@id").text())
+            Candidate(node["name"].text(), node["recipeYield"]?.let(::yieldText),
+                stringValues(node["recipeIngredient"] ?: node["ingredients"]), urls,
+                node in mainObjects || urls.any { it in mainIds })
+        } + document.select("[itemscope][itemtype]").filter { scope ->
+            scope.attr("itemtype").split(Regex("\\s+")).any { it.trimEnd('/').substringAfterLast('/') == "Recipe" }
+        }.map { scope ->
+            fun properties(name: String) = scope.select("[itemprop]").filter { element ->
+                name in element.attr("itemprop").split(Regex("\\s+")) &&
+                    generateSequence(element.parent()) { it.parent() }.firstOrNull { it.hasAttr("itemscope") } == scope
+            }
+            fun value(element: Element) = element.attr("content").ifBlank { element.text() }
+            Candidate(properties("name").firstOrNull()?.let(::value), properties("recipeYield").firstOrNull()?.let(::value),
+                (properties("recipeIngredient") + properties("ingredients")).map(::value),
+                listOf(scope.attr("itemid")), "mainEntity" in scope.attr("itemprop").split(' '))
+        }
+        val usable = candidates.filter { it.lines.isNotEmpty() }.distinctBy { candidate ->
+            candidate.name?.lowercase() to candidate.lines.map { it.trim().replace(Regex("\\s+"), " ").lowercase() }
+        }
+        require(usable.isNotEmpty()) { "Keine lesbaren Rezeptdaten gefunden. Bitte erfasse die Zutaten manuell." }
+        fun matchesPage(url: String) = pageUrl.isNotBlank() && runCatching {
+            val resolved = URI(pageUrl).resolve(url)
+            resolved.scheme == URI(pageUrl).scheme && resolved.authority == URI(pageUrl).authority &&
+                resolved.path.trimEnd('/') == URI(pageUrl).path.trimEnd('/')
+        }.getOrDefault(false)
+        val preferred = usable.filter { it.main }.ifEmpty { usable.filter { it.urls.any(::matchesPage) } }
+        val selected = preferred.singleOrNull() ?: usable.singleOrNull()
+        require(selected != null) { "Mehrere Rezepte gefunden. Bitte erfasse die Zutaten manuell." }
+        val ingredients = selected.lines.mapNotNull { line ->
+            runCatching { parseIngredient(line) }.getOrElse { ingredient(line, null, GroceryUnit.CUSTOM, "nach Bedarf") }
+        }
+        require(ingredients.isNotEmpty()) { "Keine lesbaren Rezeptdaten gefunden. Bitte erfasse die Zutaten manuell." }
+        return RecipeExtractResponse(source, selected.name ?: document.selectFirst("h1")?.text(),
+            selected.yield?.let(::servingsFromYield), ingredients)
     }
 
-    private fun parseKptnCookIngredient(element: Element): RecipeIngredient? {
-        val lines = element.wholeText().lineSequence()
-            .map { it.trim().replace(Regex("\\s+"), " ") }
-            .filter { it.isNotBlank() }
-            .toList()
-        if (lines.size < 2) return parseIngredient(element.text())
-
-        val measurement = MEASUREMENT.matchEntire(lines.first()) ?: return parseIngredient(element.text())
-        val name = lines.drop(1).joinToString(" ").trim()
-        val amount = decimal(measurement.groupValues[1])
-        val unitToken = measurement.groupValues[2].trim()
-        val unit = if (unitToken.isBlank()) GroceryUnit.PIECE to null else unitFor(unitToken)
-        return ingredient(name, amount, unit.first, unit.second)
+    private fun JsonElement?.text(): String? = (this as? JsonPrimitive)?.contentOrNull
+    private fun stringValues(value: JsonElement?): List<String> = when (value) {
+        is JsonArray -> value.mapNotNull { it.text()?.takeIf(String::isNotBlank) }
+        is JsonPrimitive -> listOfNotNull(value.contentOrNull?.takeIf(String::isNotBlank))
+        else -> emptyList()
     }
 
     private fun parseIngredient(raw: String): RecipeIngredient? {
         val text = raw.trim().replace(Regex("\\s+"), " ")
+            .replace(Regex("(?<=\\d)(?=(?:kg|ml|dl|g|l)\\b)", RegexOption.IGNORE_CASE), " ")
         val match = INGREDIENT.matchEntire(text)
             ?: return ingredient(text, null, GroceryUnit.CUSTOM, "nach Bedarf")
         val amount = decimal(match.groupValues[1])
         val remainder = match.groupValues[2].trim()
-        if (remainder.isBlank()) return null
+        if (remainder.isBlank()) return ingredient(raw.trim(), null, GroceryUnit.CUSTOM, "nach Bedarf")
 
         val unitToken = remainder.substringBefore(' ')
         val remainderAfterUnit = remainder.substringAfter(' ', "").trim()
         val recognizedUnit = unitForOrNull(unitToken)
         return if (recognizedUnit != null && remainderAfterUnit.isNotBlank()) {
             ingredient(remainderAfterUnit, amount, recognizedUnit.first, recognizedUnit.second)
+        } else if (unitToken.lowercase().trimEnd('.') in UNKNOWN_UNITS) {
+            ingredient(raw.trim(), null, GroceryUnit.CUSTOM, "nach Bedarf")
         } else {
             ingredient(remainder, amount, GroceryUnit.PIECE, null)
         }
@@ -148,19 +135,12 @@ class SupportedRecipeExtractor(private val client: HttpClient = HttpClient(CIO) 
         )
     }
 
-    private fun ingredientKey(ingredient: RecipeIngredient) = listOf(
-        ingredient.name.lowercase(), ingredient.amount.orEmpty(), ingredient.unit.name, ingredient.customUnit.orEmpty(),
-    ).joinToString("|")
-
-    private fun unitFor(token: String): Pair<GroceryUnit, String?> =
-        unitForOrNull(token) ?: (GroceryUnit.CUSTOM to token.takeIf { it.isNotBlank() })
-
     private fun unitForOrNull(token: String): Pair<GroceryUnit, String?>? {
         val normalized = token.trim().lowercase().trimEnd('.').replace("(n)", "n").replace("(e)", "e")
         return when (normalized) {
             "g", "gr" -> GroceryUnit.G to null; "kg" -> GroceryUnit.KG to null
             "ml" -> GroceryUnit.ML to null; "dl" -> GroceryUnit.DL to null; "l" -> GroceryUnit.L to null
-            "tl", "teelöffel" -> GroceryUnit.TSP to null; "el", "esslöffel" -> GroceryUnit.TBSP to null
+            "tl", "teelöffel", "tsp", "teaspoon", "teaspoons" -> GroceryUnit.TSP to null; "el", "esslöffel", "tbsp", "tablespoon", "tablespoons" -> GroceryUnit.TBSP to null
             "prise", "prisen" -> GroceryUnit.PINCH to null; "bund" -> GroceryUnit.BUNCH to null
             "packung", "pkg", "päckli" -> GroceryUnit.PACKAGE to null; "dose", "dosen" -> GroceryUnit.CAN to null
             "zehe", "zehen" -> GroceryUnit.CLOVE to null; "würfel" -> GroceryUnit.CUBE to null
@@ -204,52 +184,41 @@ class SupportedRecipeExtractor(private val client: HttpClient = HttpClient(CIO) 
         }
     }
 
-    private fun jsonObjects(element: JsonElement): Sequence<JsonObject> = sequence {
+    private fun jsonObjects(element: JsonElement, depth: Int = 0): Sequence<JsonObject> = sequence {
+        if (depth > 64) return@sequence
         when (element) {
-            is JsonObject -> { yield(element); element["@graph"]?.let { yieldAll(jsonObjects(it)) } }
-            is JsonArray -> element.forEach { yieldAll(jsonObjects(it)) }
+            is JsonObject -> { yield(element); element.values.forEach { yieldAll(jsonObjects(it, depth + 1)) } }
+            is JsonArray -> element.forEach { yieldAll(jsonObjects(it, depth + 1)) }
             else -> Unit
         }
     }
-    private fun JsonElement?.hasRecipeType() = when (this) {
-        is JsonPrimitive -> contentOrNull == "Recipe"
-        is JsonArray -> any { it.jsonPrimitive.contentOrNull == "Recipe" }
+    private fun JsonElement?.hasRecipeType(): Boolean = when (this) {
+        is JsonPrimitive -> contentOrNull?.trimEnd('/')?.substringAfterLast('/')?.substringAfterLast('#') == "Recipe"
+        is JsonArray -> any { it.hasRecipeType() }
         else -> false
     }
-    private fun JsonElement.jsonArrayOrNull() = this as? JsonArray
-    private fun yieldText(value: JsonElement) = when (value) {
+    private fun yieldText(value: JsonElement): String? = when (value) {
         is JsonPrimitive -> value.contentOrNull
-        is JsonArray -> value.firstOrNull()?.jsonPrimitive?.contentOrNull
+        is JsonArray -> {
+            val texts = value.mapNotNull { it.text() }.distinct()
+            if (texts.size == 1) texts.single() else {
+                val servings = texts.map { servingsFromYield(it) }
+                servings.takeIf { it.isNotEmpty() && it.all { count -> count != null } }?.distinct()?.singleOrNull()?.toString()
+            }
+        }
         else -> null
     }
 
     private fun servingsFromYield(value: String): Int? {
         val text = value.trim()
-        if (!text.matches(Regex("\\d+")) && !text.contains(Regex("Person|Portion", RegexOption.IGNORE_CASE))) return null
-        return Regex("\\d+").find(text)?.value?.toIntOrNull()?.takeIf { it > 0 }
-    }
-
-    private fun String.toRecipeUri(): URI {
-        val uri = runCatching { URI(this) }.getOrElse { throw IllegalArgumentException("Ungültiger Rezept-Link") }
-        require(uri.scheme.equals("https", ignoreCase = true) && uri.host != null) { "Ungültiger Rezept-Link" }
-        return uri
-    }
-
-    private enum class RecipeProvider(val source: String, val label: String, val hosts: Set<String>) {
-        FOOBY("FOOBY", "FOOBY", setOf("fooby.ch", "www.fooby.ch", "little.fooby.ch")),
-        KPTNCOOK("KPTNCOOK", "KptnCook", setOf("share.kptncook.com", "mobile.kptncook.com", "app.kptncook.com"));
-
-        companion object {
-            fun forHost(host: String?) = entries.firstOrNull { host?.lowercase() in it.hosts }
-        }
+        val match = Regex("^(?:Für\\s+)?(\\d+)(?:\\s+(?:Personen?|Portionen?|servings?))?$", RegexOption.IGNORE_CASE).matchEntire(text)
+        return match?.groupValues?.get(1)?.toIntOrNull()?.takeIf { it > 0 }
     }
 
     private companion object {
-        const val MAX_REDIRECTS = 5
-        const val MAX_BODY_LENGTH = 2_000_000
+        val UNKNOWN_UNITS = setOf("cup", "cups", "tasse", "tassen", "cl", "mg", "oz", "ounce", "ounces", "lb", "lbs", "pound", "pounds", "pint", "pints", "fl", "gallon", "gallons")
         const val AMOUNT = "(?:[0-9]+\\s+[0-9]+/[0-9]+|[0-9]+/[0-9]+|[0-9]+\\s+[¼½¾⅓⅔⅛⅜⅝⅞]|[0-9]+(?:[.,][0-9]+)?|[¼½¾⅓⅔⅛⅜⅝⅞])"
         val INGREDIENT = Regex("^($AMOUNT)(?:\\s+(.+))?$")
-        val MEASUREMENT = Regex("^($AMOUNT)(?:\\s+(.+))?$")
         val SLASH_FRACTION = Regex("^(?:(\\d+)\\s+)?(\\d+)/(\\d+)$")
     }
 }

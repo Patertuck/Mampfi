@@ -57,9 +57,19 @@ internal fun MealDetailScreen(
     var manualRecipeEditorVisible by remember { mutableStateOf(false) }
     var groceryReviewVisible by remember { mutableStateOf(false) }
     var reloadConfirmationVisible by remember { mutableStateOf(false) }
+    var recipeImportJob by remember { mutableStateOf<kotlinx.coroutines.Job?>(null) }
+    DisposableEffect(mealId) { onDispose { recipeImportJob?.cancel() } }
     if (meal == null) {
         Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) { CircularProgressIndicator() }
         return
+    }
+    fun loadIngredients() {
+        recipeImportJob = vm.extractIngredients(meal) { recipeImportJob = null }
+    }
+    fun editIngredients() {
+        recipeImportJob?.cancel()
+        recipeImportJob = null
+        ingredientEditorVisible = true
     }
     val uriHandler = LocalUriHandler.current
     val recipeUrl = normalizedWebUrlOrNull(meal.rezeptLink.orEmpty())
@@ -127,10 +137,10 @@ internal fun MealDetailScreen(
                     }
                 } else if (!meal.rezeptLink.isNullOrBlank() || meal.ingredients.isNotEmpty()) {
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        OutlinedButton({ ingredientEditorVisible = true }, Modifier.weight(1f)) { Icon(Icons.Outlined.Edit, null); Spacer(Modifier.width(6.dp)); Text("Bearbeiten") }
+                        OutlinedButton({ editIngredients() }, Modifier.weight(1f)) { Icon(Icons.Outlined.Edit, null); Spacer(Modifier.width(6.dp)); Text(if (meal.ingredients.isEmpty()) "Zutaten manuell erfassen" else "Bearbeiten") }
                         OutlinedButton(
-                            { if (meal.ingredients.isEmpty()) vm.extractIngredients(meal) else reloadConfirmationVisible = true },
-                            enabled = canRequestRecipeExtraction(meal.rezeptLink),
+                            { if (meal.ingredients.isEmpty()) loadIngredients() else reloadConfirmationVisible = true },
+                            enabled = canRequestRecipeExtraction(meal.rezeptLink, recipeImportJob != null),
                             modifier = Modifier.weight(1f),
                         ) { Icon(Icons.Outlined.Refresh, null); Spacer(Modifier.width(6.dp)); Text("Laden") }
                     }
@@ -239,7 +249,7 @@ internal fun MealDetailScreen(
         onDismissRequest = { reloadConfirmationVisible = false },
         title = { Text("Zutaten ersetzen?") },
         text = { Text("Die gespeicherten Zutaten und deine Änderungen werden durch die neu geladenen Angaben ersetzt.") },
-        confirmButton = { TextButton({ reloadConfirmationVisible = false; vm.extractIngredients(meal) }) { Text("Ersetzen") } },
+        confirmButton = { TextButton({ reloadConfirmationVisible = false; loadIngredients() }) { Text("Ersetzen") } },
         dismissButton = { TextButton({ reloadConfirmationVisible = false }) { Text("Abbrechen") } },
     )
 }

@@ -110,10 +110,10 @@ internal fun RecipeChoiceEditor(
         }
     } else {
         RecipeLinkField(link, editingExistingMeal) { updateLink(it) }
-        if (ingredients.isNotEmpty() && editImportedIngredients != null) OutlinedButton(editImportedIngredients, Modifier.fillMaxWidth()) {
+        if ((link.isNotBlank() || ingredients.isNotEmpty()) && editImportedIngredients != null) OutlinedButton(editImportedIngredients, Modifier.fillMaxWidth()) {
             Icon(Icons.Outlined.Edit, null)
             Spacer(Modifier.width(6.dp))
-            Text("Zutaten bearbeiten")
+            Text(if (ingredients.isEmpty()) "Zutaten manuell erfassen" else "Zutaten bearbeiten")
         }
         OutlinedButton(
             onClick = { if (link.isBlank()) editManualRecipe() else pendingSwitch = RecipeSwitch.TO_MANUAL },

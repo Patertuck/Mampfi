@@ -329,24 +329,25 @@ internal fun EditScreen(vm: MealViewModel, groceryVm: GroceryViewModel, date: Lo
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
         item { Surface(modifier = Modifier.fillMaxWidth(), color = MaterialTheme.colorScheme.primaryContainer, shape = MaterialTheme.shapes.large) { Column(Modifier.padding(20.dp)) { Text(when { existingEntry != null -> "Eintrag bearbeiten"; selectedMeal?.istIdee == true -> "Mahlzeit planen"; else -> "Neues Essen" }, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold); Text(selectedDate.format(DateTimeFormatter.ofPattern("EEEE, d. MMMM yyyy", Locale.GERMAN)), color = MaterialTheme.colorScheme.onPrimaryContainer) } } }
-        item { FormSection("Mahlzeit") { OutlinedTextField(name, { value -> name = if ('\n' in value || '\r' in value) normalizePastedMealName(value) else value; expanded = name.isNotBlank() && existingEntry == null }, label = { Text("Name") }, modifier = Modifier.fillMaxWidth(), singleLine = true, keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Sentences), isError = validationRequested && validation.nameError != null, supportingText = if (validationRequested && validation.nameError != null) {{ Text(validation.nameError!!) }} else null); if (expanded) meals.filter { it.name.contains(name, true) }.take(5).forEach { meal -> Row(Modifier.fillMaxWidth().clip(MaterialTheme.shapes.small).clickable { chosen = meal; name = meal.name; link = meal.rezeptLink.orEmpty(); note = meal.notiz.orEmpty(); tags = meal.tags.mapNotNull { runCatching { Tag.valueOf(it) }.getOrNull() }.toSet().normalizedDietTags(); recipeServings = meal.recipeServings; ingredients = meal.ingredients; recipeSteps = meal.recipeSteps; expanded = false }.padding(vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) { meal.letztesBild()?.let { AsyncImage(it, null, Modifier.size(42.dp).clip(MaterialTheme.shapes.small)) }; Column(Modifier.padding(start = 10.dp)) { Text(meal.name, fontWeight = FontWeight.Bold); Text(meal.durchschnitt()?.let { String.format(Locale.GERMANY, "%.1f / 10", it) } ?: "Noch nicht bewertet", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant) } } }; RecipeChoiceEditor(link, selectedMeal != null || chosen != null, recipeServings, ingredients, recipeSteps, { link = it }, { manualRecipeEditorVisible = true }, { recipeServings = null; ingredients = emptyList(); recipeSteps = emptyList() }); OutlinedTextField(note, { note = it }, label = { Text("Notiz (optional)") }, placeholder = { Text("z. B. Änderungen am Rezept") }, modifier = Modifier.fillMaxWidth(), minLines = 3, keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Sentences)) } }
+        item { FormSection("Mahlzeit") { OutlinedTextField(name, { value -> name = if ('\n' in value || '\r' in value) normalizePastedMealName(value) else value; expanded = name.isNotBlank() && existingEntry == null }, label = { Text("Name") }, modifier = Modifier.fillMaxWidth(), singleLine = true, keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Sentences), isError = validationRequested && validation.nameError != null, supportingText = if (validationRequested && validation.nameError != null) {{ Text(validation.nameError!!) }} else null); if (expanded) meals.filter { it.name.contains(name, true) }.take(5).forEach { meal -> Row(Modifier.fillMaxWidth().clip(MaterialTheme.shapes.small).clickable { chosen = meal; name = meal.name; link = meal.rezeptLink.orEmpty(); note = meal.notiz.orEmpty(); tags = meal.tags.mapNotNull { runCatching { Tag.valueOf(it) }.getOrNull() }.toSet().normalizedDietTags(); recipeServings = meal.recipeServings; ingredients = meal.ingredients; recipeSteps = meal.recipeSteps; expanded = false }.padding(vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) { meal.letztesBild()?.let { AsyncImage(it, null, Modifier.size(42.dp).clip(MaterialTheme.shapes.small)) }; Column(Modifier.padding(start = 10.dp)) { Text(meal.name, fontWeight = FontWeight.Bold); Text(meal.durchschnitt()?.let { String.format(Locale.GERMANY, "%.1f / 10", it) } ?: "Noch nicht bewertet", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant) } } }; RecipeChoiceEditor(link, selectedMeal != null || chosen != null, recipeServings, ingredients, recipeSteps, { link = it }, { manualRecipeEditorVisible = true }, { recipeServings = null; ingredients = emptyList(); recipeSteps = emptyList() }, editImportedIngredients = if (selectedMeal == null && chosen == null) ({ ingredientEditorVisible = true }) else null); OutlinedTextField(note, { note = it }, label = { Text("Notiz (optional)") }, placeholder = { Text("z. B. Änderungen am Rezept") }, modifier = Modifier.fillMaxWidth(), minLines = 3, keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Sentences)) } }
         (selectedMeal ?: chosen)?.copy(rezeptLink = link.ifBlank { null }, recipeServings = recipeServings, ingredients = ingredients, recipeSteps = recipeSteps)?.let { ingredientMeal -> item {
             FormSection("Zutaten") {
                 RecipeIngredientSummary(ingredientMeal)
                 if (!ingredientMeal.hatManuellesRezept()) {
-                    if (ingredientMeal.ingredients.isNotEmpty()) OutlinedButton(
+                    OutlinedButton(
                         { ingredientEditorVisible = true }, Modifier.fillMaxWidth(),
                     ) {
                         Icon(Icons.Outlined.Edit, null)
                         Spacer(Modifier.width(6.dp))
-                        Text("Zutaten bearbeiten")
+                        Text(if (ingredientMeal.ingredients.isEmpty()) "Zutaten manuell erfassen" else "Zutaten bearbeiten")
                     }
                     OutlinedButton(
                         onClick = {
                             if (ingredientMeal.ingredients.isEmpty()) {
                                 extractingIngredients = true
-                                vm.extractIngredients(ingredientMeal) { extracted ->
+                                vm.inspectRecipe(ingredientMeal.rezeptLink.orEmpty()) { extracted ->
                                     extractingIngredients = false
+                                    if (ingredientEditorVisible || manualRecipeEditorVisible || link != ingredientMeal.rezeptLink.orEmpty() || ingredients != ingredientMeal.ingredients || recipeServings != ingredientMeal.recipeServings || recipeSteps != ingredientMeal.recipeSteps) return@inspectRecipe
                                     if (selectedMeal == null && extracted != null) chosen = ingredientMeal.copy(
                                         recipeServings = extracted.recipeServings,
                                         ingredients = extracted.ingredients,
@@ -433,8 +434,9 @@ internal fun EditScreen(vm: MealViewModel, groceryVm: GroceryViewModel, date: Lo
             TextButton({
                 reloadIngredientsConfirmationVisible = false
                 extractingIngredients = true
-                vm.extractIngredients(ingredientMeal) { extracted ->
+                vm.inspectRecipe(ingredientMeal.rezeptLink.orEmpty()) { extracted ->
                     extractingIngredients = false
+                    if (ingredientEditorVisible || manualRecipeEditorVisible || link != ingredientMeal.rezeptLink.orEmpty() || ingredients != ingredientMeal.ingredients || recipeServings != ingredientMeal.recipeServings || recipeSteps != ingredientMeal.recipeSteps) return@inspectRecipe
                     if (selectedMeal == null && extracted != null) chosen = ingredientMeal.copy(
                         recipeServings = extracted.recipeServings,
                         ingredients = extracted.ingredients,

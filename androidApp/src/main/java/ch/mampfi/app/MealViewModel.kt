@@ -25,14 +25,17 @@ data class SyncStatus(
 
 internal fun isSupportedRecipeLink(link: String): Boolean = runCatching {
     val uri = URI(link)
-    uri.scheme.equals("https", ignoreCase = true) && uri.host?.lowercase() in setOf(
-        "fooby.ch", "www.fooby.ch", "little.fooby.ch",
-        "share.kptncook.com", "mobile.kptncook.com", "app.kptncook.com",
-    )
+    uri.scheme.equals("https", ignoreCase = true) && !uri.host.isNullOrBlank() &&
+        uri.rawUserInfo == null && uri.port in setOf(-1, 443)
 }.getOrDefault(false)
 
 internal fun canRequestRecipeExtraction(link: String?, extracting: Boolean = false): Boolean =
-    !link.isNullOrBlank() && !extracting
+    link != null && isSupportedRecipeLink(link) && !extracting
+
+internal fun canApplyRecipeExtraction(requested: Mahlzeit, current: Mahlzeit?): Boolean =
+    current != null && requested.rezeptLink == current.rezeptLink &&
+        requested.ingredients == current.ingredients && requested.recipeServings == current.recipeServings &&
+        requested.recipeSteps == current.recipeSteps
 
 internal fun SyncStatus.afterRefresh(success: Boolean, completedAt: Instant): SyncStatus = if (success) {
     copy(isRefreshing = false, isOffline = false, lastSuccessfulRefresh = completedAt)
@@ -83,6 +86,7 @@ class MealViewModel(private val repository: MealRepository) : ViewModel() {
         val result = if (isNew) repository.createIdea(meal) else repository.updateIdea(meal)
         result
             .onSuccess {
+                autoExtractIfEmpty(meal)
                 onComplete(true)
                 if (notifySuccess) _message.emit("Idee gespeichert.")
             }
@@ -108,23 +112,27 @@ class MealViewModel(private val repository: MealRepository) : ViewModel() {
         if (link.isNullOrBlank()) { onComplete(null); return@launch }
         repository.extractRecipe(link)
             .onSuccess { extracted ->
-                repository.updateMeal(meal.copy(recipeServings = extracted.recipeServings, ingredients = extracted.ingredients))
+                val current = repository.meals.first().find { it.id == meal.id }
+                if (!canApplyRecipeExtraction(meal, current)) { onComplete(null); return@onSuccess }
+                repository.updateMeal(current!!.copy(recipeServings = extracted.recipeServings, ingredients = extracted.ingredients))
                     .onSuccess { _message.emit("Zutaten wurden geladen."); onComplete(extracted) }
                     .onFailure { _message.emit("Zutaten konnten nicht gespeichert werden."); onComplete(null) }
             }
-            .onFailure { _message.emit("Zutaten konnten nicht automatisch erkannt werden."); onComplete(null) }
+            .onFailure { _message.emit("Zutaten konnten nicht automatisch erkannt werden. Du kannst sie manuell erfassen."); onComplete(null) }
     }
     fun inspectRecipe(link: String, onComplete: (RecipeExtractResponse?) -> Unit) = viewModelScope.launch {
         repository.extractRecipe(link).fold(
             onSuccess = onComplete,
-            onFailure = { onComplete(null) },
+            onFailure = { _message.emit("Keine lesbaren Rezeptdaten gefunden. Du kannst die Zutaten manuell erfassen."); onComplete(null) },
         )
     }
     private suspend fun autoExtractIfEmpty(meal: Mahlzeit) {
         val link = meal.rezeptLink ?: return
         if (meal.ingredients.isNotEmpty() || !isSupportedRecipeLink(link)) return
         repository.extractRecipe(link).onSuccess { extracted ->
-            repository.updateMeal(meal.copy(recipeServings = extracted.recipeServings, ingredients = extracted.ingredients))
+            val current = repository.meals.first().find { it.id == meal.id }
+            if (!canApplyRecipeExtraction(meal, current)) return@onSuccess
+            repository.updateMeal(current!!.copy(recipeServings = extracted.recipeServings, ingredients = extracted.ingredients))
             refreshFromServer(showFailureMessage = false, showActivity = false)
         }.onFailure { _message.emit("Zutaten konnten nicht automatisch erkannt werden. Du kannst sie manuell erfassen.") }
     }
@@ -133,7 +141,7 @@ class MealViewModel(private val repository: MealRepository) : ViewModel() {
         if (saved.isSuccess) autoExtractIfEmpty(meal.copy(istIdee = false))
         saveWithOptionalImage(saved, meal.id, entry.id, image, onComplete)
     }
-    fun updateEntry(meal: Mahlzeit, entry: MahlzeitEintrag, onComplete: (Boolean) -> Unit = {}) = viewModelScope.launch { repository.updateEntry(meal, entry).notifySave(onComplete) }
+    fun updateEntry(meal: Mahlzeit, entry: MahlzeitEintrag, onComplete: (Boolean) -> Unit = {}) = viewModelScope.launch { repository.updateEntry(meal, entry).onSuccess { autoExtractIfEmpty(meal) }.notifySave(onComplete) }
     fun moveEntry(meal: Mahlzeit, entry: MahlzeitEintrag, date: LocalDate, onComplete: (Boolean) -> Unit) = viewModelScope.launch {
         val result = repository.moveEntry(meal.id, entry, date.toString())
         result.onFailure { _message.emit("Verschieben fehlgeschlagen. Der Zieltag wurde möglicherweise inzwischen belegt.") }

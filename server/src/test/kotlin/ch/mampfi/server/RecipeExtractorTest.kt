@@ -47,24 +47,16 @@ class RecipeExtractorTest {
         assertEquals(4, result.recipeServings)
     }
 
-    @Test fun `follows KptnCook share redirects and parses supplied recipe`() = runBlocking {
+    @Test fun `parses legacy microdata after a shared link fetch`() = runBlocking {
         val html = kptnCookHtml(
             "Blumenkohl süß-sauer",
             "1 Blumenkohl", "30 ml Ketchup", "1 EL Sojasauce", "2 EL Rohrohrzucker",
             "2 EL Reisessig", "100 g Speisestärke", "40 ml Wasser", "3 EL Olivenöl",
             "Salz", "Pfeffer", "130 g Basmati-Reis", "1 Frühlingszwiebel",
         )
-        val client = HttpClient(MockEngine { request ->
-            when {
-                request.url.host == "share.kptncook.com" -> respond(
-                    "", HttpStatusCode.MovedPermanently,
-                    headersOf(HttpHeaders.Location, "https://app.kptncook.com/de/recipes/Blumenkohl%20s%C3%BC%C3%9F-sauer/d1b96d10"),
-                )
-                else -> respond(html, HttpStatusCode.OK, headersOf(HttpHeaders.ContentType, ContentType.Text.Html.toString()))
-            }
-        }) { followRedirects = false }
-
-        val result = SupportedRecipeExtractor(client).extract("https://share.kptncook.com/Dh4a/n7482bp6")
+        val result = SupportedRecipeExtractor(RecipePageFetcher {
+            RecipePage(html, "https://app.kptncook.com/de/recipes/example")
+        }).extract("https://share.kptncook.com/Dh4a/n7482bp6")
 
         assertEquals("KPTNCOOK", result.source)
         assertEquals("Blumenkohl süß-sauer", result.title)
@@ -77,21 +69,16 @@ class RecipeExtractorTest {
         assertEquals(RecipeIngredientValues("Frühlingszwiebel", "1", GroceryUnit.PIECE, null), result.ingredients[11].values())
     }
 
-    @Test fun `follows Fooby redirect to little Fooby and parses supplied recipe`() = runBlocking {
+    @Test fun `parses little Fooby metadata after a link fetch`() = runBlocking {
         val html = """
             <html><head><script type="application/ld+json">
             {"@context":"https://schema.org","@type":"Recipe","name":"Aelpler One Pot","recipeYield":"4",
              "recipeIngredient":["200 g Kartoffeln","1 Apfel"]}
             </script></head></html>
         """.trimIndent()
-        val client = HttpClient(MockEngine { request ->
-            if (request.url.host == "fooby.ch") respond(
-                "", HttpStatusCode.MovedPermanently,
-                headersOf(HttpHeaders.Location, "https://little.fooby.ch/de/rezepte/19291/aelpler-one-pot"),
-            ) else respond(html, HttpStatusCode.OK, headersOf(HttpHeaders.ContentType, ContentType.Text.Html.toString()))
-        }) { followRedirects = false }
-
-        val result = SupportedRecipeExtractor(client).extract("https://fooby.ch/de/rezepte/19291/")
+        val result = SupportedRecipeExtractor(RecipePageFetcher {
+            RecipePage(html, "https://little.fooby.ch/de/rezepte/19291/aelpler-one-pot")
+        }).extract("https://fooby.ch/de/rezepte/19291/")
 
         assertEquals("FOOBY", result.source)
         assertEquals("Aelpler One Pot", result.title)
@@ -111,17 +98,6 @@ class RecipeExtractorTest {
         assertEquals(RecipeIngredientValues("Knoblauch", "1", GroceryUnit.CLOVE, null), result.ingredients[1].values())
         assertEquals(RecipeIngredientValues("Thymian", "2", GroceryUnit.CUSTOM, "Zweig(e)"), result.ingredients[2].values())
         assertEquals(RecipeIngredientValues("Zitrone", "0.5", GroceryUnit.PIECE, null), result.ingredients[3].values())
-    }
-
-    @Test fun `rejects KptnCook redirect to unsupported host`() = runBlocking {
-        val client = HttpClient(MockEngine {
-            respond("", HttpStatusCode.Found, headersOf(HttpHeaders.Location, "https://example.test/recipe"))
-        }) { followRedirects = false }
-
-        assertFailsWith<IllegalArgumentException> {
-            SupportedRecipeExtractor(client).extract("https://share.kptncook.com/Dh4a/n7482bp6")
-        }
-        Unit
     }
 
     @Test fun `extraction endpoint returns provider result`() = testApplication {

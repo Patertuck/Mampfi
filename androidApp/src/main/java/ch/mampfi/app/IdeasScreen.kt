@@ -202,7 +202,7 @@ internal fun IdeaEditScreen(
         if (!isNew || !isSupportedRecipeLink(draft.link)) return@LaunchedEffect
         vm.inspectRecipe(draft.link) { extracted ->
             val extractedTitle = extracted?.title?.trim().orEmpty()
-            if (extractedTitle.isNotEmpty() && name == draft.name) name = extractedTitle
+            if (extractedTitle.isNotEmpty() && name == draft.name && link == draft.link) name = extractedTitle
         }
     }
     val initialTags = remember(selectedIdea) {
